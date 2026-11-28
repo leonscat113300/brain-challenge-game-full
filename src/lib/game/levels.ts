@@ -199,6 +199,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#E91E63",
     soft: "#FCE4EC",
   },
+  {
+    id: 25,
+    name: { fa: "خط مونتاژ", en: "The Assembly Line" },
+    desc: {
+      fa: "سیم‌ها، فیلترها، لوله‌های چرخان، سایه‌ها و باتری‌ها؛ خط مونتاژ معماهاست!",
+      en: "Wires, filters, spinning pipes, shadows and batteries; assembly-line puzzles are here!",
+    },
+    color: "#795548",
+    soft: "#EFE8E4",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -3619,6 +3629,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "فن را روشن کن و دریچه‌های مسدود را باز کن.", en: "Turn the fan on and open the blocked vents." },
     difficulty: "medium",
     mechanic: "Multi-step (Cool)",
+  },
+  {
+    id: 223,
+    world: 25,
+    name: { fa: "قطب مثبت", en: "The Plus Terminal" },
+    question: {
+      fa: "کدام سیم باید به قطب مثبت وصل شود؟",
+      en: "Which wire must be connected to the positive terminal?",
+    },
+    hints: [
+      { fa: "دو سیم آویزان است؛ روی یکی از آن‌ها علامت + دیده می‌شود.", en: "Two wires hang down; one of them wears a plus sign." },
+      { fa: "باتری هم دو قطب دارد؛ هر قطب، سیمِ هم‌نشانهٔ خودش را می‌خواهد.", en: "The battery has two terminals; each one wants the wire with the matching sign." },
+      { fa: "سرِ سیمِ + را بکش و روی قطب قرمزِ سمت چپِ باتری رها کن تا جرقه بزند.", en: "Drag the plus-tagged wire onto the battery's red left terminal until it sparks." },
+    ],
+    solution: { fa: "سیم دارای علامت مثبت را به قطب مثبت باتری متصل کن.", en: "Connect the wire with the plus sign to the battery's positive terminal." },
+    difficulty: "easy",
+    mechanic: "Match (Polarity)",
+  },
+  {
+    id: 224,
+    world: 25,
+    name: { fa: "فیلتر شفاف‌کننده", en: "The Clearing Filter" },
+    question: {
+      fa: "محلول آبی باید شفاف شود.",
+      en: "The blue solution must become clear.",
+    },
+    hints: [
+      { fa: "محلول کدر است چون ذره‌های ریز داخلش شناورند.", en: "The solution is cloudy because tiny specks float inside it." },
+      { fa: "فیلتر کاغذی روی میز است؛ جایش روی مسیر خروجی شیشه است.", en: "The paper filter lies on the bench; its place is on the flask's outlet path." },
+      { fa: "فیلتر را در قاب خط‌چینِ لوله جا بزن، بعد شیر را لمس کن تا حلِ شفاف پایین بریزد.", en: "Slot the filter into the dashed frame on the pipe, then tap the valve to pour it out clear." },
+    ],
+    solution: { fa: "فیلتر را در مسیر خروجی قرار بده و محلول را از آن عبور بده.", en: "Put the filter in the outlet path and pass the solution through it." },
+    difficulty: "medium",
+    mechanic: "Combine (Filter)",
+  },
+  {
+    id: 225,
+    world: 25,
+    name: { fa: "پاهای بلند", en: "Long Legs" },
+    question: {
+      fa: "ربات نمی‌تواند از مانع عبور کند.",
+      en: "The robot cannot get past the obstacle.",
+    },
+    hints: [
+      { fa: "لبهٔ مانع از سرِ ربات بلندتر است؛ پاهای فعلی کوتاه‌اند.", en: "The ledge stands taller than the robot; its current legs are too short." },
+      { fa: "روی پاهای ربات بزن تا پله‌پله بلند شوند؛ دو لمس لازم است.", en: "Tap the robot's legs to raise them step by step — two taps are needed." },
+      { fa: "وقتی هر دو پا دو تکه شدند، دکمهٔ «بریم!» را بزن تا ربات از روی مانع رد شود.", en: "Once both legs are two segments tall, tap GO! and the robot strides over." },
+    ],
+    solution: { fa: "پاهای ربات را بلندتر کن تا از مانع عبور کند.", en: "Make the robot's legs taller so it can pass the obstacle." },
+    difficulty: "medium",
+    mechanic: "Transform (Legs)",
+  },
+  {
+    id: 226,
+    world: 25,
+    name: { fa: "ساعت درست", en: "The Right Clock" },
+    question: {
+      fa: "کدام ساعت آزمایشگاه درست کار می‌کند؟",
+      en: "Which lab clock is working correctly?",
+    },
+    hints: [
+      { fa: "نمایشگر دیجیتال ساعت را با عدد نشان می‌دهد؛ ساعت‌ها با عقربه حرف می‌زنند.", en: "The digital display tells the time with digits; the clocks speak with hands." },
+      { fa: "عقربهٔ بلند روی ۱۲ و عقربهٔ کوتاه روی ۳ است؛ یعنی ساعت سه دقی.", en: "The long hand on 12 and the short hand on 3 — that means 3 o'clock." },
+      { fa: "ساعتِ وسطِ پایین همان سهٔ دقی را نشان می‌دهد؛ همان را لمس کن.", en: "The bottom-middle clock shows exactly 3:00 — tap that one." },
+    ],
+    solution: { fa: "ساعتی را انتخاب کن که عقربه‌هایش با زمان نمایشگر دیجیتال هماهنگ است.", en: "Pick the clock whose hands match the digital display's time." },
+    difficulty: "medium",
+    mechanic: "Compare (Clocks)",
+  },
+  {
+    id: 227,
+    world: 25,
+    name: { fa: "اتصال لوله‌ها", en: "Pipe Connection" },
+    question: {
+      fa: "سه لوله باید به هم متصل شوند.",
+      en: "Three pipes must be connected.",
+    },
+    hints: [
+      { fa: "هر قطعهٔ لوله با یک لمس یک‌چهارم دور می‌چرخد.", en: "Each pipe piece turns a quarter around with one tap." },
+      { fa: "آب باید از مخزن تا خروجی بدون شکاف برود؛ قطعه‌ها باید افقی شوند.", en: "Water must run from tank to outlet without gaps; the pieces must line up horizontally." },
+      { fa: "هر سه قطعه را طوری بچرخان که شکل خط افقی (—) بگیرند، بعد شیر را باز کن.", en: "Rotate all three pieces into the horizontal (—) shape, then open the valve." },
+    ],
+    solution: { fa: "قطعات لوله را بچرخان تا مسیر پیوسته‌ای از مخزن تا خروجی ساخته شود.", en: "Rotate the pipe pieces until a continuous path runs from tank to outlet." },
+    difficulty: "hard",
+    mechanic: "Rotate (Pipes)",
+  },
+  {
+    id: 228,
+    world: 25,
+    name: { fa: "حافظهٔ ربات", en: "The Robot's Memory" },
+    question: {
+      fa: "ربات حافظه‌اش را از دست داده است.",
+      en: "The robot has lost its memory.",
+    },
+    hints: [
+      { fa: "ربات با چراغ‌هایش ترتیبی را نشان می‌دهد؛ خوب نگاه کن.", en: "The robot flashes an order with its lights — watch closely." },
+      { fa: "سه نماد پشت‌سرِ هم چشمک زدند؛ یادداشت کن کدام‌ها و به چه ترتیب.", en: "Three symbols blinked one after another; note which ones, and in what order." },
+      { fa: "ترتیب: ستاره، مثلث، دایره — دکمه‌ها را به همان ترتیب لمس کن.", en: "The order: star, triangle, circle — tap the buttons in that same order." },
+    ],
+    solution: { fa: "سه نماد نمایش‌داده‌شده را به همان ترتیب لمس کن.", en: "Touch the three shown symbols in the same order." },
+    difficulty: "medium",
+    mechanic: "Memory (Sequence)",
+  },
+  {
+    id: 229,
+    world: 25,
+    name: { fa: "حباب بزرگ", en: "The Big Bubble" },
+    question: {
+      fa: "حباب بزرگ جلوی دستگاه را گرفته است.",
+      en: "A big bubble is blocking the device.",
+    },
+    hints: [
+      { fa: "حباب روی صفحهٔ دستگاه نشسته و هیچ دکمه‌ای دیده نمی‌شود.", en: "A bubble sits on the device's panel, hiding every button." },
+      { fa: "دستگاه زیر فشار است؛ شیر کناری می‌تواند فشار را خالی کند.", en: "The device is under pressure; the side valve can let the pressure out." },
+      { fa: "چرخِ شیر را لمس کن تا هیس‌هیس کند؛ حباب کوچک می‌شود و می‌ترکد.", en: "Tap the valve wheel — it hisses, the bubble shrinks and pops." },
+    ],
+    solution: { fa: "شیر خروجی را باز کن تا فشار کم شود و حباب از بین برود.", en: "Open the outlet valve to release the pressure and pop the bubble." },
+    difficulty: "easy",
+    mechanic: "Touch (Valve)",
+  },
+  {
+    id: 230,
+    world: 25,
+    name: { fa: "سایهٔ ربات", en: "The Robot's Shadow" },
+    question: {
+      fa: "کدام سایه متعلق به ربات است؟",
+      en: "Which shadow belongs to the robot?",
+    },
+    hints: [
+      { fa: "سه سایه روی دیوار است اما فقط یکی آنتن دارد.", en: "Three shadows are on the wall, but only one wears an antenna." },
+      { fa: "ربات ما دو بازو و یک آنتن گرد دارد؛ سایهٔ درست باید همین‌ها را نشان بدهد.", en: "Our robot has two arms and a round antenna; the true shadow must show them." },
+      { fa: "سایهٔ وسطی آنتن و هر دو بازو را دارد؛ همان مال ربات است.", en: "The middle shadow keeps the antenna and both arms — that one is the robot's." },
+    ],
+    solution: { fa: "سایه‌ای را انتخاب کن که با شکل آنتن و بازوهای ربات هماهنگ است.", en: "Choose the shadow that matches the robot's antenna and arms." },
+    difficulty: "easy",
+    mechanic: "Match (Shadow)",
+  },
+  {
+    id: 231,
+    world: 25,
+    name: { fa: "دو باتری", en: "Two Batteries" },
+    question: {
+      fa: "دستگاه باید فقط با دو باتری روشن شود.",
+      en: "The device must run on exactly two batteries.",
+    },
+    hints: [
+      { fa: "داخل محفظه علامت + و − دیده می‌شود؛ باتری‌ها هم علامت دارند.", en: "Inside the compartment you can see + and − marks; the batteries have signs too." },
+      { fa: "یک خانه + بالا می‌خواهد و خانهٔ دیگر − بالا؛ با لمس، باتری برمی‌گردد.", en: "One slot wants + up and the other wants − up; tapping flips a battery around." },
+      { fa: "باتری اول را با + بالا در خانهٔ چپ بگذار؛ دومی را اول لمس کن تا برگردد، بعد در خانهٔ راست.", en: "Place the first battery plus-up in the left slot; tap the second to flip it, then place it in the right slot." },
+    ],
+    solution: { fa: "دو باتری را در جهت مثبت و منفی صحیح داخل محفظه قرار بده.", en: "Place the two batteries in the compartment with the correct +/− orientation." },
+    difficulty: "medium",
+    mechanic: "Drag (Batteries)",
+  },
+  {
+    id: 232,
+    world: 25,
+    name: { fa: "جعبهٔ ابزار", en: "The Toolbox" },
+    question: {
+      fa: "مادهٔ گمشدهٔ آزمایش کجاست؟",
+      en: "Where is the experiment's missing substance?",
+    },
+    hints: [
+      { fa: "جعبهٔ ابزار در است؛ اول باید بازش کنی.", en: "The toolbox is shut; open it first." },
+      { fa: "پشت ابزارها چیزی برق می‌زند؛ ابزارها را کنار بزن.", en: "Something glints behind the tools; move the tools aside." },
+      { fa: "شیشهٔ کوچک پشت آچار است؛ ابزار را کنار بزن و شیشه را لمس کن.", en: "The little jar sits behind the wrench — move the tool aside and tap the jar." },
+    ],
+    solution: { fa: "جعبه ابزار را باز کن؛ ماده داخل ظرف کوچک پشت ابزارهاست.", en: "Open the toolbox; the substance is inside the small jar behind the tools." },
+    difficulty: "easy",
+    mechanic: "Hidden Object",
   },
 ];
 
