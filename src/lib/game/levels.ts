@@ -179,6 +179,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#009688",
     soft: "#DFF3F1",
   },
+  {
+    id: 23,
+    name: { fa: "آزمایشگاه", en: "The Lab" },
+    desc: {
+      fa: "حباب‌های جوشان، ربات‌ها، لوله‌ها، یخ، سیم‌کشی و دفتر آزمایش؛ آزمایشگاه معماهاست!",
+      en: "Boiling bubbles, robots, pipes, ice, wiring and a lab notebook; laboratory puzzles are here!",
+    },
+    color: "#EF6C00",
+    soft: "#FDEBDD",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -3259,6 +3269,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "محلول ارغوانی و محلول زرد را در ارلن ترکیب کن تا قرمز خالص ساخته شود.", en: "Mix the magenta and yellow solutions in the flask to create pure red." },
     difficulty: "medium",
     mechanic: "Color Mixing",
+  },
+  {
+    id: 203,
+    world: 23,
+    name: { fa: "حباب‌های زیاد!", en: "Too Many Bubbles!" },
+    question: {
+      fa: "حباب‌های داخل ظرف بیش از حد زیاد شده‌اند! کاری بکن که جوشش متوقف شود.",
+      en: "The pot is bubbling way too much! Do something to stop the boiling.",
+    },
+    hints: [
+      { fa: "همه‌چیز را لمس نکن! مشکل از پایین ظرف می‌آید.", en: "Do not tap everything! The trouble comes from under the pot." },
+      { fa: "شعلهٔ زیر ظرف خیلی بلند است؛ آن را کم کن.", en: "The flame under the pot is way too tall — turn it down." },
+      { fa: "دستهٔ شعله را سه بار لمس کن تا کوره آرام بگیرد و حباب‌ها بخوابند.", en: "Tap the flame knob three times; the stove calms down and the bubbles settle." },
+    ],
+    solution: { fa: "شعله زیر ظرف را کم کن تا جوشش متوقف شود.", en: "Turn the flame down under the pot to stop the boiling." },
+    difficulty: "easy",
+    mechanic: "Touch",
+  },
+  {
+    id: 204,
+    world: 23,
+    name: { fa: "ربات بی‌حرکت", en: "The Stuck Robot" },
+    question: {
+      fa: "ربات نمی‌تواند حرکت کند! کاری بکن که راه بیفتد.",
+      en: "The robot cannot move! Make it roll again.",
+    },
+    hints: [
+      { fa: "ربات بی‌تاب می‌لرزد؛ چیزی کم دارد.", en: "The robot wobbles helplessly — something is missing." },
+      { fa: "یک چرخ روی زمین افتاده و محور ربات خالی است.", en: "A wheel lies on the floor and the robot's axle is empty." },
+      { fa: "چرخ را بکش و روی محور خالی ربات رها کن تا راه بیفتد.", en: "Drag the wheel and drop it on the robot's empty axle — off it goes!" },
+    ],
+    solution: { fa: "چرخ جداشده را به محور ربات وصل کن.", en: "Attach the detached wheel to the robot's axle." },
+    difficulty: "easy",
+    mechanic: "Combine (Objects)",
+  },
+  {
+    id: 205,
+    world: 23,
+    name: { fa: "لولهٔ درست", en: "The Right Pipe" },
+    question: {
+      fa: "کدام لوله به ظرف اصلی متصل است؟ مسیر را دنبال کن و ظرف درست را انتخاب کن.",
+      en: "Which pipe is connected to the main tank? Trace the paths and pick the right jar.",
+    },
+    hints: [
+      { fa: "از بالای ظرف اصلی شروع کن و مسیر هر لوله را تا پایین دنبال کن.", en: "Start at the main tank and follow each pipe all the way down." },
+      { fa: "دو لوله وسط راه قطع می‌شوند؛ فقط یکی تا آخر ادامه دارد.", en: "Two pipes break midway; only one runs all the way to its jar." },
+      { fa: "لولهٔ سالم به ظرف زرد می‌رسد؛ ظرف زرد را لمس کن.", en: "The intact pipe leads to the yellow jar — tap the yellow jar." },
+    ],
+    solution: { fa: "مسیر لوله را از ابتدا دنبال کن؛ لولهٔ بدون قطعی به ظرف زرد می‌رسد.", en: "Trace each pipe from the start; only the unbroken one feeds the yellow jar." },
+    difficulty: "medium",
+    mechanic: "Observe (Trace)",
+  },
+  {
+    id: 206,
+    world: 23,
+    name: { fa: "خنک‌کننده", en: "Cool It Down" },
+    question: {
+      fa: "دانشمند می‌خواهد یک ماده را سرد کند! ظرف داغ را چه باید بکند؟",
+      en: "The scientist needs to cool a substance down! What should she do with the hot bowl?",
+    },
+    hints: [
+      { fa: "مادهٔ داخل ظرف داغ است و بخار می‌کند؛ جایی برای خنک شدن لازم دارد.", en: "The substance is hot and steaming; it needs somewhere to cool." },
+      { fa: "جعبهٔ یخ گوشهٔ آزمایشگاه پر از مکعب یخ و برف است.", en: "The ice box in the corner is full of ice cubes and snow." },
+      { fa: "ظرف بخار را بکش و داخل محفظهٔ یخ رها کن؛ بخارها محو می‌شوند.", en: "Drag the steaming bowl into the ice chamber and the steam fades away." },
+    ],
+    solution: { fa: "ظرف را داخل محفظهٔ یخ قرار بده.", en: "Put the bowl inside the ice chamber." },
+    difficulty: "easy",
+    mechanic: "Drag (Cool)",
+  },
+  {
+    id: 207,
+    world: 23,
+    name: { fa: "نمایشگر اشتباه", en: "The Wrong Display" },
+    question: {
+      fa: "عدد روی نمایشگر اشتباه است! سیم‌های رنگی را طبق دفترچه به ترتیب صحیح وصل کن.",
+      en: "The number on the display is wrong! Connect the colored wires in the correct order, just like the notebook says.",
+    },
+    hints: [
+      { fa: "روی نمایشگر عدد غلط می‌درخشد؛ سیم‌ها سر جای درست وصل نشده‌اند.", en: "The display glows a wrong number; the wires are not in the right places." },
+      { fa: "دفترچهٔ کنار دستگاه می‌گوید هر سیم رنگی به کدام شماره وصل شود.", en: "The little notebook beside the device says which colored wire goes to which number." },
+      { fa: "قرمز به ۱، سبز به ۲ و زرد به ۳؛ وقتی همه وصل شد، نمایشگر ۱۲۳ را نشان می‌دهد!", en: "Red to 1, green to 2, yellow to 3 — then the display happily shows 123!" },
+    ],
+    solution: { fa: "سیم‌ها را به ترتیب صحیح وصل کن: قرمز=۱، سبز=۲، زرد=۳ تا عدد درست نمایش داده شود.", en: "Wire them in the correct order: red=1, green=2, yellow=3 — the display then shows the right number." },
+    difficulty: "hard",
+    mechanic: "Logic (Wires)",
+  },
+  {
+    id: 208,
+    world: 23,
+    name: { fa: "دفتر آزمایش", en: "The Lab Notebook" },
+    question: {
+      fa: "سه ماده باید با هم ترکیب شوند! اما ترتیب ریختن آن‌ها مهم است.",
+      en: "Three substances must be combined! But the pouring order matters.",
+    },
+    hints: [
+      { fa: "قبل از ریختن، دفتر آزمایش باز روی میز را بخوان.", en: "Before pouring anything, read the open lab notebook." },
+      { fa: "ترتیب در دفتر نوشته شده: اول آبی، بعد زرد، آخر قرمز.", en: "The notebook lists the order: first blue, then yellow, last red." },
+      { fa: "سه ظرف رنگی را به همان ترتیب داخل دیگ بریز تا مخلوط سبز شود.", en: "Pour the three jars into the pot in that exact order to make a green mix." },
+    ],
+    solution: { fa: "مواد را طبق ترتیب نوشته‌شده در دفتر آزمایش داخل ظرف بریز: آبی، زرد، قرمز.", en: "Pour the substances in the notebook's order: blue, yellow, then red." },
+    difficulty: "medium",
+    mechanic: "Order (Recipe)",
+  },
+  {
+    id: 209,
+    world: 23,
+    name: { fa: "ربات گم‌شده", en: "The Lost Robot" },
+    question: {
+      fa: "ربات گم شده؛ پیدایش کن! جاهای مشکوک آزمایشگاه را بگرد.",
+      en: "The robot is lost — find it! Search the suspicious spots of the lab.",
+    },
+    hints: [
+      { fa: "چند جای آزمایشگاه را بگرد؛ ربات جایی پنهان شده است.", en: "Search the lab — the robot is hiding somewhere." },
+      { fa: "محفظهٔ فلزی کمی صدا می‌دهد... انگار چیزی داخلش است!", en: "The metal cabinet makes a tiny sound... something is inside!" },
+      { fa: "درِ محفظهٔ فلزی را لمس کن تا باز شود؛ ربات کوچک داخل آن نشسته!", en: "Tap the metal cabinet door to open it — the little robot sits inside!" },
+    ],
+    solution: { fa: "درِ محفظهٔ فلزی را باز کن؛ ربات داخل آن پنهان شده است.", en: "Open the metal cabinet; the robot is hiding inside it." },
+    difficulty: "easy",
+    mechanic: "Hidden Object",
+  },
+  {
+    id: 210,
+    world: 23,
+    name: { fa: "کدام لامپ داغ‌تر است؟", en: "Which Lamp Is Hotter?" },
+    question: {
+      fa: "سه لامپ روشن است! کدام‌یک داغ‌تر است؟ با دماسنج هم آزمایش را بررسی کن.",
+      en: "Three lamps are glowing! Which one is hotter? Check with the thermometer, too.",
+    },
+    hints: [
+      { fa: "هر سه لامپ روشن‌اند، اما درخشش آن‌ها یکی نیست.", en: "All three lamps are on, but their glow is not the same." },
+      { fa: "دماسنج را کنار هر لامپ بگیر تا دمای واقعی را ببینی.", en: "Hold the thermometer by each lamp to read its true heat." },
+      { fa: "لامپ نارنجی با هالهٔ بزرگ، داغ‌ترین است (۹۵ درجه)؛ همان را لمس کن.", en: "The orange lamp with the big halo is hottest (95°) — tap that one." },
+    ],
+    solution: { fa: "لامپی که نور و درخشش بیشتری دارد داغ‌تر است؛ دماسنج هم تأیید می‌کند.", en: "The lamp with the strongest glow is the hottest — the thermometer confirms it." },
+    difficulty: "medium",
+    mechanic: "Observe (Measure)",
+  },
+  {
+    id: 211,
+    world: 23,
+    name: { fa: "نسبت آزمایش", en: "The Right Ratio" },
+    question: {
+      fa: "محلول سبز باید به رنگ بنفش تبدیل شود! طبق راهنمای آزمایش، قطره‌ها را با نسبت درست اضافه کن.",
+      en: "The green solution must turn purple! Add drops in the right ratio, exactly as the experiment guide says.",
+    },
+    hints: [
+      { fa: "بدون راهنما قطره نریز؛ نسبت ماده‌ها خیلی مهم است.", en: "Do not drop anything without the guide — the ratio really matters." },
+      { fa: "راهنمای آزمایش می‌گوید: دو قطره قرمز و یک قطره آبی.", en: "The experiment guide says: two red drops and one blue drop." },
+      { fa: "دو بار قطره‌چن قرمز و یک بار قطره‌چن آبی را لمس کن تا محلول بنفش شود.", en: "Tap the red dropper twice and the blue dropper once to turn the solution purple." },
+    ],
+    solution: { fa: "طبق راهنما ۲ قطره قرمز و ۱ قطره آبی اضافه کن تا محلول بنفش شود.", en: "Follow the guide: 2 red drops and 1 blue drop turn the solution purple." },
+    difficulty: "hard",
+    mechanic: "Ratio (Drops)",
+  },
+  {
+    id: 212,
+    world: 23,
+    name: { fa: "دستگاه خاموش", en: "The Broken Machine" },
+    question: {
+      fa: "دستگاه آزمایشگاه از کار افتاده است! چه کاری باید انجام شود تا روشن شود؟",
+      en: "The lab machine has broken down! What must be done to start it again?",
+    },
+    hints: [
+      { fa: "دستگاه بدون یک قطعه روشن نمی‌شود؛ قطعهٔ جاافتاده را پیدا کن.", en: "The machine will not start without one missing part — find it." },
+      { fa: "اهرم روی نیمکت افتاده و جای اهرم روی دستگاه خالی است.", en: "The lever lies on the bench and the machine has an empty lever slot." },
+      { fa: "اهرم را در جای خود جا بزن، بعد دکمهٔ سبز شروع را لمس کن تا دستگاه روشن شود.", en: "Slot the lever in place, then tap the green START button to bring the machine to life!" },
+    ],
+    solution: { fa: "اهرم آزادشده را در جای خود قرار بده و بعد دکمهٔ شروع را بزن.", en: "Put the freed lever back in its slot, then press the start button." },
+    difficulty: "medium",
+    mechanic: "Drag (Lever)",
   },
 ];
 
