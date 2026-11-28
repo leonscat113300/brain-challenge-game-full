@@ -173,8 +173,8 @@ export default function Level177({ lang, solved, onSolved, onMistake, onProgress
         onClick={pressSwitch}
         disabled={solved}
         aria-label={lang === "fa" ? "کلید برق" : "power switch"}
-        className="btn-chunky absolute border-[3px] border-[#3B2E5A] bg-white px-3 py-3"
-        style={{ left: "8%", bottom: "10%", width: "20%" }}
+        className="btn-chunky border-[3px] border-[#3B2E5A] bg-white px-3 py-3"
+        style={{ position: "absolute", left: "8%", bottom: "10%", width: "20%" }}
       >
         <span className="flex items-center justify-center gap-1.5">
           <span className="grid h-10 w-10 place-items-center rounded-full border-[3px] border-[#3B2E5A]" style={{ background: lightsOn ? "#4CAF50" : "#C9C3D8", transition: "background .4s ease" }}>

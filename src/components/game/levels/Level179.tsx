@@ -55,6 +55,7 @@ export default function Level179({ lang, solved, onSolved, onMistake, onProgress
   const eraserRef = useRef<HTMLDivElement | null>(null);
   const blotRef = useRef<HTMLDivElement | null>(null);
   const last = useRef({ x: 0, y: 0 });
+  const scrubRef = useRef(0);
   const start = useRef({ px: 0, py: 0 });
   const timers = useRef<Array<ReturnType<typeof setTimeout>>>([]);
   useEffect(() => () => timers.current.forEach(clearTimeout), []);
@@ -88,24 +89,23 @@ export default function Level179({ lang, solved, onSolved, onMistake, onProgress
     const moved = Math.hypot(e.clientX - last.current.x, e.clientY - last.current.y);
     last.current = { x: e.clientX, y: e.clientY };
     if (drag.which === "ink") {
-      setScrub((v) => {
-        const next = Math.min(1, v + moved * 0.0035);
-        onProgress(next * 0.9);
-        if (next >= 1 && !doneRef.current) {
-          doneRef.current = true;
-          setClean(true);
-          sfx.sparkle();
-          timers.current.push(setTimeout(() => sfx.fanfare(), 600));
-          timers.current.push(
-            setTimeout(() => {
-              onProgress(1);
-              setDone(true);
-              onSolved();
-            }, 1500)
-          );
-        }
-        return next;
-      });
+      const next = Math.min(1, scrubRef.current + moved * 0.0035);
+      scrubRef.current = next;
+      setScrub(next);
+      onProgress(next * 0.9);
+      if (next >= 1 && !doneRef.current) {
+        doneRef.current = true;
+        setClean(true);
+        sfx.sparkle();
+        timers.current.push(setTimeout(() => sfx.fanfare(), 600));
+        timers.current.push(
+          setTimeout(() => {
+            onProgress(1);
+            setDone(true);
+            onSolved();
+          }, 1500)
+        );
+      }
     } else {
       /* the regular eraser smears ink instead of removing it */
       sfx.fail();

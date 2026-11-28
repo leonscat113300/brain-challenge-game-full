@@ -159,6 +159,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#7B1FA2",
     soft: "#EFE3F7",
   },
+  {
+    id: 21,
+    name: { fa: "روز امتحان", en: "Exam Day" },
+    desc: {
+      fa: "بطری‌ها، برگه‌های امتحان، گچ، کتاب و چرخ گاری؛ روز امتحان معماهاست!",
+      en: "Bottles, exam papers, chalk, books and a wagon wheel; exam-day puzzles are here!",
+    },
+    color: "#C0392B",
+    soft: "#FAE3E0",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -2899,6 +2909,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "تختهٔ چوبی را روی گودال بگذار تا پل شود و آرمان از روی آن رد شود.", en: "Place the wooden board over the pit to build a bridge so Arman can cross it." },
     difficulty: "medium",
     mechanic: "Drag (bridge)",
+  },
+  {
+    id: 183,
+    world: 21,
+    name: { fa: "زنگ تفریح است، اما هیچ‌کس از کلاس بیرون نمی‌رود.", en: "Nobody Leaves for Recess" },
+    question: {
+      fa: "زنگ تفریح است، اما هیچ‌کس از کلاس بیرون نمی‌رود! ساعت کلاس عقب مانده؛ عقربه‌ها را جلو ببر تا زمان زنگ تفریح را نشان بدهد و بعد روی کارت زنگ تفریح بزن.",
+      en: "It is recess but nobody leaves the classroom! The class clock is running late; move the hands forward to the recess time, then tap the recess card.",
+    },
+    hints: [
+      { fa: "کارتِ زنگ تفریح، ساعت دقیق آن را نوشته است.", en: "The recess card shows the exact recess time." },
+      { fa: "عقربهٔ بلند باید روی ۶ بایستد و عقربهٔ کوتاه روی ۱۰.", en: "The long hand must stand on 6 and the short hand on 10." },
+      { fa: "زنگ تفریح ساعت ۱۰:۳۰ است؛ عقربهٔ کوتاه را روی ۱۰ و بلند را روی ۶ بگذار و کارت را بزن!", en: "Recess is at 10:30; set the short hand on 10, the long hand on 6, then tap the card!" },
+    ],
+    solution: { fa: "ساعت را روی ۱۰:۳۰ تنظیم کن تا زنگ تفریح اعلام شود و همه بیرون بروند.", en: "Set the clock to 10:30 so recess is announced and everyone heads out." },
+    difficulty: "medium",
+    mechanic: "Rotate",
+  },
+  {
+    id: 184,
+    world: 21,
+    name: { fa: "کدام بطری آب پرتر است؟", en: "Which Bottle Is Fuller?" },
+    question: {
+      fa: "سه بطری آب روی میز است، اما شکل‌هایشان فریب می‌دهد! هر بطری را کج کن تا سطح واقعی آبش معلوم شود، بعد پرترین را لمس کن.",
+      en: "Three water bottles sit on the table, but their shapes deceive! Tilt each bottle to reveal its real water level, then tap the fullest one.",
+    },
+    hints: [
+      { fa: "گردنِ باریک همیشه یعنی آب بیشتر نیست؛ سطح آب را با اندازهٔ بطری مقایسه کن.", en: "A narrow neck does not always mean more water; compare the level to the bottle's size." },
+      { fa: "بطری وسطِ پهن‌تر، آبش پایین‌تر از آنچه به نظر می‌رسد است... یا شاید بیشتر؟ بعد از کج‌کردن ببین.", en: "The wider middle bottle holds less than it seems... or maybe more? Tilt and see." },
+      { fa: "بعد از کج‌کردن هر سه، بطری پهنِ وسطی بیشترین آب را دارد؛ روی آن بزن!", en: "After tilting all three, the wide middle bottle has the most water; tap it!" },
+    ],
+    solution: { fa: "هر سه بطری را کج کن؛ سطح واقعی آب نشان می‌دهد بطری پهن وسطی پرترین است.", en: "Tilt all three bottles; the real water level shows the wide middle bottle is the fullest." },
+    difficulty: "medium",
+    mechanic: "Observe",
+  },
+  {
+    id: 185,
+    world: 21,
+    name: { fa: "برگه‌های امتحان با هم قاطی شده‌اند.", en: "The Mixed-Up Exam Papers" },
+    question: {
+      fa: "برگه‌های امتحان قاطی شده‌اند! هر برگه را بکش و به دانش‌آموزی بده که نامش بالای برگه نوشته شده است.",
+      en: "The exam papers got mixed up! Drag each paper to the student whose name is written on top of it.",
+    },
+    hints: [
+      { fa: "نام بالای هر برگه با نام روی شناسنامهٔ یکی از دانش‌آموزها یکی است.", en: "Each paper's name matches the name tag of one of the students." },
+      { fa: "به شناسنامهٔ زرد و آبی روی لباس دانش‌آموزها نگاه کن.", en: "Look at the yellow and blue name tags on the students' shirts." },
+      { fa: "برگهٔ «آرمان» برای پسر پیراهن‌نارنجی، برگهٔ «سارا» برای دختر پیراهن‌فیروزه‌ای و برگهٔ «رضا» برای پسر پیراهن‌سبز است!", en: "The «آرمان» paper goes to the orange-shirt boy, «سارا» to the teal-dress girl and «رضا» to the green-shirt boy!" },
+    ],
+    solution: { fa: "هر برگه را با نام دانش‌آموز بالای آن تطبیق بده: آرمان، سارا، رضا.", en: "Match each paper with the student named on top: Arman, Sara, Reza." },
+    difficulty: "easy",
+    mechanic: "Match",
+  },
+  {
+    id: 186,
+    world: 21,
+    name: { fa: "گچ معلم تمام شده؛ یک گچ جدید پیدا کن.", en: "Find the New Chalk" },
+    question: {
+      fa: "گچ معلم تمام شده و لبهٔ تخته خالی است! کشوی زیر میز را باز کن، جعبه را پیدا کن و گچ نو را بیرون بیاور.",
+      en: "The teacher is out of chalk and the board ledge is empty! Open the desk drawer, find the box and take out the new chalk.",
+    },
+    hints: [
+      { fa: "گچ روی میز نیست؛ جایی تاریک‌تر و پایین‌تر را بگرد.", en: "The chalk is not on the desk; search somewhere lower and darker." },
+      { fa: "کشوی زیر میز معلم را لمس کن تا باز شود.", en: "Tap the drawer under the teacher's desk to open it." },
+      { fa: "داخل کشو یک جعبه است؛ جعبه را باز کن و گچ سفید داخلش را لمس کن!", en: "There is a box inside the drawer; open it and tap the white chalk inside!" },
+    ],
+    solution: { fa: "کشو را باز کن، جعبه را باز کن و گچ را از داخلش بیرون بیاور.", en: "Open the drawer, open the box and take the chalk out of it." },
+    difficulty: "easy",
+    mechanic: "Hidden Object",
+  },
+  {
+    id: 187,
+    world: 21,
+    name: { fa: "دانش‌آموز می‌خواهد جواب را از روی کتاب پیدا کند.", en: "Find the Answer in the Book" },
+    question: {
+      fa: "سؤال امتحان یک تصویر دارد! کتاب را باز کن و صفحه‌ای را انتخاب کن که تصویر سؤال در آن وجود دارد تا جواب پیدا شود.",
+      en: "The exam question has a picture! Open the book and pick the page that contains the question's picture to find the answer.",
+    },
+    hints: [
+      { fa: "به تصویر بالای سؤال امتحان نگاه کن؛ همان شکل باید در صفحهٔ کتاب باشد.", en: "Look at the picture on the exam question; the same one must be on a book page." },
+      { fa: "سؤال با سیب‌ها حساب می‌شود؛ دنبال صفحهٔ سیب‌ها بگرد.", en: "The question counts apples; look for the page with apples." },
+      { fa: "کتاب را باز کن و صفحه‌ای که سیب قرمز رویش کشیده شده را لمس کن!", en: "Open the book and tap the page with the red apple drawn on it!" },
+    ],
+    solution: { fa: "کتاب را باز کن و صفحهٔ دارای تصویر سیب (تصویر سؤال) را انتخاب کن.", en: "Open the book and choose the page showing the apple (the question's picture)." },
+    difficulty: "medium",
+    mechanic: "Search",
+  },
+  {
+    id: 188,
+    world: 21,
+    name: { fa: "کدام عدد باید جای علامت سؤال قرار بگیرد؟", en: "Which Number Comes Next?" },
+    question: {
+      fa: "روی تخته نوشته شده: ۲، ۴، ۸، ۱۶، ؟ حرف‌عددِ درست را پیدا کن، بلوکش را بکش و در خانهٔ علامت سؤال بگذار.",
+      en: "The board says: 2, 4, 8, 16, ? Find the right number, drag its block and drop it into the question-mark slot.",
+    },
+    hints: [
+      { fa: "بین هر دو عددِ کنار هم یک رابطهٔ ثابت هست؛ دو تا از هم کم کن.", en: "Neighbouring numbers share one fixed rule; compare pairs." },
+      { fa: "هر عدد دو برابر عدد قبلی‌اش است.", en: "Every number is double the one before it." },
+      { fa: "۱۶ ضربدر ۲ می‌شود ۳۲؛ بلوک ۳۲ را در خانهٔ علامت سؤال بگذار!", en: "16 times 2 makes 32; drop the 32 block into the question-mark slot!" },
+    ],
+    solution: { fa: "عدد ۳۲ را جای علامت سؤال بگذار؛ هر عدد دو برابر قبلی است.", en: "Put 32 in the question-mark slot; each number doubles the previous one." },
+    difficulty: "medium",
+    mechanic: "Number Pattern",
+  },
+  {
+    id: 189,
+    world: 21,
+    name: { fa: "دو دانش‌آموز بر سر یک صندلی دعوا می‌کنند.", en: "Two Students, One Chair" },
+    question: {
+      fa: "دو دانش‌آموز بر سر یک صندلی دعوا می‌کنند! صندلی دوم را از پشت میز بیرون بکش تا هر دو آرام بنشینند.",
+      en: "Two students argue over a single chair! Pull the second chair out from behind the desk so both can sit calmly.",
+    },
+    hints: [
+      { fa: "پشت میز، پایه‌های یک صندلی دیگر پیداست.", en: "Behind the desk, the legs of another chair are peeking out." },
+      { fa: "صندلی قایم‌شده را با انگشت بگیر و به سمت دانش‌آموزِ بی‌صندلی بکش.", en: "Grab the hidden chair with your finger and drag it toward the chairless student." },
+      { fa: "صندلی را از پشت میز بیرون بکش و کنار دانش‌آموز پیراهن‌نارنجی رها کن تا بنشیند!", en: "Pull the chair out from behind the desk and drop it next to the orange-shirt student so he can sit!" },
+    ],
+    solution: { fa: "صندلی دوم را از پشت میز بیرون بکش تا هر دو دانش‌آموز صندلی داشته باشند.", en: "Pull the second chair out from behind the desk so both students have one." },
+    difficulty: "easy",
+    mechanic: "Drag",
+  },
+  {
+    id: 190,
+    world: 21,
+    name: { fa: "معلم به تخته دسترسی ندارد.", en: "The Teacher Cannot Reach the Board" },
+    question: {
+      fa: "معلم می‌خواهد درس بنویسد، اما میز راهش را بسته! میز را بکش و کنار بگذار تا معلم به تخته برسد.",
+      en: "The teacher wants to write the lesson, but a desk blocks the way! Drag the desk aside so the teacher can reach the board.",
+    },
+    hints: [
+      { fa: "معلم پشت میز مانده؛ باید راهِ او باز شود.", en: "The teacher is stuck behind the desk; her path must be cleared." },
+      { fa: "میز را بگیر و به سمت گوشهٔ کلاس بکش.", en: "Grab the desk and drag it toward the corner of the classroom." },
+      { fa: "میز را بکش و کنار گلدان در گوشهٔ چپ رها کن تا معلم به تخته برسد و بنویسد!", en: "Drag the desk and drop it by the plant in the left corner so the teacher can reach the board and write!" },
+    ],
+    solution: { fa: "میز جلوی تخته را کنار بکش تا معلم به تخته دسترسی پیدا کند.", en: "Pull the desk away from the board so the teacher can reach it." },
+    difficulty: "easy",
+    mechanic: "Drag",
+  },
+  {
+    id: 191,
+    world: 21,
+    name: { fa: "کدام شکل می‌تواند چرخ را کامل کند؟", en: "Which Piece Completes the Wheel?" },
+    question: {
+      fa: "چرخ گاری یک لُکّه کم دارد و نمی‌چرخد! قطعهٔ درست را بکش و در قسمت خالی چرخ بگذار تا کامل شود.",
+      en: "The wagon wheel is missing a piece and cannot turn! Drag the right piece into the empty slot to complete it.",
+    },
+    hints: [
+      { fa: "قطعهٔ درست باید دقیقاً شکل و اندازهٔ جای خالی باشد؛ نه کوچک‌تر، نه بزرگ‌تر.", en: "The right piece must exactly match the empty slot's shape and size; not smaller, not bigger." },
+      { fa: "جای خالی، یک برشِ باریکِ دایره‌ای است، نه یک برش بزرگ یا مربع.", en: "The empty slot is a thin circular wedge, not a big wedge or a square." },
+      { fa: "قطعهٔ گوه‌ایِ باریک با کمانِ همان‌اندازهٔ چرخ را بکش و در جای خالی بگذار تا چرخ بچرخد!", en: "Drag the thin wedge with the matching arc and drop it into the slot so the wheel turns!" },
+    ],
+    solution: { fa: "قطعهٔ دایره‌ایِ مناسب (گوهٔ باریک) را در قسمت خالی چرخ قرار بده.", en: "Place the matching circular piece (the thin wedge) into the wheel's empty slot." },
+    difficulty: "medium",
+    mechanic: "Picture Puzzle",
+  },
+  {
+    id: 192,
+    world: 21,
+    name: { fa: "دانش‌آموز می‌خواهد برگه‌اش را تحویل دهد، اما سبد دور است.", en: "The Basket Is Too Far" },
+    question: {
+      fa: "آرمان برگه‌اش را آماده کرده، اما سبد تحویل آن‌طرف کلاس است! برگه را دست‌کاری نکن؛ سبد را به سمت او بکش تا برگه‌اش را بیندازد.",
+      en: "Arman's paper is ready, but the hand-in basket is across the classroom! Leave the paper alone; drag the basket toward him so he can drop it in.",
+    },
+    hints: [
+      { fa: "برگه دست آدم را می‌سوزد! چیز دیگری باید جابه‌جا شود.", en: "Do not touch the paper! Something else should move instead." },
+      { fa: "سبد چوبی روی میز معلم قابل جابه‌جایی است.", en: "The wooden basket on the teacher's desk can be moved." },
+      { fa: "سبد را بکش و کنار آرمان رها کن؛ خودش برگه را داخل سبد می‌اندازد!", en: "Drag the basket and drop it next to Arman; he will drop his paper right in!" },
+    ],
+    solution: { fa: "سبد را به سمت دانش‌آموز بکش تا برگه‌اش را در آن بیندازد.", en: "Drag the basket toward the student so he can drop his paper into it." },
+    difficulty: "medium",
+    mechanic: "Drag (trick)",
   },
 ];
 

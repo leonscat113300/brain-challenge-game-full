@@ -145,7 +145,7 @@ interface GameState {
   setAdOpen: (v: boolean) => void;
 }
 
-export const TOTAL_LEVELS = 182;
+export const TOTAL_LEVELS = 192;
 export const BRANDED_TOTAL = 600;
 export const SKIP_COST = 50;
 export const HINT_COSTS = { 1: 25, 2: 50, 3: 100 } as const;
@@ -373,10 +373,10 @@ export const useGameStore = create<GameState>()(
     }),
     {
       name: "brain-challenge-save-r2",
-      /* v6: strict progressive unlock — unlocked is re-derived from real progress,
-         so no level beyond (highest solved + 1) can be open.
+      /* v7: re-derive unlocked on load so growing the level catalogue
+         (new batches) extends allUnlocked saves to the new TOTAL_LEVELS.
          Exception: the shop purchase allUnlocked keeps every level open forever. */
-      version: 6,
+      version: 7,
       migrate: (persisted) => {
         const p = (persisted ?? {}) as Partial<GameState>;
         const prog = (p.progress ?? {}) as Record<number, number>;

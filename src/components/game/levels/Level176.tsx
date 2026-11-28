@@ -24,6 +24,8 @@ function Hand({
   color,
   knob,
   onDown,
+  onMove,
+  onUp,
   grabbing,
   glow,
 }: {
@@ -33,6 +35,8 @@ function Hand({
   color: string;
   knob: "hour" | "minute";
   onDown: (e: React.PointerEvent, knob: "hour" | "minute") => void;
+  onMove: (e: React.PointerEvent) => void;
+  onUp: () => void;
   grabbing: boolean;
   glow: boolean;
 }) {
@@ -41,6 +45,9 @@ function Hand({
       role="button"
       aria-label={knob === "hour" ? "عقربهٔ ساعت" : "عقربهٔ دقیقه"}
       onPointerDown={(e) => onDown(e, knob)}
+      onPointerMove={onMove}
+      onPointerUp={onUp}
+      onPointerCancel={onUp}
       className="absolute cursor-grab"
       style={{
         left: "50%",
@@ -187,8 +194,8 @@ export default function Level176({ lang, solved, onSolved, onMistake, onProgress
           );
         })}
         {/* hands */}
-        <Hand deg={hourDeg} length={30} width={9} color="#6C4AB6" knob="hour" onDown={onHandDown} grabbing={grab === "hour"} glow={hintPulse > 0 && !solved} />
-        <Hand deg={minDeg} length={40} width={7} color="#FF6B81" knob="minute" onDown={onHandDown} grabbing={grab === "minute"} glow={hintPulse > 0 && !solved} />
+        <Hand deg={hourDeg} length={30} width={9} color="#6C4AB6" knob="hour" onDown={onHandDown} onMove={onHandMove} onUp={onHandUp} grabbing={grab === "hour"} glow={hintPulse > 0 && !solved} />
+        <Hand deg={minDeg} length={40} width={7} color="#FF6B81" knob="minute" onDown={onHandDown} onMove={onHandMove} onUp={onHandUp} grabbing={grab === "minute"} glow={hintPulse > 0 && !solved} />
         {/* digital time once correct */}
         {done && (
           <div className="absolute inset-0 grid place-items-center" style={{ animation: "pop-in .4s ease both" }}>
