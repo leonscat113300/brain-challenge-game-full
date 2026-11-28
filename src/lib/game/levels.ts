@@ -149,6 +149,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#E07A5F",
     soft: "#FBE3DC",
   },
+  {
+    id: 20,
+    name: { fa: "زنگ تفریح", en: "Recess Time" },
+    desc: {
+      fa: "صف، کیف‌ها، توپ، ساعت کلاس و پل چوبی؛ زنگ تفریح معماهاست!",
+      en: "Lines, backpacks, balls, the class clock and a wooden bridge; recess puzzle time!",
+    },
+    color: "#7B1FA2",
+    soft: "#EFE3F7",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -2719,6 +2729,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "عینک را از روی میز بردار و به معلم بده تا تخته را ببیند.", en: "Take the glasses from the desk and give them to the teacher so she can see the board." },
     difficulty: "medium",
     mechanic: "Drag",
+  },
+  {
+    id: 173,
+    world: 20,
+    name: { fa: "سه دانش‌آموز باید در صف بایستند.", en: "Line Up by Height" },
+    question: {
+      fa: "سه دانش‌آموز باید از کوتاه‌ترین تا بلندترین در صف بایستند! هر کدام را بکش و روی پلهٔ هم‌قدِ خودش در صف بگذار.",
+      en: "Three students must line up from shortest to tallest! Drag each one onto the step that matches their height.",
+    },
+    hints: [
+      { fa: "به قد دانش‌آموزها نگاه کن؛ پله‌های صف هم از کوچک به بزرگ چیده شده‌اند.", en: "Look at the students' heights; the line's steps are arranged from small to big too." },
+      { fa: "کوتاه‌ترین دانش‌آموز باید روی کوچک‌ترین پله بایستد.", en: "The shortest student should stand on the smallest step." },
+      { fa: "پسر پیراهن‌قرمز کوتاه‌ترین است، دختر لباس‌فیروزه‌ای وسط و پسر پیراهن‌سبز بلندترین؛ هر کدام را روی پلهٔ هم‌قدش بگذار!", en: "The red-shirt boy is the shortest, the teal-dress girl is in the middle and the green-shirt boy is the tallest; put each one on the matching step!" },
+    ],
+    solution: { fa: "دانش‌آموزها را از کوتاه به بلند روی پله‌های صف بچین: قرمز، فیروزه‌ای، سبز.", en: "Line the students up from shortest to tallest on the steps: red, teal, green." },
+    difficulty: "easy",
+    mechanic: "Sorting",
+  },
+  {
+    id: 174,
+    world: 20,
+    name: { fa: "کدام کیف متعلق به دانش‌آموز ورزشکار است؟", en: "Which Bag Is the Athlete's?" },
+    question: {
+      fa: "سه کیف روی قفسه آویزان است! کیف دانش‌آموز ورزشکار را پیدا کن و لمس کن؛ چیزی که از داخل کیف‌ها دیده می‌شود به تو کمک می‌کند.",
+      en: "Three backpacks hang on the shelf! Find and tap the athlete's backpack; what peeks out of the bags will help you.",
+    },
+    hints: [
+      { fa: "ورزشکار همیشه وسایل ورزشی‌اش را همراه دارد.", en: "An athlete always carries sports gear along." },
+      { fa: "سرِ هر کیف را نگاه کن؛ وسایل بیرون‌زده از هر کیف را با هم مقایسه کن.", en: "Look at the top of each bag; compare the items peeking out of them." },
+      { fa: "فقط از یک کیف، توپ و آستین پیراهن ورزشی بیرون زده؛ همان کیفِ ورزشکار است!", en: "Only one bag has a ball and a sport-jersey sleeve sticking out; that is the athlete's bag!" },
+    ],
+    solution: { fa: "کیف فیروزه‌ای را انتخاب کن؛ توپ و لباس ورزشی از داخلش دیده می‌شود.", en: "Pick the teal bag; a ball and sport clothes are visible inside it." },
+    difficulty: "easy",
+    mechanic: "Observe",
+  },
+  {
+    id: 175,
+    world: 20,
+    name: { fa: "توپ به پشت دیوار افتاده؛ چطور آن را برداریم؟", en: "The Ball Behind the Wall" },
+    question: {
+      fa: "توپِ رضا پشت دیوار حیاط گیر کرده! چوب بلند را از کنار زمین بردار و با آن توپ را از پشت دیوار بیرون بکش.",
+      en: "Reza's ball is stuck behind the yard wall! Grab the long stick from the ground and pull the ball out from behind the wall with it.",
+    },
+    hints: [
+      { fa: "دیوار بلندتر از آن است که با دست برسی؛ یک وسیلهٔ بلند لازم است.", en: "The wall is too tall to reach over; you need something long." },
+      { fa: "چوب بلند روی زمین، کنار جعبه افتاده است.", en: "The long stick is lying on the ground next to the box." },
+      { fa: "چوب را بکش و نوکش را پشت دیوار لای توپ بگذار تا توپ به حیاط برگردد!", en: "Drag the stick and place its tip behind the wall against the ball to bring it back into the yard!" },
+    ],
+    solution: { fa: "چوب بلند را بردار و توپ را با آن از پشت دیوار بیرون بکش.", en: "Take the long stick and pull the ball out from behind the wall with it." },
+    difficulty: "medium",
+    mechanic: "Drag (tool)",
+  },
+  {
+    id: 176,
+    world: 20,
+    name: { fa: "ساعت کلاس عقب مانده است.", en: "The Slow Class Clock" },
+    question: {
+      fa: "ساعت کلاس از زمان واقعی عقب مانده! عقربه‌ها را بچرخان تا ساعت، زمان شروع کلاس را نشان بدهد و بعد زنگ را بزن.",
+      en: "The class clock is running late! Rotate the hands until the clock shows the time class starts, then ring the bell.",
+    },
+    hints: [
+      { fa: "کارت زیر ساعت، زمان دقیق شروع کلاس را نوشته است.", en: "The card below the clock has the exact class start time written on it." },
+      { fa: "عقربهٔ بلند باید روی ۱۲ بایستد و عقربهٔ کوتاه روی ۸.", en: "The long hand must stand on 12 and the short hand on 8." },
+      { fa: "زمان شروع کلاس ۸:۰۰ است؛ عقربهٔ کوتاه را روی ۸ و عقربهٔ بلند را روی ۱۲ بگذار و زنگ را بزن!", en: "Class starts at 8:00; set the short hand on 8 and the long hand on 12, then ring the bell!" },
+    ],
+    solution: { fa: "عقربه‌ها را روی ۸:۰۰ تنظیم کن؛ این زمان شروع کلاس است.", en: "Set the hands to 8:00; that is when class starts." },
+    difficulty: "medium",
+    mechanic: "Rotate",
+  },
+  {
+    id: 177,
+    world: 20,
+    name: { fa: "همه چراغ‌های کلاس باید روشن شوند.", en: "Lights On!" },
+    question: {
+      fa: "کلاس تاریک است و سیم برق یکی از چراغ‌ها قطع شده! دو سرِ سیم را به هم بکش و بعد کلید برق را بزن تا همهٔ چراغ‌ها روشن شوند.",
+      en: "The classroom is dark and one lamp's wire is cut! Drag the two wire ends together, then flip the power switch to light them all.",
+    },
+    hints: [
+      { fa: "کلید بدون برق کار نمی‌کند؛ اول جای دیگری را بگرد.", en: "The switch cannot work without power; look somewhere else first." },
+      { fa: "دو سر سیم قطع‌شده از سقف آویزان است؛ آن‌ها را به هم برسان.", en: "The two ends of the cut wire hang from the ceiling; bring them together." },
+      { fa: "سرِ سیم قرمز را روی سرِ سیم زرد بکش تا وصل شود، بعد کلید سبز روی دیوار را بزن!", en: "Drag the red wire end onto the yellow one to join them, then press the green switch on the wall!" },
+    ],
+    solution: { fa: "دو سر سیم قطع‌شده را وصل کن و بعد کلید برق را بزن تا چراغ‌ها روشن شوند.", en: "Connect the two ends of the broken wire, then flip the power switch to turn the lights on." },
+    difficulty: "medium",
+    mechanic: "Combine + Switch",
+  },
+  {
+    id: 178,
+    world: 20,
+    name: { fa: "کدام دانش‌آموز کفش‌هایش را اشتباه پوشیده؟", en: "Whose Shoes Are Swapped?" },
+    question: {
+      fa: "چهار دانش‌آموز روی نیمکت نشسته‌اند، اما یکی کفش‌هایش را چپ و راست عوضی پوشیده! او را پیدا کن و لمس کن.",
+      en: "Four students sit on the bench, but one has put the shoes on the wrong feet! Find and tap that student.",
+    },
+    hints: [
+      { fa: "به جهت نوک کفشِ هر پا با دقت نگاه کن.", en: "Look closely at the direction each shoe's toe points." },
+      { fa: "در پوشش درست، نوک کفش‌ها به بیرون (سمت بیرونِ هر پا) اشاره می‌کند.", en: "Worn correctly, the shoe toes point outward, away from each other." },
+      { fa: "دانش‌آموزی که نوکِ کفش‌هایش به سمت هم برمی‌گردد، کفش‌ها را عوضی پوشیده؛ روی او بزن!", en: "The student whose shoe toes point toward each other has them on the wrong feet; tap him!" },
+    ],
+    solution: { fa: "دانش‌آموزی که نوک کفش‌هایش به سمت هم اشاره می‌کند کفش‌ها را اشتباه پوشیده است.", en: "The student whose shoe toes point toward each other is wearing them on the wrong feet." },
+    difficulty: "easy",
+    mechanic: "Observe",
+  },
+  {
+    id: 179,
+    world: 20,
+    name: { fa: "روی برگه امتحان لکه جوهر افتاده است.", en: "The Ink Stain" },
+    question: {
+      fa: "لکهٔ جوهر روی برگهٔ امتحان افتاده و نمره زیرش مخفی شده! پاک‌کن مخصوص جوهر را بکش و روی لکه بکش تا برگه تمیز شود.",
+      en: "Ink spilled on the exam paper and the grade under it is hidden! Drag the special ink eraser across the stain to clean the paper.",
+    },
+    hints: [
+      { fa: "پاک‌کن معمولی جوهر را پاک نمی‌کند؛ ابزار درست را انتخاب کن.", en: "A regular eraser will not remove ink; pick the right tool." },
+      { fa: "پاک‌کن فیروزه‌ای با برچسب «جوهر» مخصوص همین کار است.", en: "The teal eraser with the ink label is made for exactly this job." },
+      { fa: "پاک‌کنِ جوهر را بگیر و چند بار روی لکهٔ سرمه‌ای بکش تا لکه کاملاً پاک شود!", en: "Grab the ink eraser and rub it over the navy stain several times until it is completely gone!" },
+    ],
+    solution: { fa: "پاک‌کن مخصوص جوهر را روی لکه بکش تا برگهٔ امتحان تمیز شود.", en: "Rub the special ink eraser over the stain to clean the exam paper." },
+    difficulty: "medium",
+    mechanic: "Drag & Wipe",
+  },
+  {
+    id: 180,
+    world: 20,
+    name: { fa: "معلم می‌خواهد تعداد دانش‌آموزان را بشمارد.", en: "Counting the Class" },
+    question: {
+      fa: "معلم می‌خواهد حضور همه را بشمارد، اما بعضی دانش‌آموزها قایم شده‌اند! پشت نیمکت‌ها و گوشه‌های کلاس را بگرد و همه را پیدا کن.",
+      en: "The teacher wants to count everyone, but some students are hiding! Search behind the desks and around the classroom and find them all.",
+    },
+    hints: [
+      { fa: "فقط نیمکت‌های خالی نیست؛ از پشت بعضی نیمکت‌ها سرهایی پیداست!", en: "They are not just empty desks; heads are peeking from behind some of them!" },
+      { fa: "یک نفر پشت در است، یکی لای گلدان و یکی هم پشت نقشهٔ دیوار.", en: "One is behind the door, one is in the plant pot and one is behind the wall map." },
+      { fa: "۵ نفر قایم شده‌اند: دو نفر پشت نیمکت‌ها، یکی پشت در، یکی لای گلدان و یکی پشت نقشه؛ با ۳ نفرِ پیدا، کل کلاس ۸ نفر است!", en: "5 are hiding: two behind desks, one behind the door, one in the plant and one behind the map; with the 3 visible ones, the class has 8 students!" },
+    ],
+    solution: { fa: "دانش‌آموزان قایم‌شده پشت نیمکت‌ها، در، گلدان و نقشه را پیدا کن؛ کلاس ۸ دانش‌آموز دارد.", en: "Find the students hiding behind the desks, the door, the plant and the map; the class has 8 students." },
+    difficulty: "medium",
+    mechanic: "Hidden Object",
+  },
+  {
+    id: 181,
+    world: 20,
+    name: { fa: "کدام کلمه از حروف به‌هم‌ریخته ساخته می‌شود؟", en: "Unscramble the Word" },
+    question: {
+      fa: "حروف یک واژه روی میز ریخته‌اند! آن‌ها را در خانه‌های خالی مرتب کن تا نام چیزی که در کلاس زیاد خوانده می‌شود ساخته شود.",
+      en: "The letters of a word have scattered on the desk! Arrange them in the empty slots to spell the thing we read a lot in class.",
+    },
+    hints: [
+      { fa: "به تصویر کوچک بالای خانه‌ها نگاه کن؛ همان چیز است.", en: "Look at the little picture above the slots; that is the thing." },
+      { fa: "واژه با حرف «ک» شروع می‌شود و چهار حرف دارد.", en: "The word starts with the letter «ک» and has four letters." },
+      { fa: "ترتیب حروف از راست به چپ: ک، ت، ا، ب — کلمهٔ «کتاب»!", en: "The letter order from right to left is: ک، ت، ا، ب — the word «کتاب» (book)!" },
+    ],
+    solution: { fa: "حروف را به ترتیب ک، ت، ا، ب (از راست به چپ) بچین تا کلمهٔ «کتاب» ساخته شود.", en: "Arrange the letters as ک، ت، ا، ب (right to left) to form the word «کتاب» (book)." },
+    difficulty: "special",
+    mechanic: "Letter Sort",
+  },
+  {
+    id: 182,
+    world: 20,
+    name: { fa: "دانش‌آموز می‌خواهد از روی گودال بپرد.", en: "Jumping Over the Pit" },
+    question: {
+      fa: "یک گودال بزرگ راهِ رسیدن آرمان به زنگ تفریح را بسته! تختهٔ چوبی را بکش و روی گودال بگذار تا پل شود و آرمان رد شود.",
+      en: "A big pit blocks Arman's way to the playground! Drag the wooden board over the pit to turn it into a bridge so Arman can cross.",
+    },
+    hints: [
+      { fa: "این گودال زیادی بزرگ است که بپری؛ به فکر ساختن یک پل باش.", en: "This pit is too big to jump over; think about building a bridge." },
+      { fa: "تختهٔ چوبی بلند کنار دیوار دقیقاً همان چیزی است که لازم داری.", en: "The long wooden board leaning by the wall is exactly what you need." },
+      { fa: "تخته را بکش و طوری روی گودال بگذار که دو سرش به دو طرف زمین برسد؛ آرمان از رویش رد می‌شود!", en: "Drag the board and lay it across the pit so both ends rest on the ground; Arman will walk across!" },
+    ],
+    solution: { fa: "تختهٔ چوبی را روی گودال بگذار تا پل شود و آرمان از روی آن رد شود.", en: "Place the wooden board over the pit to build a bridge so Arman can cross it." },
+    difficulty: "medium",
+    mechanic: "Drag (bridge)",
   },
 ];
 
