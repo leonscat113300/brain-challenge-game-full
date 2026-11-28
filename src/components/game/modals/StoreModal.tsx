@@ -59,8 +59,9 @@ export default function StoreModal() {
       setUnlockFlash(true);
       setTimeout(() => setUnlockFlash(false), 2200);
     } else {
-      /* not enough coins: shake the card and show a hint */
+      /* not enough coins: close the confirm, shake the card and show the shortfall */
       sfx.fail();
+      setUnlockConfirm(false);
       setUnlockShake(true);
       setTimeout(() => setUnlockShake(false), 500);
     }

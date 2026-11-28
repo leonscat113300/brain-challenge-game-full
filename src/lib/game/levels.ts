@@ -139,6 +139,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#2B9EB3",
     soft: "#DFF2F6",
   },
+  {
+    id: 19,
+    name: { fa: "کلاس معماها", en: "Puzzle Classroom" },
+    desc: {
+      fa: "کلید، سیب، پاک‌کن و مداد؛ زنگ ریاضی معماهاست!",
+      en: "Keys, apples, erasers and pencils; puzzle class is in session!",
+    },
+    color: "#E07A5F",
+    soft: "#FBE3DC",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -2539,6 +2549,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "عقربهٔ ساعت را روی زمان زنگ تفریح بگذار و بعد دستگیره را پایین بکش.", en: "Set the clock hand to recess time, then pull the handle down." },
     difficulty: "special",
     mechanic: "Multi-step",
+  },
+  {
+    id: 163,
+    world: 19,
+    name: { fa: "دانش‌آموز می‌خواهد از کلاس بیرون برود؛ در قفل شده!", en: "The Locked Classroom Door" },
+    question: {
+      fa: "درِ کلاس قفل شده! کلید را از روی میز معلم بردار و روی قفل بکش تا در باز شود.",
+      en: "The classroom door is locked! Grab the key from the teacher's desk and drag it onto the padlock to open the door.",
+    },
+    hints: [
+      { fa: "اول کلید را بردار؛ بدون کلید، قفل باز نمی‌شود.", en: "Pick up the key first; the lock won't open without it." },
+      { fa: "کلید را با انگشت بکش و نزدیک قفلِ در رها کن.", en: "Drag the key with your finger and drop it right on the door's padlock." },
+      { fa: "کلیدِ طلایی روی میز معلم است؛ آن را روی قفل بگذار تا با صدای «تِق» باز شود!", en: "The golden key is on the teacher's desk; drop it on the padlock until it clicks open!" },
+    ],
+    solution: { fa: "کلید را از میز معلم بردار و روی قفل بکش تا در باز شود.", en: "Take the key from the teacher's desk and drag it onto the padlock to open the door." },
+    difficulty: "easy",
+    mechanic: "Drag",
+  },
+  {
+    id: 164,
+    world: 19,
+    name: { fa: "کدام شکل با بقیه متفاوت است؟", en: "Which Shape Is Different?" },
+    question: {
+      fa: "چهار شکل روی تخته‌اند، اما یکی تعداد ضلع‌هایش با بقیه فرق دارد! همان را لمس کن.",
+      en: "Four shapes are on the board, but one has a different number of sides! Tap that one.",
+    },
+    hints: [
+      { fa: "ضلع‌های هر شکل را بشمار؛ همه از یک جنس نیستند.", en: "Count each shape's sides; they are not all the same kind." },
+      { fa: "سه شکل چهار ضلع دارند: مربع، مستطیل و لوزی.", en: "Three shapes have four sides: square, rectangle and diamond." },
+      { fa: "مثلث فقط ۳ ضلع دارد؛ همان متفاوت است — روی آن بزن!", en: "The triangle has only 3 sides; it is the odd one — tap it!" },
+    ],
+    solution: { fa: "مثلث را انتخاب کن؛ تنها شکلی است که ۳ ضلع دارد (بقیه ۴ ضلع دارند).", en: "Pick the triangle; it is the only shape with 3 sides while the rest have 4." },
+    difficulty: "easy",
+    mechanic: "Spot Odd",
+  },
+  {
+    id: 165,
+    world: 19,
+    name: { fa: "معلم سه سیب دارد و دو سیب به دانش‌آموز می‌دهد؛ چند سیب برایش می‌ماند؟", en: "The Teacher's Apples" },
+    question: {
+      fa: "معلم ۳ سیب در دست دارد! دو سیب را بکش و در سبد دانش‌آموز بگذار؛ ببین چند سیب برای معلم می‌ماند.",
+      en: "The teacher holds 3 apples! Drag two apples into the student's basket and see how many are left.",
+    },
+    hints: [
+      { fa: "سیب‌ها را با انگشت از دست معلم جدا کن.", en: "Separate the apples from the teacher's hand with your finger." },
+      { fa: "دو سیب کافی است؛ هر دو را در سبد دانش‌آموز بینداز.", en: "Two apples are enough; drop both into the student's basket." },
+      { fa: "۳ منهای ۲ می‌شود ۱؛ یک سیب در دست معلم می‌ماند!", en: "3 minus 2 makes 1; one apple stays with the teacher!" },
+    ],
+    solution: { fa: "دو سیب را به دانش‌آموز بده؛ پاسخ ۱ است.", en: "Give two apples to the student; the answer is 1." },
+    difficulty: "medium",
+    mechanic: "Logic + Interact",
+  },
+  {
+    id: 166,
+    world: 19,
+    name: { fa: "پاک‌کن روی سقف کلاس گیر کرده؛ آن را پایین بیاور.", en: "The Stuck Eraser" },
+    question: {
+      fa: "پاک‌کن بالای سقف گیر کرده و دستت به آن نمی‌رسد! با وسیله‌ای که کلاس دارد آن را پایین بینداز.",
+      en: "The eraser is stuck way up on the ceiling and your hand can't reach! Use something in the classroom to bring it down.",
+    },
+    hints: [
+      { fa: "با پریدن نمی‌رسی؛ وسیلهٔ بلند کلاس را پیدا کن.", en: "Jumping won't help; find something long in the classroom." },
+      { fa: "خط‌کش بلند کنار تخته را بردار.", en: "Grab the long ruler leaning beside the board." },
+      { fa: "خط‌کش را بکش و بالای آن را به پاک‌کن بزن تا پایین بیفتد!", en: "Drag the ruler up and knock its top against the eraser to make it fall!" },
+    ],
+    solution: { fa: "خط‌کش را به سمت پاک‌کن بکش تا آن را پایین بیندازد.", en: "Drag the ruler toward the eraser to knock it down." },
+    difficulty: "medium",
+    mechanic: "Combine",
+  },
+  {
+    id: 167,
+    world: 19,
+    name: { fa: "کدام دانش‌آموز قدبلندتر است؟", en: "Who Is the Tallest?" },
+    question: {
+      fa: "هر سه دانش‌آموز روی چیزهای مختلف ایستاده‌اند و قدشان معلوم نیست! همه را روی فرش بیاور و بعد قدبلندترین را لمس کن.",
+      en: "All three students stand on different things so you can't compare! Bring them onto the mat, then tap the tallest one.",
+    },
+    hints: [
+      { fa: "روی جعبه و صندلی، قد واقعی معلوم نمی‌شود.", en: "Standing on a box or chair hides their real height." },
+      { fa: "هر سه را بکش و روی فرش سبز کنار هم بگذار.", en: "Drag all three onto the green mat side by side." },
+      { fa: "روی فرش، دانش‌آموزِ پیراهن سبز از همه بلندتر است؛ روی او بزن!", en: "On the mat, the green-shirt student is the tallest; tap him!" },
+    ],
+    solution: { fa: "دانش‌آموزان را روی یک سطح بیاور؛ قدبلندتر، دانش‌آموز پیراهن سبز است.", en: "Place all students on the same level; the tallest is the green-shirt student." },
+    difficulty: "medium",
+    mechanic: "Move & Compare",
+  },
+  {
+    id: 168,
+    world: 19,
+    name: { fa: "کتاب ریاضی گم شده است.", en: "The Lost Math Book" },
+    question: {
+      fa: "کتاب ریاضی لولا گم شده! کیف‌ها را بگرد و کتابِ ریاضی را از داخل کیف قرمز بیرون بیاور.",
+      en: "Loola's math book is lost! Search the bags and take the math book out of the red backpack.",
+    },
+    hints: [
+      { fa: "کتاب‌ها معمولاً داخل کیف‌ها هستند؛ کیف‌ها را باز کن.", en: "Books are usually inside bags; open the bags." },
+      { fa: "کیف قرمز بزرگ‌ترین است؛ زیپش را باز کن.", en: "The red backpack is the biggest; open its zipper." },
+      { fa: "داخل کیف قرمز، کتابِ نارنجی با علامت ÷ همان کتاب ریاضی است؛ روی آن بزن!", en: "Inside the red backpack, the orange book with ÷ marks is the math book; tap it!" },
+    ],
+    solution: { fa: "کیف قرمز را باز کن و کتاب ریاضی را از داخلش بیرون بیاور.", en: "Open the red backpack and take the math book out of it." },
+    difficulty: "easy",
+    mechanic: "Hidden",
+  },
+  {
+    id: 169,
+    world: 19,
+    name: { fa: "دانش‌آموز نمی‌تواند تمرکز کند.", en: "The Distracted Student" },
+    question: {
+      fa: "اسباب‌بازی روی میز حواس دانش‌آموز را پرت می‌کند! آن را بکش و داخل کشوی میز بگذار تا تمرکز برگردد.",
+      en: "The toy on the desk keeps distracting the student! Drag it into the desk drawer to bring the focus back.",
+    },
+    hints: [
+      { fa: "حباب‌های فکر پراکنده‌اند؛ سرچشمهٔ حواس‌پرتی روی میز است.", en: "The thought bubbles are scattered; the distraction is on the desk." },
+      { fa: "اسباب‌بازیِ ربات را با انگشت بردار.", en: "Pick up the robot toy with your finger." },
+      { fa: "ربات را بکش و داخل کشوی زیر میز بگذار؛ کشو بسته می‌شود و حباب‌ها یکی می‌شوند!", en: "Drag the robot into the drawer under the desk; it closes and the bubbles merge!" },
+    ],
+    solution: { fa: "اسباب‌بازی را داخل کشوی میز بگذار تا دانش‌آموز تمرکز کند.", en: "Put the toy into the desk drawer so the student can focus." },
+    difficulty: "easy",
+    mechanic: "Drag",
+  },
+  {
+    id: 170,
+    world: 19,
+    name: { fa: "کدام پاسخ درست است؟ ۱۰ − ۴ ÷ ۲", en: "Which Answer Is Right? 10 − 4 ÷ 2" },
+    question: {
+      fa: "تخته می‌گوید: ۱۰ − ۴ ÷ ۲ = ؟ جواب درست را از میان حباب‌های گچی انتخاب کن.",
+      en: "The board says: 10 − 4 ÷ 2 = ? Pick the correct chalk bubble.",
+    },
+    hints: [
+      { fa: "از چپ به راست حساب نکن؛ ترتیب عمل‌ها مهم است.", en: "Don't compute left to right; the order of operations matters." },
+      { fa: "اول تقسیم انجام می‌شود: ۴ ÷ ۲ را جدا حساب کن.", en: "Division comes first: work out 4 ÷ 2 on its own." },
+      { fa: "۴ ÷ ۲ = ۲، حالا ۱۰ − ۲ = ۸؛ حبابِ عدد ۸ را بزن!", en: "4 ÷ 2 = 2, then 10 − 2 = 8; tap the bubble with 8!" },
+    ],
+    solution: { fa: "پاسخ ۸ است؛ ابتدا تقسیم انجام می‌شود: ۱۰ − (۴ ÷ ۲) = ۸.", en: "The answer is 8; division comes first: 10 − (4 ÷ 2) = 8." },
+    difficulty: "special",
+    mechanic: "Math",
+  },
+  {
+    id: 171,
+    world: 19,
+    name: { fa: "مداد شکسته را درست کن.", en: "Fix the Broken Pencil" },
+    question: {
+      fa: "مداد لولا وسطش شکسته! دو تکه را به هم وصل کن و بعد با تراش، نوکش را تیز کن.",
+      en: "Loola's pencil snapped in half! Join the two pieces, then sharpen the tip with the sharpener.",
+    },
+    hints: [
+      { fa: "تراش بدون مداد کاری نمی‌کند؛ اول تکه‌ها را جور کن.", en: "The sharpener can't help without a pencil; join the pieces first." },
+      { fa: "تکهٔ نوک‌دار را بکش و به بدنهٔ مداد بچسبان.", en: "Drag the pointed piece onto the pencil body." },
+      { fa: "بعد از وصل‌کردن، مداد را بکش و داخل تراش بگذار تا تیز شود!", en: "After joining, drag the pencil into the sharpener to sharpen it!" },
+    ],
+    solution: { fa: "دو تکه مداد را به هم وصل کن و سپس با تراش آن را تیز کن.", en: "Join the two pencil pieces, then sharpen it with the sharpener." },
+    difficulty: "special",
+    mechanic: "Combine",
+  },
+  {
+    id: 172,
+    world: 19,
+    name: { fa: "معلم نمی‌تواند نوشته روی تخته را ببیند.", en: "The Teacher Can't See the Board" },
+    question: {
+      fa: "معلم چشم‌هایش را ریز کرده و تخته تار است! عینکش را از روی میز بردار و به او بده تا نوشته‌ها واضح شود.",
+      en: "The teacher is squinting and the board looks blurry! Grab her glasses from the desk and hand them over to make the writing clear.",
+    },
+    hints: [
+      { fa: "تخته تار است، نه پاک؛ مشکل جای دیگری است!", en: "The board is blurry, not erased; the problem is somewhere else!" },
+      { fa: "عینکِ گرد روی میز کنار سیب است.", en: "The round glasses are on the desk next to the apple." },
+      { fa: "عینک را بکش و روی صورت معلم بگذار؛ نوشته‌ها خوانا می‌شوند!", en: "Drag the glasses onto the teacher's face; the writing becomes readable!" },
+    ],
+    solution: { fa: "عینک را از روی میز بردار و به معلم بده تا تخته را ببیند.", en: "Take the glasses from the desk and give them to the teacher so she can see the board." },
+    difficulty: "medium",
+    mechanic: "Drag",
   },
 ];
 

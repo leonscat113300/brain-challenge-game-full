@@ -104,8 +104,8 @@ export const STR = {
   shakeEnable: { fa: "فعال‌سازی سنسور لرزش", en: "Enable motion sensor" },
   tryAgain: { fa: "دوباره تلاش کن!", en: "Try again!" },
   lastLevelDone: {
-    fa: "همهٔ ۱۶۲ مرحلهٔ این نسخه را حل کردی! منتظر ۶۰۰ مرحلهٔ کامل باش!",
-    en: "You solved all 162 levels of this build! Wait for the full 600!",
+    fa: "همهٔ ۱۷۲ مرحلهٔ این نسخه را حل کردی! منتظر ۶۰۰ مرحلهٔ کامل باش!",
+    en: "You solved all 172 levels of this build! Wait for the full 600!",
   },
   allStars: { fa: "همه ستاره‌ها", en: "All stars" },
   newBadge: { fa: "نشان جدید!", en: "New badge!" },
