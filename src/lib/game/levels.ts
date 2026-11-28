@@ -189,6 +189,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#EF6C00",
     soft: "#FDEBDD",
   },
+  {
+    id: 24,
+    name: { fa: "کارگاه ربات‌ها", en: "Robot Workshop" },
+    desc: {
+      fa: "ربات‌های رنگ‌ناتوان، چرخ‌دنده‌ها، مولکول‌ها، تاریکی و دستگاه‌های داغ؛ کارگاه ربات‌ها معماهاست!",
+      en: "Colorblind robots, gears, molecules, darkness and hot machines; robot-workshop puzzles are here!",
+    },
+    color: "#E91E63",
+    soft: "#FCE4EC",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -3439,6 +3449,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "اهرم آزادشده را در جای خود قرار بده و بعد دکمهٔ شروع را بزن.", en: "Put the freed lever back in its slot, then press the start button." },
     difficulty: "medium",
     mechanic: "Drag (Lever)",
+  },
+  {
+    id: 213,
+    world: 24,
+    name: { fa: "ربات و رنگ‌ها", en: "Robot and Colors" },
+    question: {
+      fa: "ربات نمی‌تواند رنگ‌ها را تشخیص دهد؛ کمکش کن!",
+      en: "The robot cannot tell colors apart — help it!",
+    },
+    hints: [
+      { fa: "نمایشگر ربات یک دنبالهٔ رنگی نشان می‌دهد؛ مثل چراغ راهنما!", en: "The robot's screen shows a row of colors — like a traffic light!" },
+      { fa: "کارت‌های رنگی را همان‌طور که روی نمایشگر دیده می‌شود، زیر هر خانه بچین.", en: "Place each colored card under the screen cell that shows the same color." },
+      { fa: "قرمز زیر خانهٔ قرمز، زرد زیر خانهٔ زرد و آبی زیر خانهٔ آبی.", en: "Red under the red cell, yellow under yellow, blue under blue." },
+    ],
+    solution: { fa: "کارت‌های رنگی را به ترتیب رنگ‌های نمایش‌داده‌شده روی نمایشگر بچین.", en: "Arrange the color cards in the order shown on the display." },
+    difficulty: "easy",
+    mechanic: "Match (Order)",
+  },
+  {
+    id: 214,
+    world: 24,
+    name: { fa: "مسیر لوله‌ها", en: "Pipe Paths" },
+    question: {
+      fa: "کدام ظرف زودتر پر می‌شود؟",
+      en: "Which container fills up first?",
+    },
+    hints: [
+      { fa: "آب همیشه ساده‌ترین راه را پیدا می‌کند؛ مسیر هر لوله را از بالا به پایین دنبال کن.", en: "Water always finds the clearest path — trace each pipe from top to bottom." },
+      { fa: "دو تا از لوله‌ها جایی بسته‌اند؛ یکی شیرش بسته است و یکی درپوش دارد.", en: "Two pipes are blocked somewhere — one has a shut valve, one has a cap." },
+      { fa: "لولهٔ سمت راست بدون هیچ مانعی به ظرفش می‌رسد؛ همان زودتر پر می‌شود.", en: "The right pipe reaches its container with nothing in the way — that one fills first." },
+    ],
+    solution: { fa: "مسیر لوله‌ها را دنبال کن و ظرفی را انتخاب کن که ورودی آن مسدود نیست.", en: "Follow the pipes and pick the container whose inlet is not blocked." },
+    difficulty: "hard",
+    mechanic: "Observe (Pipes)",
+  },
+  {
+    id: 215,
+    world: 24,
+    name: { fa: "دستگاه تولید برق", en: "The Power Generator" },
+    question: {
+      fa: "دستگاه تولید برق خاموش شده است.",
+      en: "The power generator has shut down.",
+    },
+    hints: [
+      { fa: "دستگاه بدون چرخ‌دنده نمی‌چرخد؛ یک قطعه کنارش روی زمین افتاده.", en: "The machine cannot spin without its gear — one piece lies on the floor beside it." },
+      { fa: "چرخ‌دندهٔ افتاده را در جای خالیِ چرخ‌دندهٔ روی دستگاه جا بزن.", en: "Slot the fallen gear into the empty gear socket on the machine." },
+      { fa: "بعد از جا زدن چرخ‌دنده، اهرم را به پایین بکش تا برق تولید شود.", en: "After the gear clicks in, pull the lever down to make electricity." },
+    ],
+    solution: { fa: "چرخ‌دندهٔ جداشده را در جای خود قرار بده و اهرم را بکش.", en: "Put the detached gear in its place and pull the lever." },
+    difficulty: "medium",
+    mechanic: "Combine (Gear+Lever)",
+  },
+  {
+    id: 216,
+    world: 24,
+    name: { fa: "مولکول ناقص", en: "The Incomplete Molecule" },
+    question: {
+      fa: "یک مولکول ناقص است؛ آن را کامل کن.",
+      en: "One molecule is incomplete — complete it.",
+    },
+    hints: [
+      { fa: "به دایرهٔ خط‌چینِ دور جای خالی نگاه کن؛ اندازهٔ قطعه را به تو می‌گوید.", en: "Look at the dashed circle around the gap — it tells you the piece's size." },
+      { fa: "سه قطعه روی میز است، اما فقط یکی هم‌اندازهٔ جای خالی است.", en: "Three pieces lie on the bench, but only one matches the gap's size." },
+      { fa: "اتم کوچک آبی دقیقاً در دایرهٔ خط‌چین جا می‌شود؛ آن را بکش و داخلش بگذار.", en: "The small blue atom fits the dashed circle perfectly — drag it in." },
+    ],
+    solution: { fa: "قطعه اتمی مناسب را در جای خالی ساختار مولکول قرار بده.", en: "Place the right atomic piece into the empty slot of the molecule." },
+    difficulty: "medium",
+    mechanic: "Slot Puzzle (Atom)",
+  },
+  {
+    id: 217,
+    world: 24,
+    name: { fa: "ربات کوچک و تاریکی", en: "Little Robot in the Dark" },
+    question: {
+      fa: "ربات کوچک از تاریکی می‌ترسد.",
+      en: "The little robot is afraid of the dark.",
+    },
+    hints: [
+      { fa: "این‌قدر تاریک است که فقط چشم‌های ربات دیده می‌شود؛ یک چراغ بالای سرش آویزان است.", en: "It is so dark you can only see the robot's eyes — a lamp hangs above its head." },
+      { fa: "چراغ بی‌برق است؛ یک باتری درست کنار ربات روی زمین افتاده.", en: "The lamp has no power; a battery lies on the floor right beside the robot." },
+      { fa: "باتری را بکش و به سرِ چراغ وصل کن تا اتاق روشن و ربات خوشحال شود.", en: "Drag the battery to the lamp's socket — the room lights up and the robot cheers." },
+    ],
+    solution: { fa: "باتری را به چراغ بالای سرش وصل کن.", en: "Connect the battery to the lamp above its head." },
+    difficulty: "easy",
+    mechanic: "Drag (Power)",
+  },
+  {
+    id: 218,
+    world: 24,
+    name: { fa: "شیشهٔ خواب‌آلود", en: "The Sleepy Flask" },
+    question: {
+      fa: "محلول داخل شیشه تغییر رنگ نمی‌دهد.",
+      en: "The solution in the flask won't change color.",
+    },
+    hints: [
+      { fa: "محلول انگار خوابیده؛ قبل از قطره‌چکان کمی هیجان لازم دارد.", en: "The solution looks asleep; it needs some excitement before the dropper." },
+      { fa: "شیشه را محکم تکان بده — یا دکمهٔ «تکان بده» را چند بار بزن — تا بیدار شود.", en: "Shake the flask hard — or tap the shake button a few times — to wake it up." },
+      { fa: "بعد از سه تکان، قطره‌چکان را لمس کن تا رنگ طلایی ظاهر شود!", en: "After three shakes, tap the dropper and a golden color appears!" },
+    ],
+    solution: { fa: "ظرف واکنش‌دهنده را تکان بده و سپس قطره‌چکان را اضافه کن.", en: "Shake the reaction flask, then add the dropper." },
+    difficulty: "medium",
+    mechanic: "Shake (Mix)",
+  },
+  {
+    id: 219,
+    world: 24,
+    name: { fa: "آزمایش ایمن", en: "The Safe Experiment" },
+    question: {
+      fa: "کدام آزمایش ایمن‌تر است؟",
+      en: "Which experiment is safer?",
+    },
+    hints: [
+      { fa: "ایمنی یعنی همهٔ وسایل سر جایشان باشند؛ به وسایل هر میز نگاه کن.", en: "Safety means every tool is in place; look at the gear on each bench." },
+      { fa: "یک میز ظرف باز و بدون عینک دارد؛ میز دیگر ظرف دربسته و عینک محافظ دارد.", en: "One bench has an open container and no goggles; the other has a closed container and safety goggles." },
+      { fa: "میز سمت راست با ظرف دربسته و عینک نارنجی، انتخاب ایمن است.", en: "The right bench — closed container and orange goggles — is the safe choice." },
+    ],
+    solution: { fa: "آزمایشی را انتخاب کن که ظرف دربسته و عینک محافظ دارد.", en: "Choose the experiment with a closed container and safety goggles." },
+    difficulty: "easy",
+    mechanic: "Observe (Safety)",
+  },
+  {
+    id: 220,
+    world: 24,
+    name: { fa: "رمز چرخ‌دنده‌ها", en: "The Gear Code" },
+    question: {
+      fa: "عدد رمز دستگاه را پیدا کن.",
+      en: "Find the device's secret code.",
+    },
+    hints: [
+      { fa: "رمز جایی در خود دستگاه پنهان است؛ همه‌جای صحنه را نگاه کن.", en: "The code hides inside the machine itself — look all around the scene." },
+      { fa: "چرخ‌دنده‌ها را یکی‌یکی بشمار؛ حتی کوچک‌ترین‌ها هم می‌شمارند!", en: "Count the gears one by one — even the tiniest ones count!" },
+      { fa: "دقیقاً ۷ چرخ‌دنده در صحنه است؛ عدد ۷ را روی صفحهٔ رمز بزن.", en: "There are exactly 7 gears — tap 7 on the code keypad." },
+    ],
+    solution: { fa: "تعداد چرخ‌دنده‌های قابل مشاهده را بشمار و رمز را وارد کن.", en: "Count the visible gears and enter that number as the code." },
+    difficulty: "medium",
+    mechanic: "Counting (Code)",
+  },
+  {
+    id: 221,
+    world: 24,
+    name: { fa: "دست جدید ربات", en: "The Robot's New Hand" },
+    question: {
+      fa: "ربات به یک دست جدید نیاز دارد.",
+      en: "The robot needs a new hand.",
+    },
+    hints: [
+      { fa: "ربات با یک دست کارش را نمی‌تواند انجام دهد؛ قطعه‌ای روی میز مال اوست.", en: "The robot cannot manage with one arm; a piece on the bench belongs to it." },
+      { fa: "دست مکانیکی روی میز است؛ سوکت خالیِ بازوی ربات جای آن است.", en: "The mechanical hand is on the bench; the robot's empty shoulder socket is its place." },
+      { fa: "دست را بکش و روی سوکت دایره‌ایِ بازوی ربات رها کن تا کلیک کند.", en: "Drag the hand onto the round socket on the robot's arm until it clicks." },
+    ],
+    solution: { fa: "دست مکانیکی را از روی میز بردار و به بازوی ربات وصل کن.", en: "Pick up the mechanical hand from the table and attach it to the robot's arm." },
+    difficulty: "easy",
+    mechanic: "Drag (Attach)",
+  },
+  {
+    id: 222,
+    world: 24,
+    name: { fa: "دستگاه داغ", en: "The Overheated Machine" },
+    question: {
+      fa: "دستگاه بیش از حد گرم شده است.",
+      en: "The device has overheated.",
+    },
+    hints: [
+      { fa: "دستگاه دارد عرق می‌کند! گرما باید راه خروج پیدا کند.", en: "The machine is sweating! The heat needs a way out." },
+      { fa: "دو دریچه با پوشش بسته شده‌اند و فن هم خاموش است.", en: "Two vents are covered up and the fan is switched off." },
+      { fa: "پوشش هر دو دریچه را کنار بزن و بعد کلید فن را بزن تا دستگاه خنک شود.", en: "Clear both vent covers, then flip the fan switch to cool it down." },
+    ],
+    solution: { fa: "فن را روشن کن و دریچه‌های مسدود را باز کن.", en: "Turn the fan on and open the blocked vents." },
+    difficulty: "medium",
+    mechanic: "Multi-step (Cool)",
   },
 ];
 
