@@ -169,6 +169,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#C0392B",
     soft: "#FAE3E0",
   },
+  {
+    id: 22,
+    name: { fa: "کلاس علوم", en: "Science Class" },
+    desc: {
+      fa: "دانش‌آموزان دروغگو، پاک‌کن گمشده، مدادهای رنگی، در مخفی و محلول‌های رنگی؛ کلاس علوم معماهاست!",
+      en: "Lying students, missing erasers, colored pencils, a secret door and color solutions; science-class puzzles are here!",
+    },
+    color: "#009688",
+    soft: "#DFF3F1",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -3079,6 +3089,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "سبد را به سمت دانش‌آموز بکش تا برگه‌اش را در آن بیندازد.", en: "Drag the basket toward the student so he can drop his paper into it." },
     difficulty: "medium",
     mechanic: "Drag (trick)",
+  },
+  {
+    id: 193,
+    world: 22,
+    name: { fa: "کدام دانش‌آموز دروغ می‌گوید؟", en: "Which Student Is Lying?" },
+    question: {
+      fa: "سینا می‌گوید مدادش روی میزش است، آرمان می‌گوید کتابش داخل کیف است و رضا می‌گوید از قیچی استفاده نکرده! با نشانه‌های روی میزها مقایسه کن؛ کدام‌یک دروغ می‌گوید؟",
+      en: "Sayna says her pencil is on her desk, Arman says his book is in his bag, and Reza says he never used the scissors! Compare each claim with the clues on the desks — who is lying?",
+    },
+    hints: [
+      { fa: "اول حرف هر دانش‌آموز را بخوان، بعد به روی میز خودش نگاه کن.", en: "First read each student's claim, then peek at that student's own desk." },
+      { fa: "میز دو نفرشان دقیقاً همان چیزی را نشان می‌دهد که می‌گویند؛ فقط یک میز خلاف حرف صاحبش است.", en: "Two desks show exactly what their owners claim; only one desk contradicts what its owner says." },
+      { fa: "رضا می‌گوید قیچی استفاده نکرده، اما قیچی و خرده‌کاغذهای بریده روی میز خودش است! رضا را لمس کن.", en: "Reza says he never used the scissors, yet scissors and cut-paper scraps sit on HIS desk! Tap Reza." },
+    ],
+    solution: { fa: "رضا دروغ می‌گوید؛ قیچی و خرده‌کاغذهای روی میز او حرفش را رد می‌کند.", en: "Reza is lying — the scissors and paper scraps on his desk give him away." },
+    difficulty: "medium",
+    mechanic: "Inference",
+  },
+  {
+    id: 194,
+    world: 22,
+    name: { fa: "پاک‌کن گم‌شده", en: "The Missing Eraser" },
+    question: {
+      fa: "پاک‌کن تخته گم شده و خانم معلم دنبالش می‌گردد! جاهای مشکوک کلاس را بگرد؛ پاک‌کن کجاست؟",
+      en: "The board eraser is missing and the teacher is looking for it! Search the suspicious spots — where is the eraser hiding?",
+    },
+    hints: [
+      { fa: "چند جای کلاس را می‌شود گشت، ولی همه‌جا پاک‌کن نیست؛ جاهای خالی جواب نمی‌دهند.", en: "Several spots can be searched, but most of them hide nothing useful." },
+      { fa: "تختهٔ کلاس کمی کج نشسته... انگار چیزی پشتش را گرفته است!", en: "The classroom board sits a little crooked... as if something is holding it from behind!" },
+      { fa: "تخته را لمس کن تا کج شود؛ پاک‌کن پشت تخته پنهان است.", en: "Tap the board to tilt it aside — the eraser is hidden right behind it." },
+    ],
+    solution: { fa: "پاک‌کن پشت تخته پنهان بود؛ تخته را لمس کن تا پیدا شود.", en: "The eraser was hidden behind the board — tap the board to reveal it." },
+    difficulty: "easy",
+    mechanic: "Hidden Object",
+  },
+  {
+    id: 195,
+    world: 22,
+    name: { fa: "چیدن مدادهای رنگی", en: "Order the Pencils" },
+    question: {
+      fa: "پنج مداد رنگی روی میز قاطی شده! آن‌ها را در جاپمدادی از روشن‌ترین تا تیره‌ترین بچین.",
+      en: "Five colored pencils are all mixed up! Place them into the tray from the lightest shade to the darkest.",
+    },
+    hints: [
+      { fa: "به روشنی هر مداد نگاه کن؛ کدام‌یک به رنگ آفتاب نزدیک‌تر است؟", en: "Look how bright each pencil is; which one is closest to the color of sunlight?" },
+      { fa: "مداد زرد روشن‌ترین و مداد قهوه‌ای تیره‌ترین است؛ بقیه بین آن‌ها هستند.", en: "Yellow is the lightest and dark brown is the darkest; the rest sit in between." },
+      { fa: "مدادها را به‌ترتیب زرد، نارنجی، قرمز، بنفش و قهوه‌ای تیره در خانه‌های جاپمدادی بگذار.", en: "Place the pencils in order: yellow, orange, red, purple, then dark brown." },
+    ],
+    solution: { fa: "ترتیب از روشن به تیره: زرد، نارنجی، قرمز، بنفش، قهوه‌ای تیره.", en: "Light to dark: yellow, orange, red, purple, dark brown." },
+    difficulty: "medium",
+    mechanic: "Sorting",
+  },
+  {
+    id: 196,
+    world: 22,
+    name: { fa: "فرار از امتحان", en: "Escape the Exam" },
+    question: {
+      fa: "زنگ آخر است و سینا می‌خواهد برود؛ اما در باز نمی‌شود! قبل از باز کردن در چه کاری باید انجام شود؟",
+      en: "The final bell has rung and Sayna wants to leave, but the door will not open! What must be done before the door opens?",
+    },
+    hints: [
+      { fa: "خانم معلم هنوز برگهٔ سینا را ندیده... شاید همین دلیل قفل بودن در باشد!", en: "The teacher has not seen Sayna's paper yet... maybe that is why the door is locked!" },
+      { fa: "برگهٔ امتحان را بکش و روی میز معلم رها کن تا مهر بخورد.", en: "Drag the exam paper onto the teacher's desk and release it so it gets stamped." },
+      { fa: "اول برگه را به میز معلم بکش؛ بعد در را لمس کن تا باز شود و سینا خوشحال برود.", en: "First drag the paper to the teacher's desk; then tap the door so it opens and Sayna skips out happily." },
+    ],
+    solution: { fa: "اول برگهٔ امتحان را روی میز معلم بگذار تا مهر بخورد، بعد در باز می‌شود.", en: "First place the exam paper on the teacher's desk to get it stamped, then the door opens." },
+    difficulty: "medium",
+    mechanic: "Multi-step (order)",
+  },
+  {
+    id: 197,
+    world: 22,
+    name: { fa: "کدام کتاب ضخیم‌تر است؟", en: "Which Book Is Thicker?" },
+    question: {
+      fa: "سه کتاب با جلدهای هم‌اندازه روی میز است! کدام‌یک ضخیم‌تر است؟ برای فهمیدنش، کتاب‌ها را روی هم بچین و از بغل نگاه کن.",
+      en: "Three books with same-sized covers sit on the table! Which one is the thickest? Stack them up and look from the side to find out.",
+    },
+    hints: [
+      { fa: "جلد کتاب‌ها یک‌اندازه است؛ ضخامت واقعی را از جای دیگری باید فهمید.", en: "The covers are all equal in size; the true thickness must be discovered another way." },
+      { fa: "کتاب‌ها را روی هم بگذار؛ از بغل، تعداد صفحه‌های هر کتاب به شکل خط‌های کوچک دیده می‌شود.", en: "Stack the books; from the side, each book shows its number of pages as tiny lines." },
+      { fa: "کتاب بنفش بیشترین خط‌های صفحه را دارد؛ بعد از چیدن، همان را لمس کن.", en: "The purple book shows the most page lines; once stacked, tap that one." },
+    ],
+    solution: { fa: "کتاب بنفش ضخیم‌تر است؛ وقتی روی هم چیده شدند بیشترین صفحه از بغل دیده می‌شود.", en: "The purple book is the thickest — once stacked, it shows the most pages from the side." },
+    difficulty: "medium",
+    mechanic: "Drag + Observe",
+  },
+  {
+    id: 198,
+    world: 22,
+    name: { fa: "کاغذ مچاله‌شده", en: "The Crumpled Paper" },
+    question: {
+      fa: "نقاشی سینا مچاله شده! کاغذ را به شکل اولش برگردان تا نقاشی دیده شود.",
+      en: "Sayna's drawing got crumpled up! Smooth the paper back to its original shape so the drawing shows.",
+    },
+    hints: [
+      { fa: "چین‌وچروک‌ها زیر دست صاف می‌شوند؛ انگشتت را روی کاغذ بکش.", en: "Creases flatten under your hand; rub your finger across the paper." },
+      { fa: "دو انگشتت را روی کاغذ بگذار و آرام از هم دور کن تا کاغذ باز شود.", en: "Put two fingers on the paper and slowly spread them apart to open it up." },
+      { fa: "انگشت‌ها را روی کاغذ بکش و صاف کن، یا دو انگشت را باز کن، تا همهٔ چین‌ها محو شوند و آفتاب ظاهر شود.", en: "Rub across the paper to iron it flat, or spread two fingers, until every crease is gone and the sun appears." },
+    ],
+    solution: { fa: "کاغذ را با انگشت صاف کن یا با دو انگشت باز کن تا نقاشی آفتاب نمایان شود.", en: "Smooth the paper by rubbing it, or spread two fingers apart, until the sun drawing appears." },
+    difficulty: "special",
+    mechanic: "Multi-touch",
+  },
+  {
+    id: 199,
+    world: 22,
+    name: { fa: "سکوت کلاس!", en: "Silence the Class!" },
+    question: {
+      fa: "کلاس شلوغ شده و خانم معلم نمی‌تواند حرف بزند! چه چیزی همه را یک‌باره ساکت می‌کند؟",
+      en: "The class is too noisy and the teacher cannot speak! What will quiet everyone down at once?",
+    },
+    hints: [
+      { fa: "صدا فقط با یک صدای آشنا قطع می‌شود؛ صدایی که همهٔ بچه‌ها می‌شناسند.", en: "Noise is stopped by one familiar sound — one every kid knows." },
+      { fa: "بچه‌ها را لمس نکن؛ صدایشان بلندتر می‌شود! روی میز معلم چیزی کوچک و درخشان است.", en: "Do not tap the kids — they only get louder! Something small and shiny sits on the teacher's desk." },
+      { fa: "زنگ کوچک طلایی روی میز معلم را لمس کن تا «دینگ» بزند و همه ساکت شوند.", en: "Tap the small golden bell on the teacher's desk — its ding silences the whole class." },
+    ],
+    solution: { fa: "زنگ کوچک روی میز معلم را به صدا دربیاور تا همهٔ دانش‌آموزان ساکت شوند.", en: "Ring the small bell on the teacher's desk to quiet every student." },
+    difficulty: "easy",
+    mechanic: "Touch",
+  },
+  {
+    id: 200,
+    world: 22,
+    name: { fa: "درِ مخفی مدرسه", en: "The School's Secret Door" },
+    question: {
+      fa: "پشت کتابخانهٔ مدرسه یک در مخفی با قفل رمزی است! سه نشانه را پیدا کن و رمز را به‌ترتیب نشانه‌ها وارد کن.",
+      en: "Behind the school library hides a secret door with a code lock! Find the three clues and enter the code in clue order.",
+    },
+    hints: [
+      { fa: "سه چیز در این کلاس باید بررسی شوند: تخته، قفسهٔ کتاب و زیر میز.", en: "Three things in this room must be checked: the board, the book shelf, and under the desk." },
+      { fa: "هر نشانه یک رقم به تو می‌دهد؛ به ترتیب تخته، بعد کتاب، بعد کلید را ببین.", en: "Each clue gives you one digit; check them in order — first the board, then the book, then the key." },
+      { fa: "تخته ۴ را نشان می‌دهد، کتاب ۲ و کلید ۹؛ چرخ‌ها را ۴-۲-۹ تنظیم کن و دستگیره را بزن.", en: "The board shows 4, the book 2 and the key 9; set the dials to 4-2-9 and press the handle." },
+    ],
+    solution: { fa: "رمز به‌ترتیب نشانه‌ها ۴-۲-۹ است؛ با وارد کردن آن، در مخفی باز می‌شود.", en: "The code, in clue order, is 4-2-9; entering it opens the secret door." },
+    difficulty: "special",
+    mechanic: "Clue Hunt + Code",
+  },
+  {
+    id: 201,
+    world: 22,
+    name: { fa: "لامپ دانشمند", en: "The Scientist's Lamp" },
+    question: {
+      fa: "دانشمند کوچک می‌خواهد لامپ میزش را روشن کند؛ اما برق قطع است! چه باید بکند؟",
+      en: "The little scientist wants to light his desk lamp, but the power is out! What should he do?",
+    },
+    hints: [
+      { fa: "سیم لامپ وسطش قطع شده؛ بدون جریان برق، کلید کاری نمی‌کند.", en: "The lamp wire is cut in the middle; without power, the switch does nothing." },
+      { fa: "روی قفسه یک باتری هست؛ آن را بین دو سر سیم جا بزن.", en: "There is a battery on the shelf; slot it between the two wire ends." },
+      { fa: "باتری را بکش و در جای باتری بین دو سر سیم بگذار، بعد کلید را بزن تا لامپ روشن شود.", en: "Drag the battery into the holder between the wire ends, then flip the switch to light the lamp." },
+    ],
+    solution: { fa: "باتری را بین دو سر سیم جا بزن و کلید را بزن تا لامپ روشن شود.", en: "Slot the battery between the two wire ends, then flip the switch to light the lamp." },
+    difficulty: "medium",
+    mechanic: "Combine + Switch",
+  },
+  {
+    id: 202,
+    world: 22,
+    name: { fa: "محلول‌های رنگی", en: "The Color Solutions" },
+    question: {
+      fa: "در آزمایشگاه، کدام محلول‌ها را با هم ترکیب کنیم تا رنگ قرمز خالص به دست بیاید؟",
+      en: "In the lab, which solutions should we mix together to get pure red?",
+    },
+    hints: [
+      { fa: "قرمز از دل دو رنگ دیگر بیرون می‌آید؛ یکی از آن‌ها بسیار روشن و شاد است.", en: "Red is born from two other colors; one of them is very bright and cheerful." },
+      { fa: "در چاپخانه، رنگ قرمز از ترکیب ارغوانی و زرد ساخته می‌شود!", en: "In the printing world, red comes from mixing magenta and yellow!" },
+      { fa: "اول محلول ارغوانی را در ارلن بریز، بعد محلول زرد را؛ مخلوط، قرمز خالص می‌شود!", en: "Pour the magenta solution into the flask first, then the yellow one — the mix turns pure red!" },
+    ],
+    solution: { fa: "محلول ارغوانی و محلول زرد را در ارلن ترکیب کن تا قرمز خالص ساخته شود.", en: "Mix the magenta and yellow solutions in the flask to create pure red." },
+    difficulty: "medium",
+    mechanic: "Color Mixing",
   },
 ];
 
