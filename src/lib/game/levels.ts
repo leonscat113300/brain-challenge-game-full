@@ -219,6 +219,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#8E24AA",
     soft: "#F3E5F5",
   },
+  {
+    id: 27,
+    name: { fa: "آزمایشگاه رباتیک", en: "The Robot Lab" },
+    desc: {
+      fa: "مسیر پیچ‌درپیچ ربات، ماشین زمان، چراغ‌های منطقی، آزمایش شکر، بازوهای چرخان، حسگر دود، رمز نهایی، آمبولانس و چراغ راهنمایی؛ آزمایشگاه رباتیک معماهاست!",
+      en: "Winding robot paths, a time machine, logic lamps, sugar experiments, spinning arms, smoke sensors, the final code, an ambulance and a traffic light; the robot lab has it all!",
+    },
+    color: "#00897B",
+    soft: "#E0F2F1",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -3979,6 +3989,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "سیمی را انتخاب کن که اتصال آن از وسط جدا شده است.", en: "Choose the wire whose connection is separated in the middle." },
     difficulty: "medium",
     mechanic: "Observe (Break)",
+  },
+  {
+    id: 243,
+    world: 27,
+    name: { fa: "مسیر پیچ‌درپیچ", en: "The Winding Path" },
+    question: {
+      fa: "ربات باید از یک مسیر پیچ‌درپیچ عبور کند.",
+      en: "The robot must pass through a winding path.",
+    },
+    hints: [
+      { fa: "انگشتت را روی نقطهٔ شروع بگذار و بدون برداشتن آن به حرکت ادامه بده.", en: "Put your finger on the start spot and keep moving without lifting it." },
+      { fa: "خط تو نباید روی دیوارها بیفتد؛ از راهروهای خالی بین دیوارها بگذر.", en: "Your line must not touch the walls; travel through the empty corridors between them." },
+      { fa: "انگشت را تا خانهٔ خروجی در آن‌سو ببر و همان‌جا رها کن تا ربات راه بیفتد.", en: "Carry your finger to the exit cell on the far side and release there to launch the robot." },
+    ],
+    solution: { fa: "با کشیدن انگشت از نقطهٔ شروع تا خروجی، مسیر پیچ‌درپیچ را بدون برخورد با دیوارها رسم کن.", en: "Draw the winding path with your finger from the start spot to the exit without touching any wall." },
+    difficulty: "medium",
+    mechanic: "Draw (Maze)",
+  },
+  {
+    id: 244,
+    world: 27,
+    name: { fa: "قطعهٔ ماشین زمان", en: "The Time Machine Piece" },
+    question: {
+      fa: "یک قطعه از ماشین زمان گم شده است.",
+      en: "A piece of the time machine is missing.",
+    },
+    hints: [
+      { fa: "قطعه جایی پنهان شده که معمولاً کسی نگاه نمی‌کند!", en: "The piece is hiding where nobody usually looks!" },
+      { fa: "کشوی زیر میز کار را باز کن؛ داخلش چیزی برق می‌زند.", en: "Open the drawer under the work table; something glints inside." },
+      { fa: "قطعهٔ چرخ‌دنده‌ای را بردار و در سوراخ وسط ماشین زمان جا بزن.", en: "Pick up the gear piece and slot it into the center of the time machine." },
+    ],
+    solution: { fa: "کشوی زیر میز را باز کن، قطعه را بردار و در مرکز ماشین زمان قرار بده.", en: "Open the drawer under the table, take the piece and fit it into the time machine's center." },
+    difficulty: "medium",
+    mechanic: "Hidden + Drag",
+  },
+  {
+    id: 245,
+    world: 27,
+    name: { fa: "چراغ‌های منطقی", en: "The Logic Lamps" },
+    question: {
+      fa: "دستگاه سه چراغ دارد؛ همه باید سبز شوند.",
+      en: "The device has three lamps; all must turn green.",
+    },
+    hints: [
+      { fa: "روی هر دکمه یک نقشهٔ کوچک هست که نشان می‌دهد کدام دو چراغ را تغییر می‌دهد.", en: "Each button carries a tiny diagram of the two lamps it flips." },
+      { fa: "دو چراغ قرمز کنار هم هستند؛ دکمه‌ای را بزن که نقش آن‌ها را دارد.", en: "The two red lamps sit side by side; press the button whose diagram matches them." },
+      { fa: "دکمهٔ سمت چپ هر دو چراغ قرمز را با هم سبز می‌کند!", en: "The left button turns both red lamps green at once!" },
+    ],
+    solution: { fa: "دکمه‌ای را فشار بده که نقش کوچکش دقیقاً دو چراغ قرمز را نشان می‌دهد تا هر سه سبز شوند.", en: "Press the button whose little diagram matches the two red lamps so that all three turn green." },
+    difficulty: "medium",
+    mechanic: "Logic (Toggle Pair)",
+  },
+  {
+    id: 246,
+    world: 27,
+    name: { fa: "آزمایش شکر", en: "The Sugar Test" },
+    question: {
+      fa: "کدام ماده در آب حل می‌شود؟",
+      en: "Which substance dissolves in water?",
+    },
+    hints: [
+      { fa: "دو شیشه روی قفسه است؛ یکی از آن‌ها دانه‌های ریز و سفید دارد.", en: "Two jars sit on the shelf; one of them holds tiny white grains." },
+      { fa: "شکر دانه‌های سفید و نرم دارد؛ شن دانه‌های زرد و درشت.", en: "Sugar has soft white grains; sand has coarse yellow ones." },
+      { fa: "شکر را روی لیوان آب بکش تا بریزی، بعد قاشق را لمس کن تا هم بزنی.", en: "Drag the sugar jar over the water glass to pour, then tap the spoon to stir." },
+    ],
+    solution: { fa: "شکر را انتخاب کن، داخل لیوان آب بریز و با قاشق هم بزن تا حل شود.", en: "Pick the sugar jar, pour it into the water glass and stir with the spoon until it dissolves." },
+    difficulty: "easy",
+    mechanic: "Pour & Stir",
+  },
+  {
+    id: 247,
+    world: 27,
+    name: { fa: "بازوهای ربات", en: "The Robot Arms" },
+    question: {
+      fa: "ربات باید شکل مربع بسازد.",
+      en: "The robot must build a square shape.",
+    },
+    hints: [
+      { fa: "چهار بازو در چهار گوشه است؛ هر لمس، بازو را نود درجه می‌چرخاند.", en: "Four arms sit at the four corners; each tap rotates an arm by ninety degrees." },
+      { fa: "هر بازو باید به سمت بازوی همسایهٔ بعدی اشاره کند تا ضلع مربع کامل شود.", en: "Each arm must point toward its next neighbor so the square's side is complete." },
+      { fa: "هر بازو را لمس کن تا رو به همسایهٔ بعدی بچرخد؛ خط‌ها که به هم رسیدند، مربع می‌درخشد!", en: "Tap each arm so it turns toward its next neighbor; when the lines meet, the square glows!" },
+    ],
+    solution: { fa: "چهار بازو را با لمس در زاویهٔ ۹۰ درجه تنظیم کن تا ضلع‌های مربع به هم بچسبند.", en: "Rotate the four arms with taps to their ninety-degree angles so the square's sides connect." },
+    difficulty: "medium",
+    mechanic: "Rotate (Arms)",
+  },
+  {
+    id: 248,
+    world: 27,
+    name: { fa: "حسگر دود", en: "The Smoke Sensor" },
+    question: {
+      fa: "صدای هشدار آزمایشگاه خاموش نمی‌شود.",
+      en: "The lab alarm will not stop ringing.",
+    },
+    hints: [
+      { fa: "بخارِ کتری بی‌خطر است اما حسگر مدام فریاد می‌زند؛ چرا؟", en: "The kettle steam is harmless, yet the sensor keeps screaming; why?" },
+      { fa: "حسگر دقیقاً بالای بخار نصب شده؛ جای خالی روی دیوار را ببین.", en: "The sensor is mounted right above the steam; look at the empty spot on the wall." },
+      { fa: "حسگر را بکش و در جای خالی آن‌سوی دیوار بگذار، بعد دکمهٔ تأیید را بزن.", en: "Drag the sensor to the empty mount on the far side of the wall, then press the confirm button." },
+    ],
+    solution: { fa: "حسگر دود را از بالای بخار به جای خالی دیوار جابه‌جا کن و دکمهٔ تأیید را بزن.", en: "Move the smoke sensor from above the steam to the empty wall mount and press the confirm button." },
+    difficulty: "easy",
+    mechanic: "Relocate",
+  },
+  {
+    id: 249,
+    world: 27,
+    name: { fa: "رمز نهایی", en: "The Final Code" },
+    question: {
+      fa: "رمز نهایی آزمایشگاه چیست؟",
+      en: "What is the lab's final code?",
+    },
+    hints: [
+      { fa: "سه نمایشگر بالای در هرکدام یک عدد نشان می‌دهند؛ آن‌ها را با هم جمع کن.", en: "Three screens above the door each show a number; add them together." },
+      { fa: "۴ + ۲ + ۷ می‌شود سیزده؛ پس رمز دو رقمی است!", en: "4 + 2 + 7 makes thirteen, so the code has two digits!" },
+      { fa: "اول یک و بعد سه را بزن؛ در باز می‌شود.", en: "Press one first and then three; the door will open." },
+    ],
+    solution: { fa: "اعداد روی سه نمایشگر را جمع کن و حاصل را با صفحه‌کلید وارد کن.", en: "Add up the numbers on the three displays and enter the sum on the keypad." },
+    difficulty: "medium",
+    mechanic: "Sum Keypad",
+  },
+  {
+    id: 250,
+    world: 27,
+    name: { fa: "ماشین آزمایشگاه", en: "The Lab Machine" },
+    question: {
+      fa: "ماشین آزمایشگاه را فعال کن!",
+      en: "Activate the lab machine!",
+    },
+    hints: [
+      { fa: "روی ماشین سه جای خالی نشانه‌گذاری شده؛ هر قطعه شکل خودش را دارد.", en: "Three empty sockets are marked on the machine; each piece has its own shape." },
+      { fa: "باتری در محفظهٔ باتری، چرخ‌دنده در خانهٔ دندانه‌دار و تراشه در خانهٔ مربعی جا می‌شود.", en: "The battery fits the battery bay, the gear fits the toothed socket and the chip fits the square slot." },
+      { fa: "وقتی هر سه قطعه جا افتاد، اهرم سمت راست را به پایین بکش تا ماشین روشن شود.", en: "Once all three pieces are seated, pull the right-side lever down to power the machine." },
+    ],
+    solution: { fa: "باتری، چرخ‌دنده و قطعه را در محل‌های درست قرار بده و اهرم اصلی را به پایین بکش.", en: "Place the battery, gear and chip in their correct sockets, then pull the main lever down." },
+    difficulty: "medium",
+    mechanic: "Multi-step Machine",
+  },
+  {
+    id: 251,
+    world: 27,
+    name: { fa: "آمبولانس در ترافیک", en: "Ambulance in Traffic" },
+    question: {
+      fa: "ماشین آمبولانس در ترافیک گیر کرده؛ راه را باز کن!",
+      en: "The ambulance is stuck in traffic; clear the way!",
+    },
+    hints: [
+      { fa: "خانه‌های خالی جلوی آمبولانس را پیدا کن؛ خودروها فقط در ردیف خودشان حرکت می‌کنند.", en: "Find the empty cells ahead of the ambulance; cars only move along their own row or column." },
+      { fa: "خودرویی که راه خروجی را بسته، عمودی است؛ آن را به بالا هُل بده.", en: "The car blocking the exit stands vertically; nudge it upward." },
+      { fa: "ماشین عمودی را به بالا بکش تا خانهٔ خروجی آزاد شود، بعد آمبولانس راه می‌افتد.", en: "Drag the vertical car upward to free the exit cell, then the ambulance can drive off." },
+    ],
+    solution: { fa: "خودروهای جلوی آمبولانس را در فضای خالی جابه‌جا کن تا مسیر خروج باز شود.", en: "Slide the cars ahead of the ambulance into the empty space until the exit path is clear." },
+    difficulty: "medium",
+    mechanic: "Slide (Traffic)",
+  },
+  {
+    id: 252,
+    world: 27,
+    name: { fa: "چراغ راهنمایی", en: "The Traffic Light" },
+    question: {
+      fa: "چراغ راهنمایی خراب شده است.",
+      en: "The traffic light is broken.",
+    },
+    hints: [
+      { fa: "سه چراغ جدا افتاده‌اند؛ ترتیب همیشگی چراغ راهنمایی را به یاد بیاور.", en: "The three lamps came loose; remember the traffic light's usual order." },
+      { fa: "از بالا به پایین: قرمز اول، زرد دوم و سبز آخر.", en: "From top to bottom: red first, yellow second and green last." },
+      { fa: "هر چراغ را بکش و در خانهٔ هم‌رنگ نشانه‌گذاری‌شدهٔ خودش بگذار.", en: "Drag each lamp into its matching marked socket in the right order." },
+    ],
+    solution: { fa: "چراغ‌های قرمز، زرد و سبز را به ترتیب از بالا به پایین در جای خود قرار بده.", en: "Place the red, yellow and green lamps in their sockets from top to bottom." },
+    difficulty: "easy",
+    mechanic: "Sort (Lamps)",
   },
 ];
 

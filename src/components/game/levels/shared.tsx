@@ -81,14 +81,18 @@ export function useDragMove(onEnd?: (d: DragState, api: { reset: () => void; set
   return { ...state, bind, reset, setPos };
 }
 
-/** true if the center of dragged element ended inside target rect (with padding) */
-export function overElement(
-  dragRef: React.RefObject<HTMLElement | null>,
-  targetRef: React.RefObject<HTMLElement | null>,
-  pad = 10
-): boolean {
-  const a = dragRef.current?.getBoundingClientRect();
-  const b = targetRef.current?.getBoundingClientRect();
+/** true if the center of dragged element ended inside target rect (with padding).
+ *  Accepts either refs or live elements. */
+export type ElOrRef = React.RefObject<HTMLElement | null> | HTMLElement | null;
+
+function elRect(x: ElOrRef): DOMRect | null {
+  const el = x && typeof x === "object" && "current" in x ? x.current : (x as HTMLElement | null);
+  return el?.getBoundingClientRect() ?? null;
+}
+
+export function overElement(dragRef: ElOrRef, targetRef: ElOrRef, pad = 10): boolean {
+  const a = elRect(dragRef);
+  const b = elRect(targetRef);
   if (!a || !b) return false;
   const cx = a.left + a.width / 2;
   const cy = a.top + a.height / 2;
