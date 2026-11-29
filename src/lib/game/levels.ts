@@ -249,6 +249,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#9CCC65",
     soft: "#F1F8E9",
   },
+  {
+    id: 30,
+    name: { fa: "مرکز شهر", en: "Downtown" },
+    desc: {
+      fa: "گربهٔ پشت‌بام، مغازه‌ها، اتوبوس ایستگاه، سطل زباله، ساعت میدان، آسانسورها، عکاس، بستنی، چاله‌های خیابان و بنزین؛ مرکز شهر پر از معماست!",
+      en: "A rooftop cat, open shops, a stuck bus, litter, the square clock, elevators, a photographer, ice cream, potholes and fuel; downtown is full of puzzles!",
+    },
+    color: "#EC407A",
+    soft: "#FCE4EC",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -4519,6 +4529,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "دکمهٔ طبقهٔ همکف را نگه دار و سپس دکمهٔ باز شدن در را بزن.", en: "Hold the ground-floor button, then press the door-open button." },
     difficulty: "medium",
     mechanic: "Hold + Tap (Elevator)",
+  },
+  {
+    id: 273,
+    world: 30,
+    name: { fa: "گربهٔ پشت‌بام", en: "The Rooftop Cat" },
+    question: {
+      fa: "گربه روی پشت‌بام گیر کرده است.",
+      en: "The cat is stuck on the rooftop.",
+    },
+    hints: [
+      { fa: "گربه نمی‌تواند بپرد؛ به چیزی نیاز دارد تا از آن پایین بیاید.", en: "The cat can't jump; it needs something to climb down." },
+      { fa: "نردبان را بگیر و آن را به دیوار زیر پشت‌بام تکیه بده.", en: "Grab the ladder and lean it against the wall below the roof." },
+      { fa: "حالا روی گربه بزن تا از نردبان پایین بیاید.", en: "Now tap the cat so it climbs down the ladder." },
+    ],
+    solution: { fa: "نردبان را به دیوار تکیه بده و گربه را به سمت پایین هدایت کن.", en: "Lean the ladder on the wall and guide the cat down." },
+    difficulty: "easy",
+    mechanic: "Drag (Lean) + Guide",
+  },
+  {
+    id: 274,
+    world: 30,
+    name: { fa: "مغازهٔ باز", en: "The Open Shop" },
+    question: {
+      fa: "کدام مغازه هنوز باز است؟",
+      en: "Which shop is still open?",
+    },
+    hints: [
+      { fa: "دو نشانه مهم است: چراغ داخل مغازه و کرکره.", en: "Two clues matter: the shop's light and its shutter." },
+      { fa: "کرکرهٔ بالا یعنی آمادهٔ مشتری؛ چراغ روشن یعنی کسی داخل است.", en: "A raised shutter means ready; a lit window means someone is inside." },
+      { fa: "مغازهٔ وسطی هم چراغش روشن است و هم کرکره‌اش بالا است.", en: "The middle shop has its light on and its shutter up." },
+    ],
+    solution: { fa: "مغازه‌ای را انتخاب کن که چراغ داخل آن روشن و کرکره‌اش بالا است.", en: "Pick the shop with the light on and the shutter raised." },
+    difficulty: "easy",
+    mechanic: "Observe (Shop State)",
+  },
+  {
+    id: 275,
+    world: 30,
+    name: { fa: "اتوبوس ایستگاه را ترک می‌کند", en: "The Bus Departs" },
+    question: {
+      fa: "اتوبوس باید از ایستگاه خارج شود.",
+      en: "The bus must leave the stop.",
+    },
+    hints: [
+      { fa: "خودرویی جلوی اتوبوس را گرفته است.", en: "A car is blocking the bus from the front." },
+      { fa: "یک جای پارک خالی بالای خیابان هست.", en: "There is a free parking bay up the street." },
+      { fa: "خودروی جلوی اتوبوس را بکش و در جای خالی پارکش کن.", en: "Drag the car in front of the bus and park it in the empty bay." },
+    ],
+    solution: { fa: "خودروی جلوی ایستگاه را به فضای خالی منتقل کن.", en: "Move the car in front of the stop into the free space." },
+    difficulty: "medium",
+    mechanic: "Relocate (Parking)",
+  },
+  {
+    id: 276,
+    world: 30,
+    name: { fa: "سطل زباله", en: "The Full Bin" },
+    question: {
+      fa: "سطل زباله پر شده؛ شهر را تمیز کن.",
+      en: "The bin is overflowing; clean up the city.",
+    },
+    hints: [
+      { fa: "سه زباله روی زمین افتاده است.", en: "Three pieces of litter are on the ground." },
+      { fa: "هر زباله را بگیر و داخل سطل بینداز.", en: "Grab each piece of litter and drop it into the bin." },
+      { fa: "وقتی همه داخل شد، روی درِ سطل بزن تا بسته شود.", en: "When they are all in, tap the lid to close it." },
+    ],
+    solution: { fa: "زباله‌ها را داخل سطل مناسب بینداز و در آن را ببند.", en: "Drop the litter into the proper bin and close its lid." },
+    difficulty: "easy",
+    mechanic: "Litter Drag + Lid",
+  },
+  {
+    id: 277,
+    world: 30,
+    name: { fa: "ساعت میدان", en: "The Square Clock" },
+    question: {
+      fa: "ساعت میدان شهر اشتباه است.",
+      en: "The square clock is wrong.",
+    },
+    hints: [
+      { fa: "ساعت دیجیتال روی ساختمان روبه‌رو زمان درست را نشان می‌دهد.", en: "The digital clock on the building opposite shows the right time." },
+      { fa: "زمان درست ۳:۰۰ است؛ عقربهٔ دقیقه‌شمار باید روی ۱۲ باشد.", en: "The time is 3:00; the minute hand must point at 12." },
+      { fa: "عقربهٔ ساعت‌شمار را روی ۳ و عقربهٔ دقیقه‌شمار را روی ۱۲ بکش.", en: "Drag the hour hand to 3 and the minute hand to 12." },
+    ],
+    solution: { fa: "عقربه‌ها را با ساعت دیجیتال روی ساختمان روبه‌رو هماهنگ کن.", en: "Match the hands with the digital clock across the street." },
+    difficulty: "special",
+    mechanic: "Set Clock Hands",
+  },
+  {
+    id: 278,
+    world: 30,
+    name: { fa: "ساختمان بدون آسانسور", en: "No Elevator Here" },
+    question: {
+      fa: "کدام ساختمان آسانسور ندارد؟",
+      en: "Which building has no elevator?",
+    },
+    hints: [
+      { fa: "درِ فلزی دوقلو با فلش‌ها یعنی آسانسور.", en: "A twin metal door with arrows means an elevator." },
+      { fa: "سه ساختمان کنار در خودشان درِ آسانسور دارند.", en: "Three buildings have an elevator door beside the entrance." },
+      { fa: "ساختمان آخر فقط در چوبی و پنجره دارد؛ آسانسوری نیست.", en: "The last building has only a wooden door and windows; no elevator." },
+    ],
+    solution: { fa: "ساختمانی را انتخاب کن که هیچ نشانه‌ای از آسانسور یا درِ آن ندارد.", en: "Choose the building with no sign of an elevator or its door." },
+    difficulty: "easy",
+    mechanic: "Observe (Elevator Signs)",
+  },
+  {
+    id: 279,
+    world: 30,
+    name: { fa: "عکس از برج", en: "The Tower Photo" },
+    question: {
+      fa: "عکاس می‌خواهد از برج عکس بگیرد.",
+      en: "The photographer wants a tower photo.",
+    },
+    hints: [
+      { fa: "دو مانع جلوی دوربین هستند.", en: "Two obstacles block the camera." },
+      { fa: "شاخه را بکش و کنار بگذار؛ سطل آشغال را هم از جلوی دوربین ببر.", en: "Drag the branch aside; move the trash can out of the way too." },
+      { fa: "حالا سر دوربین را بکش تا دقیقاً به سمت برج بچرخد؛ فلش می‌زند!", en: "Now drag the camera head to aim exactly at the tower; it flashes!" },
+    ],
+    solution: { fa: "موانع جلوی دوربین را کنار بزن و زاویه دوربین را تنظیم کن.", en: "Clear the obstacles and adjust the camera angle." },
+    difficulty: "medium",
+    mechanic: "Clear + Aim",
+  },
+  {
+    id: 280,
+    world: 30,
+    name: { fa: "بستنی جدید", en: "The New Ice Cream" },
+    question: {
+      fa: "کودک بستنی‌اش را روی زمین انداخته؛ کمکش کن.",
+      en: "The child dropped their ice cream; help them.",
+    },
+    hints: [
+      { fa: "بستنی روی زمین کثیف است؛ دیگر خوردنی نیست.", en: "The fallen cone is dirty; it can't be eaten." },
+      { fa: "روی ویترین بستنی‌فروشی بزن تا بستنی تازه بگیری.", en: "Tap the ice-cream shop window to get a fresh cone." },
+      { fa: "بستنی تازه را بکش و به دست کودک بده.", en: "Drag the fresh cone and give it to the child." },
+    ],
+    solution: { fa: "بستنی جدید را از فروشگاه بگیر و به کودک بده.", en: "Get a new cone from the shop and give it to the child." },
+    difficulty: "easy",
+    mechanic: "Tap Shop + Gift Drag",
+  },
+  {
+    id: 281,
+    world: 30,
+    name: { fa: "چاله‌های خیابان", en: "The Pothole Street" },
+    question: {
+      fa: "خیابان پر از چاله است.",
+      en: "The street is full of potholes.",
+    },
+    hints: [
+      { fa: "سه قطعهٔ آسفالت با شکل‌های مختلف کنار خیابان هست.", en: "Three asphalt patches in different shapes sit by the street." },
+      { fa: "هر چاله فقط با قطعهٔ هم‌شکل خودش پر می‌شود.", en: "Each pothole only accepts the patch with the same shape." },
+      { fa: "دایره را به چالهٔ گرد، مربع را به چالهٔ چهارگوش و مثلث را به چالهٔ سه‌گوش بکش.", en: "Drag the circle to the round hole, the square to the square hole and the triangle to the triangle hole." },
+    ],
+    solution: { fa: "قطعات آسفالت را روی چاله‌های هم‌شکل قرار بده.", en: "Place the asphalt patches onto the matching potholes." },
+    difficulty: "medium",
+    mechanic: "Patch Shapes",
+  },
+  {
+    id: 282,
+    world: 30,
+    name: { fa: "سوخت بیشتر", en: "More Fuel" },
+    question: {
+      fa: "کدام ماشین سوخت بیشتری دارد؟",
+      en: "Which car has more fuel?",
+    },
+    hints: [
+      { fa: "بالای هر ماشین یک نمایشگر بنزین است.", en: "Each car has a fuel gauge above it." },
+      { fa: "هرچه عقربه نزدیک‌تر به F باشد، باک پرتر است.", en: "The closer the needle is to F, the fuller the tank." },
+      { fa: "ماشین سبز عقربه‌اش تقریباً روی F است؛ آن را انتخاب کن.", en: "The green car's needle is almost at F; pick it." },
+    ],
+    solution: { fa: "سطح بنزین نمایشگر هر ماشین را مقایسه کن و بیشترین را انتخاب کن.", en: "Compare the fuel gauges and pick the fullest tank." },
+    difficulty: "easy",
+    mechanic: "Observe (Fuel Gauges)",
   },
 ];
 

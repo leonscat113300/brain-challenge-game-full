@@ -224,6 +224,11 @@
   to { transform: rotate(360deg); }
 }
 
+@keyframes drive-by {
+  from { transform: translateX(0); }
+  to { transform: translateX(700%); }
+}
+
 /* chunky cartoon button */
 .btn-chunky {
   position: relative;
