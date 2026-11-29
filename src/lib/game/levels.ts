@@ -239,6 +239,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#EF6C00",
     soft: "#FFF3E0",
   },
+  {
+    id: 29,
+    name: { fa: "محلهٔ شهر", en: "City Blocks" },
+    desc: {
+      fa: "پیک موتوری، فواره، پنجره‌ها، بادبادک، تونل، سایبان، مسیر دوچرخه، سیم چراغ عابر، صندوق‌های پستی و آسانسور؛ محلهٔ شهر معماهاست!",
+      en: "A bike courier, a fountain, windows, a kite, a tunnel, an awning, bike lanes, a broken wire, mailboxes and a stuck elevator; the city blocks have it all!",
+    },
+    color: "#9CCC65",
+    soft: "#F1F8E9",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -4339,6 +4349,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "مسیر روی نقشه را از خیابان اصلی تا ورودی مترو دنبال کن.", en: "Trace the route on the map from the main street to the metro entrance." },
     difficulty: "medium",
     mechanic: "Trace (Metro)",
+  },
+  {
+    id: 263,
+    world: 29,
+    name: { fa: "بستهٔ پیک موتوری", en: "The Courier's Package" },
+    question: {
+      fa: "پیک موتوری نمی‌تواند بسته را تحویل دهد.",
+      en: "The bike courier cannot deliver the package.",
+    },
+    hints: [
+      { fa: "جعبهٔ بزرگ جلوی در ورودی ساختمان راه را بسته است.", en: "A big crate blocks the building's entrance door." },
+      { fa: "اول جعبه را کنار بکش تا در ورودی آزاد شود.", en: "First drag the crate aside to free the entrance." },
+      { fa: "حالا بستهٔ روی موتور را بکش و در در ورودی بگذار.", en: "Now drag the package from the bike onto the entrance door." },
+    ],
+    solution: { fa: "مانع جلوی ساختمان را کنار بزن و بسته را به در ورودی بکش.", en: "Move the obstacle aside and drag the package to the entrance door." },
+    difficulty: "medium",
+    mechanic: "Clear + Deliver",
+  },
+  {
+    id: 264,
+    world: 29,
+    name: { fa: "فوارهٔ خاموش", en: "The Silent Fountain" },
+    question: {
+      fa: "فوارهٔ میدان شهر خاموش شده است.",
+      en: "The city-square fountain has stopped.",
+    },
+    hints: [
+      { fa: "لولهٔ جداشده روی حاشیهٔ میدان افتاده است.", en: "The detached pipe lies on the square's edge." },
+      { fa: "لوله را به خروجی پمپ زیر فواره بکش تا آب راه بیفتد.", en: "Drag the pipe onto the pump outlet under the fountain." },
+      { fa: "بعد شیر آب را بچرخان تا فواره جوش بزند!", en: "Then turn the water valve so the fountain bursts to life!" },
+    ],
+    solution: { fa: "لولهٔ جداشده را به خروجی پمپ وصل کن و شیر آب را باز کن.", en: "Connect the detached pipe to the pump outlet and open the water valve." },
+    difficulty: "medium",
+    mechanic: "Pipe + Valve",
+  },
+  {
+    id: 265,
+    world: 29,
+    name: { fa: "پنجرهٔ پیرمرد", en: "The Old Man's Window" },
+    question: {
+      fa: "کدام پنجره متعلق به خانهٔ پیرمرد است؟",
+      en: "Which window belongs to the old man's house?",
+    },
+    hints: [
+      { fa: "پیرمرد می‌گوید: پنجره‌ام گلدان دارد و پرده‌اش آبی است.", en: "The old man says: my window has a flowerpot and a blue curtain." },
+      { fa: "پنجره‌ها را یکی‌یکی نگاه کن؛ بعضی فقط گلدان دارند.", en: "Look at each window; some have only a flowerpot." },
+      { fa: "فقط پنجره‌ای که هم گلدان دارد هم پردهٔ آبی، خانهٔ اوست.", en: "Only the window with BOTH a flowerpot and a blue curtain is his." },
+    ],
+    solution: { fa: "پنجره‌ای را انتخاب کن که گلدان و پردهٔ آبی مورد اشاره در تصویر را دارد.", en: "Choose the window with the flowerpot and the blue curtain shown in the picture." },
+    difficulty: "easy",
+    mechanic: "Observe (Windows)",
+  },
+  {
+    id: 266,
+    world: 29,
+    name: { fa: "بادبادک گم‌شده", en: "The Lost Kite" },
+    question: {
+      fa: "کودک در پارک بادبادکش را گم کرده است.",
+      en: "The child has lost his kite in the park.",
+    },
+    hints: [
+      { fa: "نخ بادبادک از پشت درخت بزرگ بیرون افتاده است.", en: "The kite string peeks out from behind the big tree." },
+      { fa: "هلال نخ را کنار تنهٔ درخت پیدا کن و لمسش کن.", en: "Find the string loop by the tree trunk and tap it." },
+      { fa: "حالا قرقرهٔ نخ را بکش و در دست کودک بگذار.", en: "Now drag the string spool into the child's hand." },
+    ],
+    solution: { fa: "نخ بادبادک را از پشت درخت پیدا کن و به دست کودک برگردان.", en: "Find the kite string behind the tree and return it to the child." },
+    difficulty: "easy",
+    mechanic: "Hidden Object (Kite)",
+  },
+  {
+    id: 267,
+    world: 29,
+    name: { fa: "کامیون و تونل", en: "The Truck & Tunnel" },
+    question: {
+      fa: "کامیون نمی‌تواند از تونل عبور کند.",
+      en: "The truck cannot pass through the tunnel.",
+    },
+    hints: [
+      { fa: "میلهٔ ارتفاع بالای تونل را نگاه کن؛ کامیون خیلی بلند است.", en: "Look at the height bar over the tunnel; the truck is too tall." },
+      { fa: "نردبان و لوله‌های بلند روی سقف کامیون را پایین بکش.", en: "Drag the ladder and the tall pipes off the truck's roof." },
+      { fa: "وقتی بارهای بلند برداشته شدند، کامیون از تونل می‌گذرد!", en: "Once the tall loads are off, the truck fits through the tunnel!" },
+    ],
+    solution: { fa: "بارهای بلند روی سقف کامیون را بردار تا ارتفاع آن کم شود.", en: "Remove the tall loads on the truck's roof to reduce its height." },
+    difficulty: "medium",
+    mechanic: "Unload (Roof)",
+  },
+  {
+    id: 268,
+    world: 29,
+    name: { fa: "قبل از باران", en: "Before the Rain" },
+    question: {
+      fa: "فروشگاه باید قبل از باران بسته شود.",
+      en: "The shop must be closed before the rain.",
+    },
+    hints: [
+      { fa: "اول سایبان را جمع کن تا خیس نشود.", en: "First fold the awning so it doesn't get wet." },
+      { fa: "بعد جعبه‌های بیرون را یکی‌یکی داخل مغازه ببر.", en: "Then carry the outside boxes into the shop, one by one." },
+      { fa: "آخرِ کار در مغازه را ببند تا باران از همه‌چیز محافظت کند.", en: "Finally close the shop door so the rain protects everything." },
+    ],
+    solution: { fa: "سایبان را جمع کن، اجناس بیرون را داخل ببر و در را ببند.", en: "Fold the awning, bring the outside items in, and close the door." },
+    difficulty: "medium",
+    mechanic: "Multi-step (Closing)",
+  },
+  {
+    id: 269,
+    world: 29,
+    name: { fa: "مسیر امن دوچرخه", en: "The Safe Bike Lane" },
+    question: {
+      fa: "کدام مسیر دوچرخه‌سواری امن‌تر است؟",
+      en: "Which bike route is the safer one?",
+    },
+    hints: [
+      { fa: "سه مسیر از خانه شروع می‌شود؛ علامت هر مسیر را ببین.", en: "Three routes start at the house; look at each route's signs." },
+      { fa: "مسیر وسط با خیابان خودروها یکی است؛ مسیر بالا علامت ممنوع دارد.", en: "The middle path shares the car road; the top one has a no-bikes sign." },
+      { fa: "مسیری که با خط دوچرخه و جدول سبز از خیابان جداست، امن‌ترین است.", en: "The path with a bike line and a green hedge separating it from cars is safest." },
+    ],
+    solution: { fa: "مسیر مشخص‌شده با خط دوچرخه را انتخاب کن که از خیابان خودروها جداست.", en: "Choose the path marked with a bike line that is separated from the car street." },
+    difficulty: "easy",
+    mechanic: "Observe (Paths)",
+  },
+  {
+    id: 270,
+    world: 29,
+    name: { fa: "سیم چراغ عابر", en: "The Broken Wire" },
+    question: {
+      fa: "چراغ عابر پیاده خراب شده است.",
+      en: "The pedestrian light is broken.",
+    },
+    hints: [
+      { fa: "سیمِ جداشده دو سر دارد؛ هر سر باید به یک ترمینال وصل شود.", en: "The broken wire has two ends; each end must reach a terminal." },
+      { fa: "سر سیم را به ترمینال هم‌رنگش روی ستون بکش.", en: "Drag each wire end onto its matching terminal on the pole." },
+      { fa: "وقتی هر دو وصل شدند، دکمهٔ عبور را فشار بده تا چراغ سبز شود!", en: "When both are connected, press the crossing button to turn it green!" },
+    ],
+    solution: { fa: "سیم قطع‌شده را وصل کن و دکمهٔ عبور را فشار بده.", en: "Connect the broken wire and press the crossing button." },
+    difficulty: "medium",
+    mechanic: "Wire Splice + Tap",
+  },
+  {
+    id: 271,
+    world: 29,
+    name: { fa: "نامه‌های پستچی", en: "The Postman's Letters" },
+    question: {
+      fa: "پستچی نامه‌ها را اشتباه توزیع کرده است.",
+      en: "The postman has mixed up the letters.",
+    },
+    hints: [
+      { fa: "روی هر نامه یک شمارهٔ خانه نوشته شده است.", en: "Each letter carries a house number." },
+      { fa: "شمارهٔ روی صندوق هر خانه را با شمارهٔ نامه مطابقت بده.", en: "Match the letter's number with the number on each mailbox." },
+      { fa: "سه نامه: ۴ به خانهٔ ۴، ۹ به خانهٔ ۹ و ۱۵ به خانهٔ ۱۵.", en: "Three letters: 4 goes to house 4, 9 to house 9 and 15 to house 15." },
+    ],
+    solution: { fa: "نامه‌ها را بر اساس شمارهٔ خانه به صندوق‌های درست بکش.", en: "Drag the letters to the correct mailboxes by their house numbers." },
+    difficulty: "medium",
+    mechanic: "Match (Letters)",
+  },
+  {
+    id: 272,
+    world: 29,
+    name: { fa: "آسانسور گیرکرده", en: "The Stuck Elevator" },
+    question: {
+      fa: "آسانسور بین دو طبقه گیر کرده است.",
+      en: "The elevator is stuck between two floors.",
+    },
+    hints: [
+      { fa: "دکمهٔ طبقهٔ همکف را نگه دار؛ عقربهٔ نجات پر می‌شود.", en: "Hold the ground-floor button; the rescue ring fills up." },
+      { fa: "نگه‌داشتن طولانی آسانسور را آرام تا همکف پایین می‌آورد.", en: "The long hold slowly brings the elevator down to ground level." },
+      { fa: "حالا دکمهٔ باز شدن در را بزن تا سرنشین بیرون بیاید!", en: "Now press the door-open button so the passenger steps out!" },
+    ],
+    solution: { fa: "دکمهٔ طبقهٔ همکف را نگه دار و سپس دکمهٔ باز شدن در را بزن.", en: "Hold the ground-floor button, then press the door-open button." },
+    difficulty: "medium",
+    mechanic: "Hold + Tap (Elevator)",
   },
 ];
 
