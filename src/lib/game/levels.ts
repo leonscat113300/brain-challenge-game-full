@@ -259,6 +259,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#EC407A",
     soft: "#FCE4EC",
   },
+  {
+    id: 31,
+    name: { fa: "شهر در حال کار", en: "City at Work" },
+    desc: {
+      fa: "چراغِ روشن در روز، شلنگ باغبانی، سایهٔ ساختمان‌ها، نقشهٔ تاکسی، قطار مترو، سکه‌های مغازه، سگ گم‌شده، مسیر بیمارستان، دیوار آجری و دریچهٔ فاضلاب؛ شهر کارهای زیادی دارد!",
+      en: "A daylight lamp, a garden hose, building shadows, the taxi map, the metro train, shopkeeper coins, a lost dog, hospital roads, a brick wall and a sewer drain; the city is busy at work!",
+    },
+    color: "#8D6E63",
+    soft: "#EFEBE9",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -4699,6 +4709,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "سطح بنزین نمایشگر هر ماشین را مقایسه کن و بیشترین را انتخاب کن.", en: "Compare the fuel gauges and pick the fullest tank." },
     difficulty: "easy",
     mechanic: "Observe (Fuel Gauges)",
+  },
+  {
+    id: 283,
+    world: 31,
+    name: { fa: "چراغ روشنِ روز", en: "The Daylight Lamp" },
+    question: {
+      fa: "چراغ خیابان در روز روشن مانده است.",
+      en: "The street lamp is still on during the day.",
+    },
+    hints: [
+      { fa: "یک حسگر کوچک روی پایهٔ چراغ هست، اما چیزی جلوی آن را گرفته.", en: "A small sensor sits on the lamp post, but something is covering it." },
+      { fa: "تا وقتی درپوش روی حسگر است، حسگر فکر می‌کند شب است.", en: "While the cover sits on the sensor, it thinks it is night." },
+      { fa: "درپوش را با انگشت بکش و کنار بگذار تا حسگر نور روز را ببیند.", en: "Drag the cover aside so the sensor can see the daylight." },
+    ],
+    solution: { fa: "حسگر نور را از زیر پوشش خارج کن تا چراغ خاموش شود.", en: "Uncover the light sensor so the lamp switches off." },
+    difficulty: "easy",
+    mechanic: "Uncover (Sensor)",
+  },
+  {
+    id: 284,
+    world: 31,
+    name: { fa: "آبیاری پارک", en: "Watering the Park" },
+    question: {
+      fa: "گلدان‌های پارک باید آب داده شوند.",
+      en: "The park planters need watering.",
+    },
+    hints: [
+      { fa: "سر شلنگ هنوز به شیر آب وصل نیست.", en: "The hose end is not connected to the tap yet." },
+      { fa: "سرِ فلزی شلنگ را بکش و روی شیر آب بگذار تا وصل شود.", en: "Drag the metal hose end onto the tap to connect it." },
+      { fa: "حالا نازل را روی هر گلدان ببر و نگه دار تا آب بخورد؛ سه گلدان است!", en: "Now carry the nozzle to each planter and hold to water it; there are three!" },
+    ],
+    solution: { fa: "شلنگ را به شیر آب وصل کن و آن را به سمت گلدان‌ها بکش.", en: "Connect the hose to the tap, then drag it toward the planters." },
+    difficulty: "medium",
+    mechanic: "Hose Connect + Water",
+  },
+  {
+    id: 285,
+    world: 31,
+    name: { fa: "سایهٔ ساختمان", en: "The Building Shadow" },
+    question: {
+      fa: "کدام ساختمان سایهٔ بیشتری ایجاد می‌کند؟",
+      en: "Which building casts the bigger shadow?",
+    },
+    hints: [
+      { fa: "خورشید از یک سمت می‌تابد و سایه‌ها به سمت مقابل می‌افتند.", en: "The sun shines from one side, so shadows fall opposite." },
+      { fa: "با یک زاویهٔ نور، ساختمان بلندتر سایهٔ بلندتری می‌اندازد.", en: "With the same sun angle, the taller building casts the longer shadow." },
+      { fa: "سایه‌ها روی زمین کشیده شده‌اند؛ طولانی‌ترین سایه مال کدام است؟", en: "The shadows are drawn on the ground; which one stretches the longest?" },
+    ],
+    solution: { fa: "جهت تابش خورشید را بررسی کن و ساختمان مناسب را انتخاب کن.", en: "Check the sun direction and pick the right building." },
+    difficulty: "easy",
+    mechanic: "Observe (Shadow Logic)",
+  },
+  {
+    id: 286,
+    world: 31,
+    name: { fa: "نقشهٔ تاکسی", en: "The Taxi Map" },
+    question: {
+      fa: "راننده تاکسی مسیرش را گم کرده است.",
+      en: "The taxi driver has lost his way.",
+    },
+    hints: [
+      { fa: "روی داشبرد، فلشِ جهت حرکت ماشین به سمت راست است.", en: "On the dash, the arrow for the car's heading points right." },
+      { fa: "فلشِ روی نقشه هنوز به سمت بالا است؛ یعنی نقشه هماهنگ نیست.", en: "The map's arrow still points up; the map is not aligned." },
+      { fa: "نقشه را با انگشت بچرخان تا فلش آن دقیقاً به سمت راست بیفتد.", en: "Rotate the map with your finger until its arrow points exactly right." },
+    ],
+    solution: { fa: "نقشه را بچرخان تا خیابان‌ها با جهت حرکت ماشین هماهنگ شوند.", en: "Rotate the map so the streets align with the car's heading." },
+    difficulty: "medium",
+    mechanic: "Rotate (Map Compass)",
+  },
+  {
+    id: 287,
+    world: 31,
+    name: { fa: "قطار مترو", en: "The Metro Train" },
+    question: {
+      fa: "قطار مترو نمی‌تواند حرکت کند.",
+      en: "The metro train cannot move.",
+    },
+    hints: [
+      { fa: "یک جعبهٔ کارگری روی ریل مانده است.", en: "A worker's crate is stuck on the rail." },
+      { fa: "جعبه را بکش و از روی ریل کنار بگذار؛ بعد دستگیرهٔ در را به سمت چپ بکش تا درها بسته شوند.", en: "Drag the crate off the rail; then slide the door handle left to shut the doors." },
+      { fa: "حالا دکمهٔ حرکت را بزن تا قطار راه بیفتد!", en: "Now press the depart button so the train moves!" },
+    ],
+    solution: { fa: "مانع روی ریل را بردار و درهای واگن را ببند.", en: "Clear the obstacle off the rail and close the wagon doors." },
+    difficulty: "medium",
+    mechanic: "Clear + Slide Doors + Depart",
+  },
+  {
+    id: 288,
+    world: 31,
+    name: { fa: "پول خرد", en: "Exact Change" },
+    question: {
+      fa: "مغازه‌دار پول خرد ندارد.",
+      en: "The shopkeeper has no small change.",
+    },
+    hints: [
+      { fa: "روی فاکتور نوشته: ۱۸ سکه.", en: "The receipt says 18 coins." },
+      { fa: "سکه‌ها را در کاسه بینداز؛ جمع بالای کاسه نشان داده می‌شود.", en: "Drop coins into the bowl; the running sum shows above it." },
+      { fa: "یک ۱۰، یک ۵، یک ۲ و یک ۱ — دقیقاً ۱۸!", en: "One 10, one 5, one 2 and one 1 — exactly 18!" },
+    ],
+    solution: { fa: "سکه‌ها را طوری کنار هم قرار بده که مبلغ دقیق خرید ساخته شود.", en: "Arrange the coins so they add up to the exact price." },
+    difficulty: "medium",
+    mechanic: "Coin Sum Tray",
+  },
+  {
+    id: 289,
+    world: 31,
+    name: { fa: "سگ گم‌شده", en: "The Lost Dog" },
+    question: {
+      fa: "سگ در پارک گم شده است.",
+      en: "The dog is lost in the park.",
+    },
+    hints: [
+      { fa: "صاحبش قلاده را گم کرده؛ بدون قلاده نمی‌تواند سگ را صدا بزند.", en: "The owner lost the leash; he cannot call the dog without it." },
+      { fa: "قلاده پشت درختچه پنهان است؛ درختچه را کنار بکش.", en: "The leash hides behind a bush; drag the bush aside." },
+      { fa: "قلاده را بکش و به دست صاحب بده؛ او سگ را صدا می‌زند و سگ می‌دود!", en: "Drag the leash to the owner's hand; he calls and the dog comes running!" },
+    ],
+    solution: { fa: "قلاده را پیدا کن و به صاحبش بده تا سگ را صدا بزند.", en: "Find the leash and give it to the owner so he calls the dog." },
+    difficulty: "medium",
+    mechanic: "Hidden Search + Gift",
+  },
+  {
+    id: 290,
+    world: 31,
+    name: { fa: "مسیر بیمارستان", en: "Road to the Hospital" },
+    question: {
+      fa: "کدام مسیر به بیمارستان می‌رسد؟",
+      en: "Which road reaches the hospital?",
+    },
+    hints: [
+      { fa: "سه خیابان از میدان بیرون می‌روند.", en: "Three streets leave the square." },
+      { fa: "سرِ هر خیابان یک ساختمان مختلف است.", en: "Each street ends at a different building." },
+      { fa: "تابلوی صلیب سرخ کنار خیابان سمت راست است؛ همان مسیر را بزن.", en: "The red-cross sign stands by the right street; tap that road." },
+    ],
+    solution: { fa: "مسیر دارای علامت صلیب را از روی نقشه دنبال کن.", en: "Follow the path marked with the cross sign." },
+    difficulty: "easy",
+    mechanic: "Observe (Map Signs)",
+  },
+  {
+    id: 291,
+    world: 31,
+    name: { fa: "دیوار آجری", en: "The Brick Wall" },
+    question: {
+      fa: "ساختمان در حال ساخت است؛ کارگر به آجر نیاز دارد.",
+      en: "The site is under construction; the worker needs bricks.",
+    },
+    hints: [
+      { fa: "دیوار سه ردیف خالی دارد و از پایین ساخته می‌شود.", en: "The wall has three empty rows and builds from the bottom." },
+      { fa: "اول آجرِ پایین، بعد وسطی؛ ردیف بالا بدون پایین سرزمین می‌خورد!", en: "Bottom brick first, then the middle; the top row cannot float!" },
+      { fa: "هر آجر را بکش و روی ردیف خالیِ نوبتش بگذار: پایین، وسط، بالا.", en: "Drag each brick onto the empty row in turn: bottom, middle, top." },
+    ],
+    solution: { fa: "آجرها را از پایین به بالا روی دیوار قرار بده.", en: "Stack the bricks on the wall from bottom to top." },
+    difficulty: "medium",
+    mechanic: "Ordered Brick Stack",
+  },
+  {
+    id: 292,
+    world: 31,
+    name: { fa: "دریچهٔ فاضلاب", en: "The Flooded Street" },
+    question: {
+      fa: "باران خیابان را پر از آب کرده است.",
+      en: "The rain has flooded the street.",
+    },
+    hints: [
+      { fa: "دریچهٔ فاضلاب زیر آب گم شده؛ درپوشش جا گرفته است.", en: "The sewer grate is flooded over; its lid is jammed shut." },
+      { fa: "سه ضربهٔ محکم درپوش را باز می‌کند؛ هر ضربه لرزشی می‌دهد.", en: "Three firm taps pop the lid loose; it wobbles with every tap." },
+      { fa: "روی درپوش دریچه سه بار بزن تا آب خیابان تخلیه شود!", en: "Tap the grate lid three times so the street water drains!" },
+    ],
+    solution: { fa: "دریچه فاضلاب را باز کن تا آب تخلیه شود.", en: "Open the sewer drain so the water drains away." },
+    difficulty: "easy",
+    mechanic: "Tap x3 (Jammed Lid)",
   },
 ];
 

@@ -145,7 +145,7 @@ interface GameState {
   setAdOpen: (v: boolean) => void;
 }
 
-export const TOTAL_LEVELS = 282;
+export const TOTAL_LEVELS = 292;
 export const BRANDED_TOTAL = 600;
 export const SKIP_COST = 50;
 export const HINT_COSTS = { 1: 25, 2: 50, 3: 100 } as const;
