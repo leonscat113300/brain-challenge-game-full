@@ -229,6 +229,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#00897B",
     soft: "#E0F2F1",
   },
+  {
+    id: 28,
+    name: { fa: "خیابان شهر", en: "The City Street" },
+    desc: {
+      fa: "چراغ عابر، تاکسی‌ها، بادکنک، اتوبوس شلوغ، کرکرهٔ مغازه، ساختمان‌ها، پمپ باد، نامه‌رسانی، چراغ پارک و مترو؛ خیابان شهر معماهاست!",
+      en: "Crossing lights, taxis, balloons, a crowded bus, shop shutters, buildings, bike pumps, letters, park lamps and the metro; the city street has it all!",
+    },
+    color: "#EF6C00",
+    soft: "#FFF3E0",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -4159,6 +4169,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "چراغ‌های قرمز، زرد و سبز را به ترتیب از بالا به پایین در جای خود قرار بده.", en: "Place the red, yellow and green lamps in their sockets from top to bottom." },
     difficulty: "easy",
     mechanic: "Sort (Lamps)",
+  },
+  {
+    id: 253,
+    world: 28,
+    name: { fa: "چراغ عابر", en: "The Crossing Button" },
+    question: {
+      fa: "عابر پیاده نمی‌تواند از خیابان عبور کند.",
+      en: "The pedestrian cannot cross the street.",
+    },
+    hints: [
+      { fa: "روی جدول کنار خیابان یک دکمهٔ زرد هست؛ همان کلید عبور است.", en: "There is a yellow button on the curb pole; that is the crossing key." },
+      { fa: "دکمه را لمس کن تا چراغ عابر سبز شود و ماشین‌ها بایستند.", en: "Tap the button so the walk light turns green and cars stop." },
+      { fa: "وقتی علامت عابر سبز شد، عابر خیابان را می‌گذرد!", en: "Once the walk sign turns green, the pedestrian crosses!" },
+    ],
+    solution: { fa: "دکمهٔ چراغ عابر را لمس کن تا علامت عبور فعال شود و عابر خیابان را بگذرد.", en: "Tap the crossing button to activate the walk sign so the pedestrian can cross." },
+    difficulty: "easy",
+    mechanic: "Tap (Crossing)",
+  },
+  {
+    id: 254,
+    world: 28,
+    name: { fa: "تاکسی درست", en: "The Right Taxi" },
+    question: {
+      fa: "کدام تاکسی مسافر را به مقصد می‌رساند؟",
+      en: "Which taxi takes the passenger to the destination?",
+    },
+    hints: [
+      { fa: "کارت بالای صفحه نشانی را نشان می‌دهد؛ به شکل مقصد نگاه کن.", en: "The card at the top shows the address; look at the destination icon." },
+      { fa: "مسیر روی کارت هر تاکسی به یک مکان متفاوت ختم می‌شود.", en: "Each taxi's card has a route ending at a different place." },
+      { fa: "تاکسی‌ای که مسیرش به کتابخانه ختم می‌شود، انتخاب درست است.", en: "The taxi whose route ends at the library is the right one." },
+    ],
+    solution: { fa: "تاکسی‌ای را انتخاب کن که مسیرش با نشانی روی نقشه هماهنگ است.", en: "Choose the taxi whose route matches the address on the map." },
+    difficulty: "medium",
+    mechanic: "Match (Route)",
+  },
+  {
+    id: 255,
+    world: 28,
+    name: { fa: "بادکنک پشت‌بام", en: "The Rooftop Balloon" },
+    question: {
+      fa: "بادکنک کودک به بالای ساختمان رفته است.",
+      en: "The child's balloon flew to the top of the building.",
+    },
+    hints: [
+      { fa: "نخ بادکنک پایین آمده؛ انگشتت را روی بادکنک بگذار.", en: "The string hangs down; put your finger on the balloon." },
+      { fa: "بادکنک را آرام به پایین بکش؛ رها نکن تا بالا برود!", en: "Pull the balloon down gently; don't let go or it flies up!" },
+      { fa: "آن را تا دست‌های کودک بکش تا بگیردش.", en: "Drag it down to the child's hands so he grabs it." },
+    ],
+    solution: { fa: "نخ بادکنک را بگیر و تا سمت کودک پایین بکش.", en: "Grab the balloon string and pull it down toward the child." },
+    difficulty: "easy",
+    mechanic: "Drag (Pull Down)",
+  },
+  {
+    id: 256,
+    world: 28,
+    name: { fa: "اتوبوس شلوغ", en: "The Crowded Bus" },
+    question: {
+      fa: "اتوبوس بیش از حد شلوغ است.",
+      en: "The bus is too crowded.",
+    },
+    hints: [
+      { fa: "تختهٔ بالای اتوبوس ترتیب ایستگاه‌ها را نشان می‌دهد.", en: "The board above the bus shows the stop order." },
+      { fa: "به بلیت هر مسافر نگاه کن؛ اول مسافرِ ایستگاه اول پیاده می‌شود.", en: "Look at each passenger's ticket; the first stop's passenger gets off first." },
+      { fa: "به ترتیب بیمارستان، مدرسه و بعد پارک پیاده کن.", en: "Unload hospital, then school, then park — in that order." },
+    ],
+    solution: { fa: "مسافران را به ترتیب مقصد از اتوبوس پیاده کن تا صندلی خالی شود.", en: "Let the passengers off in destination order to free the seats." },
+    difficulty: "medium",
+    mechanic: "Tap in Order",
+  },
+  {
+    id: 257,
+    world: 28,
+    name: { fa: "کرکرهٔ مغازه", en: "The Shop Shutter" },
+    question: {
+      fa: "فروشنده نمی‌تواند مغازه را باز کند.",
+      en: "The shopkeeper cannot open the shop.",
+    },
+    hints: [
+      { fa: "قفل پایین کرکره مغازه را بسته؛ اول بازش کن.", en: "The padlock at the bottom of the shutter locks it; open it first." },
+      { fa: "قفل را لمس کن تا قفل‌ها باز شود.", en: "Tap the padlock to pop it open." },
+      { fa: "حالا دستگیره را بگیر و کرکره را تا بالا بکش.", en: "Now grab the handle and drag the shutter all the way up." },
+    ],
+    solution: { fa: "قفل پایین کرکره را باز کن و کرکره را بالا بکش.", en: "Unlock the padlock and pull the shutter up." },
+    difficulty: "medium",
+    mechanic: "Unlock + Pull",
+  },
+  {
+    id: 258,
+    world: 28,
+    name: { fa: "ساختمان بلندتر", en: "The Taller Building" },
+    question: {
+      fa: "کدام ساختمان بلندتر است؟",
+      en: "Which building is taller?",
+    },
+    hints: [
+      { fa: "همهٔ ساختمان‌ها از خط خیابان شروع می‌شوند؛ خط‌چین قرمز را ببین.", en: "All buildings start from the street line; see the red dashed line." },
+      { fa: "آنتنِ روی پشت‌بام حساب نمی‌شود؛ فقط خودِ پشت‌بام ملاک است!", en: "The roof antenna doesn't count; only the rooftop matters!" },
+      { fa: "پشت‌بام ساختمان اول از همه بالاتر است؛ همان بلندترین است.", en: "The first building's rooftop is the highest — that one is tallest." },
+    ],
+    solution: { fa: "از روی خط پایه مقایسه کن؛ ساختمانی که پشت‌بامش بالاتر است بلندتر است.", en: "Compare from the baseline; the building with the highest rooftop is taller." },
+    difficulty: "easy",
+    mechanic: "Compare (Heights)",
+  },
+  {
+    id: 259,
+    world: 28,
+    name: { fa: "لاستیک پنچر", en: "The Flat Tire" },
+    question: {
+      fa: "دوچرخه‌سوار پنچر شده است.",
+      en: "The cyclist has a flat tire.",
+    },
+    hints: [
+      { fa: "سیم پمپ باز است؛ آن را به لاستیک وصل کن.", en: "The pump hose is loose; attach it to the tire." },
+      { fa: "نوک سیم را روی سوخت لاستیک بکش و رها کن.", en: "Drag the nozzle onto the tire valve and release." },
+      { fa: "دستگیرهٔ پمپ را نگه دار تا عقربهٔ فشار پر شود؛ سه بار پمپ کن!", en: "Hold the pump handle down to fill the pressure gauge; pump three strokes!" },
+    ],
+    solution: { fa: "پمپ باد را به لاستیک وصل کن و دستگیره را نگه دار تا باد شود.", en: "Attach the pump to the tire and hold the handle to inflate it." },
+    difficulty: "medium",
+    mechanic: "Connect + Hold",
+  },
+  {
+    id: 260,
+    world: 28,
+    name: { fa: "نامه‌رسان", en: "The Letter Delivery" },
+    question: {
+      fa: "نامه باید به خانه شمارهٔ ۱۲ برسد.",
+      en: "The letter must reach house number 12.",
+    },
+    hints: [
+      { fa: "شمارهٔ روی در هر خانه را بخوان.", en: "Read the number on each house's door." },
+      { fa: "خانه‌ها ۳، ۷ و ۱۲ هستند؛ دنبال ۱۲ بگرد.", en: "The houses are 3, 7 and 12; look for 12." },
+      { fa: "نامه را بکش و در صندوق خانهٔ ۱۲ بینداز.", en: "Drag the letter into house 12's mailbox." },
+    ],
+    solution: { fa: "شمارهٔ خانه‌ها را دنبال کن و نامه را به صندوق خانهٔ ۱۲ بکش.", en: "Follow the house numbers and drag the letter to house 12's mailbox." },
+    difficulty: "medium",
+    mechanic: "Drag (Deliver)",
+  },
+  {
+    id: 261,
+    world: 28,
+    name: { fa: "چراغ پارک", en: "The Park Lamp" },
+    question: {
+      fa: "پارک شهر تاریک است.",
+      en: "The city park is dark.",
+    },
+    hints: [
+      { fa: "دوشاخهٔ سیم روی زمین افتاده؛ آن را به پریز چراغ بکش.", en: "The wire plug lies on the ground; drag it to the lamp's socket." },
+      { fa: "وقتی وصل شد، کلید اصلی روی تابلوی کنار نیمکت را لمس کن.", en: "Once connected, tap the main switch on the panel by the bench." },
+      { fa: "چراغ روشن می‌شود و پارک گرم و روشن می‌شود!", en: "The lamp lights up and the park glows warm!" },
+    ],
+    solution: { fa: "چراغ خیابان را به سیم برق وصل کن و کلید اصلی را روشن کن.", en: "Connect the street lamp to the power wire and turn on the main switch." },
+    difficulty: "medium",
+    mechanic: "Connect + Switch",
+  },
+  {
+    id: 262,
+    world: 28,
+    name: { fa: "راه مترو", en: "The Metro Route" },
+    question: {
+      fa: "کدام مسیر به ایستگاه مترو می‌رسد؟",
+      en: "Which route reaches the metro station?",
+    },
+    hints: [
+      { fa: "سه مسیر رنگی از میدان شروع می‌شود؛ دنبال هر خط برو.", en: "Three colored routes start at the square; follow each line." },
+      { fa: "دو مسیر با علامت ضربدرِ «توقف ممنوع» روبه‌رو می‌شوند.", en: "Two routes meet a “no entry” cross mark." },
+      { fa: "مسیری که بدون ضربدر به در ورودی M می‌رسد، مسیر درست است.", en: "The route that reaches the M entrance without a cross is the right one." },
+    ],
+    solution: { fa: "مسیر روی نقشه را از خیابان اصلی تا ورودی مترو دنبال کن.", en: "Trace the route on the map from the main street to the metro entrance." },
+    difficulty: "medium",
+    mechanic: "Trace (Metro)",
   },
 ];
 

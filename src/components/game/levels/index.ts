@@ -254,6 +254,16 @@ import Level249 from "./Level249";
 import Level250 from "./Level250";
 import Level251 from "./Level251";
 import Level252 from "./Level252";
+import Level253 from "./Level253";
+import Level254 from "./Level254";
+import Level255 from "./Level255";
+import Level256 from "./Level256";
+import Level257 from "./Level257";
+import Level258 from "./Level258";
+import Level259 from "./Level259";
+import Level260 from "./Level260";
+import Level261 from "./Level261";
+import Level262 from "./Level262";
 
 export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> = {
   1: Level1,
@@ -508,4 +518,14 @@ export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> =
   250: Level250,
   251: Level251,
   252: Level252,
+  253: Level253,
+  254: Level254,
+  255: Level255,
+  256: Level256,
+  257: Level257,
+  258: Level258,
+  259: Level259,
+  260: Level260,
+  261: Level261,
+  262: Level262,
 };
