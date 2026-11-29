@@ -209,6 +209,16 @@ export const WORLDS: WorldMeta[] = [
     color: "#795548",
     soft: "#EFE8E4",
   },
+  {
+    id: 26,
+    name: { fa: "اتاق اختراع", en: "Invention Room" },
+    desc: {
+      fa: "پل فلزی، شیشه‌های رنگی، حسگرهای گردوغباری، چرخ‌دنده‌ها و میکروفون؛ اتاق اختراع معماهاست!",
+      en: "Metal bridges, paint jars, dusty sensors, gears and a microphone; invention-room puzzles are here!",
+    },
+    color: "#8E24AA",
+    soft: "#F3E5F5",
+  },
 ];
 
 export const LEVELS: LevelMeta[] = [
@@ -3799,6 +3809,176 @@ export const LEVELS: LevelMeta[] = [
     solution: { fa: "جعبه ابزار را باز کن؛ ماده داخل ظرف کوچک پشت ابزارهاست.", en: "Open the toolbox; the substance is inside the small jar behind the tools." },
     difficulty: "easy",
     mechanic: "Hidden Object",
+  },
+  {
+    id: 233,
+    world: 26,
+    name: { fa: "پل ربات", en: "Robot Bridge" },
+    question: {
+      fa: "ربات باید از روی پل عبور کند.",
+      en: "The robot must cross the bridge.",
+    },
+    hints: [
+      { fa: "پل به تنهایی نمی‌تواند وزن ربات را نگه دارد؛ زیر آن خالی است.", en: "The bridge can't hold the robot alone — the space under it is empty." },
+      { fa: "سه تیر فلزی در جعبهٔ کناری است؛ آن‌ها را زیر پل جا بزن.", en: "Three metal beams sit in the side crate; slot them under the bridge." },
+      { fa: "هر تیر را بکش و در یکی از سه خانهٔ زیر پل رها کن؛ بعد ربات راه می‌افتد.", en: "Drag each beam into one of the three slots under the bridge; then the robot sets off." },
+    ],
+    solution: { fa: "قطعات فلزی را زیر پل قرار بده تا استحکام آن افزایش پیدا کند.", en: "Place the metal pieces under the bridge to make it strong." },
+    difficulty: "medium",
+    mechanic: "Build (Bridge)",
+  },
+  {
+    id: 234,
+    world: 26,
+    name: { fa: "نارنجی‌ساز", en: "Orange Maker" },
+    question: {
+      fa: "کدام ترکیب رنگی نارنجی می‌سازد؟",
+      en: "Which color mix makes orange?",
+    },
+    hints: [
+      { fa: "سه شیشهٔ رنگ روی میز است: قرمز، زرد و آبی؛ فقط دو تا از آن‌ها نارنجی می‌سازند.", en: "Three jars sit on the table: red, yellow and blue; only two of them make orange." },
+      { fa: "نارنجی رنگ گرمی است؛ آبی خنک است و در ترکیب نارنجی نیست.", en: "Orange is a warm color; blue is cool and has no part in it." },
+      { fa: "شیشهٔ قرمز و شیشهٔ زرد را روی دیگ ترکیب بکش و رها کن.", en: "Drag the red jar and the yellow jar onto the mixing pot and let go." },
+    ],
+    solution: { fa: "رنگ قرمز و زرد را با هم ترکیب کن.", en: "Mix the red and the yellow together." },
+    difficulty: "easy",
+    mechanic: "Mix (Jars)",
+  },
+  {
+    id: 235,
+    world: 26,
+    name: { fa: "حسگر کثیف", en: "The Dirty Sensor" },
+    question: {
+      fa: "دستگاه شمارش اشتباه می‌کند.",
+      en: "The counting device counts wrong.",
+    },
+    hints: [
+      { fa: "روی صفحهٔ دستگاه عدد عجیبی دیده می‌شود: ۳؟ ولی روی میز ۴ توپ است.", en: "The panel shows an odd number: 3? But there are 4 balls on the table." },
+      { fa: "یکی از حسگرها با لکهٔ گردوغبار پوشیده شده و توپ ریز را نمی‌بیند.", en: "One of the sensors is covered by a dust smudge and misses the small ball." },
+      { fa: "انگشتت را روی لکهٔ حسگر وسط بکش تا پاک شود، بعد دکمهٔ شمارش را بزن.", en: "Drag your finger across the smudge on the middle sensor to wipe it, then press the count button." },
+    ],
+    solution: { fa: "یکی از حسگرهای پوشیده‌شده را تمیز کن تا تعداد درست ثبت شود.", en: "Clean the covered sensor so the right count is recorded." },
+    difficulty: "medium",
+    mechanic: "Wipe (Sensor)",
+  },
+  {
+    id: 236,
+    world: 26,
+    name: { fa: "چرخ‌دندهٔ مناسب", en: "The Right Gear" },
+    question: {
+      fa: "کدام قطعهٔ چرخ‌دنده مناسب است؟",
+      en: "Which gear piece fits?",
+    },
+    hints: [
+      { fa: "نیم‌چرخ‌دندهٔ روی دستگاه دندانه‌هایش پیدا است؛ بشمارشان.", en: "The half-gear on the machine shows its teeth — count them." },
+      { fa: "شش دندانه! دندانه‌های سه چرخ‌دندهٔ کناری را بشمار؛ یکی از آن‌ها جور است.", en: "Six teeth! Count the teeth of the three gears beside it; one of them matches." },
+      { fa: "چرخ‌دنده‌ای با ۶ دندانه را لمس کن تا در جای خود بنشیند.", en: "Tap the gear with 6 teeth so it snaps into place." },
+    ],
+    solution: { fa: "چرخ‌دنده‌ای را انتخاب کن که تعداد دندانه‌هایش با قطعهٔ مقابل هماهنگ باشد.", en: "Choose the gear whose tooth count matches the opposite piece." },
+    difficulty: "easy",
+    mechanic: "Match (Teeth)",
+  },
+  {
+    id: 237,
+    world: 26,
+    name: { fa: "بازوی مکانیکی", en: "The Mechanical Arm" },
+    question: {
+      fa: "ربات باید یک جعبهٔ سنگین را بلند کند.",
+      en: "The robot must lift a heavy box.",
+    },
+    hints: [
+      { fa: "جعبه خیلی سنگین است؛ ربات به یک بازوی مکانیکی نیاز دارد.", en: "The box is far too heavy; the robot needs the mechanical arm." },
+      { fa: "بازو روی دیوار آویزان است؛ روی جعبه دو نقطه دیده می‌شود.", en: "The arm hangs on the wall; two points sit on the box." },
+      { fa: "بازو را بکش و روی حلقهٔ اتصال (دایرهٔ زرد) رها کن؛ پیچ قرمز جایش بازو نیست.", en: "Drag the arm and drop it on the ring mount (the yellow circle); the red screw is not the spot." },
+    ],
+    solution: { fa: "بازوی مکانیکی را به محل اتصال روی جعبه وصل کن.", en: "Attach the mechanical arm to the mount on the box." },
+    difficulty: "medium",
+    mechanic: "Drag (Mount)",
+  },
+  {
+    id: 238,
+    world: 26,
+    name: { fa: "کدام ظرف؟", en: "Which Container?" },
+    question: {
+      fa: "کدام ظرف بیشترین حجم را دارد؟",
+      en: "Which container holds the most?",
+    },
+    hints: [
+      { fa: "کاسهٔ پهن به نظر بزرگ می‌آید، اما به ظاهر اعتماد نکن.", en: "The wide bowl looks big, but don't trust the look." },
+      { fa: "عدهٔ واحد روی هر ظرف نوشته شده؛ آن‌ها را با هم مقایسه کن.", en: "A unit count is written on each container; compare them with each other." },
+      { fa: "ارلن بلند با عدد ۱۰ بیشترین جا را دارد؛ همان را لمس کن.", en: "The tall flask with the number 10 holds the most — tap that one." },
+    ],
+    solution: { fa: "ظرفیت ظرف‌ها را با مقایسهٔ اندازه و شکل آن‌ها مشخص کن؛ ظاهر پهن‌تر همیشه به معنای حجم بیشتر نیست.", en: "Judge the capacity by comparing size and shape; a wider look does not always mean more volume." },
+    difficulty: "hard",
+    mechanic: "Compare (Volume)",
+  },
+  {
+    id: 239,
+    world: 26,
+    name: { fa: "دکمه‌های نقطه‌دار", en: "The Dot Buttons" },
+    question: {
+      fa: "سه دکمه باید به ترتیب فعال شوند.",
+      en: "Three buttons must activate in order.",
+    },
+    hints: [
+      { fa: "روی هر دکمه چند نقطهٔ کوچک است؛ دکمه‌ها شبیه هم هستند اما نقطه‌ها فرق دارند.", en: "Each button carries little dots; the buttons look alike but the dots differ." },
+      { fa: "از کم به زیاد؛ اول کمترین نقطه، بعد بیشتر، بعد بیشترین.", en: "Few to many: start with the fewest dots, then more, then the most." },
+      { fa: "اول دکمهٔ ۱ نقطه، بعد دکمهٔ ۲ نقطه و در آخر دکمهٔ ۳ نقطه.", en: "First the 1-dot button, then the 2-dot button, finally the 3-dot button." },
+    ],
+    solution: { fa: "ابتدا دکمهٔ دارای یک نقطه، سپس دو نقطه و در آخر سه نقطه را فشار بده.", en: "Press the one-dot button first, then two dots, and the three-dot one last." },
+    difficulty: "medium",
+    mechanic: "Order (Dots)",
+  },
+  {
+    id: 240,
+    world: 26,
+    name: { fa: "میکروفون", en: "The Microphone" },
+    question: {
+      fa: "ربات نمی‌تواند صدای دانشمند را بشنود.",
+      en: "The robot can't hear the scientist.",
+    },
+    hints: [
+      { fa: "دانشمند حرف می‌زند اما ربات بی‌حرکت است؛ ورودی صدای دستگاه خالی است.", en: "The scientist is talking but the robot stands still; the device's audio jack is empty." },
+      { fa: "میکروفون روی میز است؛ کابلش کوتاه است، باید آن را نزدیک دستگاه ببری.", en: "The microphone lies on the table; its cable is short, so bring it close to the device." },
+      { fa: "میکروفون را بکش و روی سوکت گرد دستگاه رها کن تا صدا جاری شود.", en: "Drag the microphone and drop it on the device's round socket so the sound flows." },
+    ],
+    solution: { fa: "میکروفون را از روی میز بردار و به ورودی دستگاه وصل کن.", en: "Pick up the microphone and plug it into the device input." },
+    difficulty: "easy",
+    mechanic: "Drag (Microphone)",
+  },
+  {
+    id: 241,
+    world: 26,
+    name: { fa: "محلول بنفش", en: "The Purple Solution" },
+    question: {
+      fa: "محلول بنفش ساخته نمی‌شود.",
+      en: "The purple solution won't mix.",
+    },
+    hints: [
+      { fa: "دفتر آزمایش باز است؛ نسخهٔ رنگ داخلش نوشته شده.", en: "The lab notebook is open; the color recipe is written inside." },
+      { fa: "دفتر می‌گوید: ۲ قرمز + ۱ آبی؛ ترتیب مهم نیست اما تعداد مهم است.", en: "The notebook says: 2 red + 1 blue; the order doesn't matter, the count does." },
+      { fa: "دکمهٔ قرمز را دو بار و دکمهٔ آبی را یک بار بزن، بعد دکمهٔ ترکیب را فشار بده.", en: "Tap the red button twice and the blue button once, then press the mix button." },
+    ],
+    solution: { fa: "رنگ قرمز و آبی را با نسبت مشخص‌شده در دفتر آزمایش ترکیب کن.", en: "Mix red and blue in the ratio written in the lab notebook." },
+    difficulty: "hard",
+    mechanic: "Mix (Ratio)",
+  },
+  {
+    id: 242,
+    world: 26,
+    name: { fa: "سیم قطع", en: "The Broken Wire" },
+    question: {
+      fa: "کدام مسیر برق قطع شده است؟",
+      en: "Which power path is cut?",
+    },
+    hints: [
+      { fa: "چهار سیم از دستگاه به چراغ‌ها می‌رود اما فقط یکی از چراغ‌ها خاموش است.", en: "Four wires run from the device to lamps, but only one lamp is dark." },
+      { fa: "سیمِ درست از وسط بریده و دو سرش از هم فاصله گرفته؛ جرقه ببین!", en: "The cut wire is severed in the middle; its two ends have drifted apart — look for the spark!" },
+      { fa: "سیم زرد در وسط شکاف دارد؛ همان را لمس کن تا جوش بخورد و چراغ روشن شود.", en: "The yellow wire has a gap in the middle — tap it to solder it and light the lamp." },
+    ],
+    solution: { fa: "سیمی را انتخاب کن که اتصال آن از وسط جدا شده است.", en: "Choose the wire whose connection is separated in the middle." },
+    difficulty: "medium",
+    mechanic: "Observe (Break)",
   },
 ];
 
