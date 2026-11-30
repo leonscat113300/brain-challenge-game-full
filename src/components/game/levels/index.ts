@@ -384,6 +384,16 @@ import Level379 from "./Level379";
 import Level380 from "./Level380";
 import Level381 from "./Level381";
 import Level382 from "./Level382";
+import Level383 from "./Level383";
+import Level384 from "./Level384";
+import Level385 from "./Level385";
+import Level386 from "./Level386";
+import Level387 from "./Level387";
+import Level388 from "./Level388";
+import Level389 from "./Level389";
+import Level390 from "./Level390";
+import Level391 from "./Level391";
+import Level392 from "./Level392";
 
 export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> = {
   1: Level1,
@@ -768,4 +778,14 @@ export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> =
   380: Level380,
   381: Level381,
   382: Level382,
+  383: Level383,
+  384: Level384,
+  385: Level385,
+  386: Level386,
+  387: Level387,
+  388: Level388,
+  389: Level389,
+  390: Level390,
+  391: Level391,
+  392: Level392,
 };

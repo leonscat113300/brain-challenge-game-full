@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import type { LevelProps } from "@/lib/game/types";
-import { Scene, sfx, useDragMove, overElement } from "./shared";
+import { Scene, sfx, useDragMove, overElement, type DragState } from "./shared";
 
 /* ------------------------------------------------------------------ */
 /* Level 306 — The Asteroid Belt. DOCX: سفینه نمی‌تواند از کمربند         */

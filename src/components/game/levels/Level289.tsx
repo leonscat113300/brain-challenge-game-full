@@ -50,7 +50,7 @@ export default function Level289({ lang, solved, onSolved, onMistake, onProgress
       onProgress(0.8);
       /* owner whistles, dog runs over */
       timers.current.push(setTimeout(() => sfx.chime(), 400));
-      timers.current.push(setTimeout(() => sfx.lion(), 900));
+      timers.current.push(setTimeout(() => sfx.pop(), 900));
       timers.current.push(
         setTimeout(() => {
           setDogArrived(true);

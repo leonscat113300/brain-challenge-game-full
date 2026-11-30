@@ -25,7 +25,6 @@ export default function Level232({ lang, solved, onSolved, onMistake, onProgress
     if (solved || doneRef.current || open) return;
     setOpen(true);
     sfx.click();
-    sfx.creak?.();
     onProgress(0.35);
   };
 

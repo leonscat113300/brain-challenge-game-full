@@ -112,11 +112,10 @@ export default function Level313({ lang, solved, onSolved, onMistake, onProgress
       <div
         className="absolute"
         style={{
-          left: "22%",
+          left: walking ? "34%" : "22%",
           top: floating ? "18%" : walking ? "34%" : "34%",
           width: "26%",
           transition: "top 1s ease, left 2.2s ease",
-          left: walking ? "34%" : "22%",
           zIndex: 20,
         }}
       >

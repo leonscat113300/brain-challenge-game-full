@@ -38,7 +38,7 @@ function BridgeSvg({ filled }: { filled: [boolean, boolean] }) {
       {/* plank slots: index 1 and 4 are the missing gaps */}
       {slots.map((x, i) => {
         const gapIndex = i === 1 ? 0 : i === 4 ? 1 : -1;
-        if (gapIndex >= 0 && !filled[gapIndex]) {
+        if (gapIndex >= 0 && !filled[gapIndex as 0 | 1]) {
           return (
             <g key={i}>
               <rect x={x} y="24" width="44" height="34" rx="6" fill="#8B5E3C" opacity="0.35" />
@@ -46,7 +46,7 @@ function BridgeSvg({ filled }: { filled: [boolean, boolean] }) {
             </g>
           );
         }
-        if (gapIndex >= 0 && filled[gapIndex]) {
+        if (gapIndex >= 0 && filled[gapIndex as 0 | 1]) {
           return (
             <g key={i} style={{ animation: "pop-in 0.45s ease-out both", transformBox: "fill-box", transformOrigin: "center" }}>
               <rect x={x} y="24" width="44" height="34" rx="6" fill="#C98A4B" stroke="#3B2E5A" strokeWidth="3.4" />

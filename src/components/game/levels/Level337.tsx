@@ -131,7 +131,7 @@ export default function Level337({ lang, solved, onSolved, onMistake, onProgress
                   <rect x="-105" y="-64" width="210" height="76" rx="14" fill="#F4F1FF" stroke={a.dark} strokeWidth="4" />
                   <path d="M -10 12 L 0 28 L 12 12 Z" fill="#F4F1FF" stroke={a.dark} strokeWidth="4" strokeLinejoin="round" />
                   <foreignObject x="-98" y="-60" width="196" height="70">
-                    <div xmlns="http://www.w3.org/1999/xhtml" style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100%", direction: fa ? "rtl" : "ltr" }}>
+                    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100%", direction: fa ? "rtl" : "ltr" }}>
                       <span style={{ fontSize: 13, fontWeight: 900, color: "#3A2E5C", textAlign: "center", lineHeight: 1.25 }}>{a.claim[fa ? "fa" : "en"]}</span>
                     </div>
                   </foreignObject>

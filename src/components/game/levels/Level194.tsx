@@ -11,9 +11,9 @@ import { Scene, sfx } from "./shared";
 /* when tapped and the eraser hidden behind it pops out.               */
 /* ------------------------------------------------------------------ */
 
-function EraserSvg({ className = "" }: { className?: string }) {
+function EraserSvg({ className = "", style }: { className?: string; style?: React.CSSProperties }) {
   return (
-    <svg viewBox="0 0 64 34" className={`block ${className}`} aria-hidden>
+    <svg viewBox="0 0 64 34" className={`block ${className}`} style={style} aria-hidden>
       <rect x="3" y="6" width="58" height="24" rx="8" fill="#F48FB1" stroke="#3B2E5A" strokeWidth="3" />
       <rect x="3" y="18" width="58" height="12" rx="6" fill="#E05A7E" stroke="#3B2E5A" strokeWidth="3" />
     </svg>

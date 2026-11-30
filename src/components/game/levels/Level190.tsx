@@ -94,7 +94,7 @@ export default function Level190({ lang, solved, onSolved, onMistake, onProgress
         <div className="grid h-full place-items-center">
           <svg viewBox="0 0 160 60" className="block h-full w-full" aria-hidden>
             <path d="M24 24 h36 M24 36 h30" stroke="#FAFAFA" strokeWidth="3.6" strokeLinecap="round" opacity={writing ? 1 : 0.25} style={{ transition: "opacity .6s ease" }} />
-            <text x="96" y="38" fontSize="22" fontWeight="900" fill="#FAFAFA" opacity={writing ? 1 : 0.12} style={{ transition: "opacity .6s ease" }} dir="ltr">
+            <text x="96" y="38" fontSize="22" fontWeight="900" fill="#FAFAFA" opacity={writing ? 1 : 0.12} style={{ transition: "opacity .6s ease", direction: "ltr" }}>
               ۲+۲=۴
             </text>
           </svg>

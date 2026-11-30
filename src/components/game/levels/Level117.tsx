@@ -307,14 +307,14 @@ export default function Level117({ lang, solved, onSolved, onMistake, onProgress
                 style={{ animation: won ? "wobble .8s ease-in-out" : isWrong ? "shake-hard .5s ease-in-out" : undefined }}
               >
                 <BasketSvg color={bk.color} dark={bk.dark} />
-                {contents.map((id, idx) => (
+                {contents.map((it, idx) => (
                   <span
-                    key={id}
+                    key={it.id}
                     aria-hidden
                     className="pointer-events-none absolute block w-[36%]"
                     style={{ left: MINI_POS[idx].l, top: MINI_POS[idx].t, animation: "pop-in .3s ease-out" }}
                   >
-                    <ItemArt id={id} />
+                    <ItemArt id={it.id} />
                   </span>
                 ))}
                 {/* counter chip n/4 */}
