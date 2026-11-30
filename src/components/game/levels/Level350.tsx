@@ -83,7 +83,7 @@ export default function Level350({ lang, solved, onSolved, onMistake, onProgress
     }
     let target = -1;
     for (let si = 0; si < 4; si++) {
-      if (overElement(medRefs[i], slotRefs[si], 10)) {
+      if (overElement(medRefs.current[i], slotRefs.current[si], 10)) {
         target = si;
         break;
       }
