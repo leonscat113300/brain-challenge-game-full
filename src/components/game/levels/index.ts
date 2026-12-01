@@ -444,6 +444,36 @@ import Level439 from "./Level439";
 import Level440 from "./Level440";
 import Level441 from "./Level441";
 import Level442 from "./Level442";
+import Level443 from "./Level443";
+import Level444 from "./Level444";
+import Level445 from "./Level445";
+import Level446 from "./Level446";
+import Level447 from "./Level447";
+import Level448 from "./Level448";
+import Level449 from "./Level449";
+import Level450 from "./Level450";
+import Level451 from "./Level451";
+import Level452 from "./Level452";
+import Level453 from "./Level453";
+import Level454 from "./Level454";
+import Level455 from "./Level455";
+import Level456 from "./Level456";
+import Level457 from "./Level457";
+import Level458 from "./Level458";
+import Level459 from "./Level459";
+import Level460 from "./Level460";
+import Level461 from "./Level461";
+import Level462 from "./Level462";
+import Level463 from "./Level463";
+import Level464 from "./Level464";
+import Level465 from "./Level465";
+import Level466 from "./Level466";
+import Level467 from "./Level467";
+import Level468 from "./Level468";
+import Level469 from "./Level469";
+import Level470 from "./Level470";
+import Level471 from "./Level471";
+import Level472 from "./Level472";
 
 export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> = {
   1: Level1,
@@ -888,4 +918,34 @@ export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> =
   440: Level440,
   441: Level441,
   442: Level442,
+  443: Level443,
+  444: Level444,
+  445: Level445,
+  446: Level446,
+  447: Level447,
+  448: Level448,
+  449: Level449,
+  450: Level450,
+  451: Level451,
+  452: Level452,
+  453: Level453,
+  454: Level454,
+  455: Level455,
+  456: Level456,
+  457: Level457,
+  458: Level458,
+  459: Level459,
+  460: Level460,
+  461: Level461,
+  462: Level462,
+  463: Level463,
+  464: Level464,
+  465: Level465,
+  466: Level466,
+  467: Level467,
+  468: Level468,
+  469: Level469,
+  470: Level470,
+  471: Level471,
+  472: Level472,
 };
