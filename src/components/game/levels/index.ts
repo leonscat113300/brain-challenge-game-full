@@ -414,6 +414,16 @@ import Level409 from "./Level409";
 import Level410 from "./Level410";
 import Level411 from "./Level411";
 import Level412 from "./Level412";
+import Level413 from "./Level413";
+import Level414 from "./Level414";
+import Level415 from "./Level415";
+import Level416 from "./Level416";
+import Level417 from "./Level417";
+import Level418 from "./Level418";
+import Level419 from "./Level419";
+import Level420 from "./Level420";
+import Level421 from "./Level421";
+import Level422 from "./Level422";
 
 export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> = {
   1: Level1,
@@ -828,4 +838,14 @@ export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> =
   410: Level410,
   411: Level411,
   412: Level412,
+  413: Level413,
+  414: Level414,
+  415: Level415,
+  416: Level416,
+  417: Level417,
+  418: Level418,
+  419: Level419,
+  420: Level420,
+  421: Level421,
+  422: Level422,
 };
