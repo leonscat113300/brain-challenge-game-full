@@ -267,6 +267,7 @@ export default function Level461({ lang, solved, onSolved, onMistake, onProgress
         return (
           <div
             key={i}
+            className="absolute"
             ref={(el) => {
               clockRefs.current[i] = el; /* HARD RULE: .current[i] */
             }}

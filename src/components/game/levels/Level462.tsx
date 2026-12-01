@@ -308,6 +308,7 @@ export default function Level462({ lang, solved, onSolved, onMistake, onProgress
         return (
           <div
             key={i}
+            className="absolute"
             ref={(el) => {
               pieceRefs.current[i] = el; /* HARD RULE: .current[i] */
             }}

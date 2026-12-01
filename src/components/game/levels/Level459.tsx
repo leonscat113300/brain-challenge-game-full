@@ -145,7 +145,7 @@ export default function Level459({ lang, solved, onSolved, onMistake, onProgress
     if (!separated || solved || unlockedRef.current) return;
     unlockedRef.current = true;
     sfx.unlock();
-    setTagVisible(true);
+    timers.current.push(window.setTimeout(() => setTagVisible(true), 10));
     timers.current.push(window.setTimeout(() => setCelebrate(true), 600));
     timers.current.push(window.setTimeout(() => {
       onProgress(1);
@@ -248,6 +248,7 @@ export default function Level459({ lang, solved, onSolved, onMistake, onProgress
 
       {/* draggable floor torch */}
       <div
+        className="absolute"
         aria-label={fa ? "چراغ روی چرخ‌دستی" : "torch on a cart"}
         role="slider"
         aria-valuemin={TORCH_MIN}

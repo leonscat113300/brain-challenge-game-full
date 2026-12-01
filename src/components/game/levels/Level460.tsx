@@ -92,7 +92,6 @@ export default function Level460({ lang, solved, onSolved, onMistake, onProgress
       setAngle(angleRef.current);
     }, 40);
     return () => stopLoop();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [frozen]);
 
   function wrong(msg: { fa: string; en: string }) {

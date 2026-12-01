@@ -144,10 +144,13 @@ export default function Level456({ lang, solved, onSolved, onMistake, onProgress
     timers.current.push(window.setTimeout(() => onSolved(), HOPS.length * 480 + 1300));
   }
 
-  /* horizontal knob drag → angle 0..180 (clamped; base normalized on end) */
+  /* horizontal knob drag → angle 0..180 (clamped; commits to state on release) */
   const drag = useDragMove((d, api) => {
     const a = Math.min(180, Math.max(0, d.x * DIAL_SENS));
     api.setPos(a / DIAL_SENS, 0);
+    /* CRITICAL: commit the angle so the reveal latch can fire —
+       without this the state stays 0 and the level is unsolvable */
+    if (!d.dragging) setAngle(a);
   });
 
   const frozen = solved || celebrate;
