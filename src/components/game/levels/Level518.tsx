@@ -252,7 +252,7 @@ export default function Level518({ lang, solved, onSolved, onMistake, onProgress
         aria-label={open ? (fa ? "بستن مکعب" : "close cube") : fa ? "باز کردن مکعب" : "explode cube"}
         className="absolute block rounded-full border-0 p-0"
         style={{
-          left: `${pctX(450)}%`,
+          left: `${pctX(770)}%`,
           top: `${pctY(408)}%`,
           transform: "translate(-50%, -50%)",
           width: "17%",

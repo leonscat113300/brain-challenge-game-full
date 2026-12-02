@@ -31,19 +31,19 @@ const pctY = (y: number) => (y / 460) * 82 + 2;
 const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#8D6E63", "#7CB56B"];
 const TARGET = 6;
-const TILE = 34;
-const TILE_GAP = 4;
+const TILE = 11;
+const TILE_GAP = 2;
 
 function Wheel({ label, value, onUp, onDown, armed, frozen }: { label: string; value: number; onUp: () => void; onDown: () => void; armed: boolean; frozen: boolean }) {
   return (
-    <div className="absolute flex flex-col items-center" style={{ width: "13%", minWidth: 104 }} aria-label={label}>
+    <div className="absolute flex flex-col items-center" style={{ width: "12%", minWidth: 46 }} aria-label={label}>
       <button
         type="button"
         onClick={onUp}
         disabled={frozen}
         aria-label={`${label} up`}
         className="flex items-center justify-center rounded-full border-0"
-        style={{ width: 40, height: 40, background: "#FFD154", border: "3px solid #C9A227", color: "#4E342E", fontSize: 18, fontWeight: 900, cursor: frozen ? "default" : "pointer" }}
+        style={{ width: 26, height: 26, background: "#FFD154", border: "3px solid #C9A227", color: "#4E342E", fontSize: 12, fontWeight: 900, cursor: frozen ? "default" : "pointer" }}
       >
         ▲
       </button>
@@ -60,7 +60,7 @@ function Wheel({ label, value, onUp, onDown, armed, frozen }: { label: string; v
         }}
         aria-hidden
       >
-        <span className="font-black" style={{ fontSize: 40, color: "#5D4037" }} dir="ltr">
+        <span className="font-black" style={{ fontSize: 22, color: "#5D4037" }} dir="ltr">
           {num(value, "fa")}
         </span>
         {/* spokes */}
@@ -76,7 +76,7 @@ function Wheel({ label, value, onUp, onDown, armed, frozen }: { label: string; v
         disabled={frozen}
         aria-label={`${label} down`}
         className="mt-1.5 flex items-center justify-center rounded-full border-0"
-        style={{ width: 40, height: 40, background: "#FFD154", border: "3px solid #C9A227", color: "#4E342E", fontSize: 18, fontWeight: 900, cursor: frozen ? "default" : "pointer" }}
+        style={{ width: 26, height: 26, background: "#FFD154", border: "3px solid #C9A227", color: "#4E342E", fontSize: 12, fontWeight: 900, cursor: frozen ? "default" : "pointer" }}
       >
         ▼
       </button>
@@ -210,8 +210,8 @@ export default function Level521({ lang, solved, onSolved, onMistake, onProgress
 
       {/* number card in the input tray */}
       <div className="pointer-events-none absolute" style={{ left: `${pctX(300)}%`, top: `${pctY(210)}%`, transform: "translate(-50%, -50%)", zIndex: 18 }}>
-        <div className="relative" style={{ width: 92, aspectRatio: "1 / 1.15", background: "#FFF8E1", border: "4px solid #8C5A2B", borderRadius: 14, boxShadow: "0 6px 12px rgba(0,0,0,.18)", transform: "rotate(-4deg)" }}>
-          <span className="absolute inset-0 flex items-center justify-center font-black" style={{ fontSize: 44, color: "#5D4037" }} dir="ltr">
+        <div className="relative" style={{ width: 58, aspectRatio: "1 / 1.15", background: "#FFF8E1", border: "4px solid #8C5A2B", borderRadius: 14, boxShadow: "0 6px 12px rgba(0,0,0,.18)", transform: "rotate(-4deg)" }}>
+          <span className="absolute inset-0 flex items-center justify-center font-black" style={{ fontSize: 26, color: "#5D4037" }} dir="ltr">
             {num(TARGET, "fa")}
           </span>
           <span className="absolute" style={{ left: "50%", bottom: "-40%", transform: "translateX(-50%)", background: "#FFFDF5", border: "2.5px solid #8D6E63", borderRadius: 999, padding: "1px 9px", whiteSpace: "nowrap" }} aria-hidden>
@@ -223,15 +223,15 @@ export default function Level521({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* wheels */}
-      <div className="absolute" style={{ left: `${pctX(400)}%`, top: `${pctY(268)}%`, transform: "translate(-50%, -50%)", zIndex: 20, animation: hlWheels ? `l521-hint 1.1s ease-in-out ${hintPulse}` : undefined }}>
+      <div className="absolute" style={{ left: `${pctX(385)}%`, top: `${pctY(282)}%`, transform: "translate(-50%, -50%)", zIndex: 20, animation: hlWheels ? `l521-hint 1.1s ease-in-out ${hintPulse}` : undefined }}>
         <Wheel label={fa ? "چرخ اول" : "wheel A"} value={wa} frozen={frozen} armed={armed} onUp={() => { if (!stamping) { setWa((v) => (v + 1) % 10); sfx.tick(); } }} onDown={() => { if (!stamping) { setWa((v) => (v + 9) % 10); sfx.tick(); } }} />
       </div>
-      <div className="absolute" style={{ left: `${pctX(540)}%`, top: `${pctY(268)}%`, transform: "translate(-50%, -50%)", zIndex: 20, animation: hlWheels ? `l521-hint 1.1s ease-in-out ${hintPulse}` : undefined }}>
+      <div className="absolute" style={{ left: `${pctX(458)}%`, top: `${pctY(282)}%`, transform: "translate(-50%, -50%)", zIndex: 20, animation: hlWheels ? `l521-hint 1.1s ease-in-out ${hintPulse}` : undefined }}>
         <Wheel label={fa ? "چرخ دوم" : "wheel B"} value={wb} frozen={frozen} armed={armed} onUp={() => { if (!stamping) { setWb((v) => (v + 1) % 10); sfx.tick(); } }} onDown={() => { if (!stamping) { setWb((v) => (v + 9) % 10); sfx.tick(); } }} />
       </div>
 
       {/* product display */}
-      <div className="pointer-events-none absolute" style={{ left: `${pctX(470)}%`, top: `${pctY(170)}%`, transform: "translate(-50%, -50%)", zIndex: 20 }} aria-hidden>
+      <div className="pointer-events-none absolute" style={{ left: `${pctX(420)}%`, top: `${pctY(180)}%`, transform: "translate(-50%, -50%)", zIndex: 20 }} aria-hidden>
         <div className="rounded-xl px-3 py-1" style={{ background: "#3E2F23", border: "3px solid #8C5A2B", minWidth: 96 }}>
           <span className="block text-center text-sm font-black" style={{ color: "#FFD154" }} dir="ltr">
             {wa > 0 && wb > 0 ? `${num(wa, "fa")} × ${num(wb, "fa")}` : "— × —"}
@@ -240,7 +240,7 @@ export default function Level521({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* stamp window: 6x6 tile grid */}
-      <div className="absolute" style={{ left: `${pctX(470)}%`, top: `${pctY(345)}%`, transform: "translate(-50%, -50%)", zIndex: 19 }} aria-hidden>
+      <div className="absolute" style={{ left: `${pctX(615)}%`, top: `${pctY(250)}%`, transform: "translate(-50%, -50%)", zIndex: 19 }} aria-hidden>
         <div className="rounded-xl" style={{ background: "#FFFDF5", border: "3px solid #8C5A2B", padding: 6, width: TARGET * (TILE + TILE_GAP) + 12 }}>
           <div style={{ display: "grid", gridTemplateColumns: `repeat(${TARGET}, ${TILE}px)`, gap: TILE_GAP }}>
             {Array.from({ length: TARGET * TARGET }).map((_, i) => (
@@ -272,7 +272,7 @@ export default function Level521({ lang, solved, onSolved, onMistake, onProgress
           left: `${pctX(700)}%`,
           top: `${pctY(280)}%`,
           width: "10%",
-          minWidth: 74,
+          minWidth: 54,
           aspectRatio: "1 / 1.5",
           transform: `translate(calc(-50% + 0px), calc(-50% + ${Math.min(drag.y, 56)}px))`,
           zIndex: 26,
@@ -307,7 +307,7 @@ export default function Level521({ lang, solved, onSolved, onMistake, onProgress
             left: `${pctX(655)}%`,
             top: `${pctY(165)}%`,
             width: "13%",
-            minWidth: 96,
+            minWidth: 60,
             aspectRatio: "1 / 1",
             transform: "translate(-50%, -50%)",
             zIndex: 28,

@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import type { LevelProps } from "@/lib/game/types";
-import { Scene, sfx, useDragMove, overElement } from "./shared";
+import { Scene, sfx, useDragMove } from "./shared";
 import { num } from "@/lib/game/utils";
 
 /* ------------------------------------------------------------------ */
@@ -129,13 +129,23 @@ export default function Level520({ lang, solved, onSolved, onMistake, onProgress
       return;
     }
     if (!d.everMoved) return;
+    /* live drop point from deltas — the DOM transform is one frame behind */
+    const box = scissorsRef.current?.parentElement?.getBoundingClientRect();
+    const mx = box ? box.x + 0.5 * box.width + d.x : 0;
+    const my = box ? box.y + 0.724 * box.height + d.y : 0;
     let hit = -1;
+    let bestD = Infinity;
     for (let i = 0; i < 4; i++) {
-      /* HARD RULE: rope element through refs.current[i] */
-      if (overElement(scissorsRef, ropeRefs.current[i], 10)) {
+      const rr = ropeRefs.current[i]?.getBoundingClientRect();
+      if (!rr) continue;
+      const dist = Math.hypot(mx - (rr.left + rr.width / 2), my - (rr.top + rr.height / 2));
+      if (dist < bestD) {
+        bestD = dist;
         hit = i;
-        break;
       }
+    }
+    if (hit === -1 || bestD > 70) {
+      hit = -1;
     }
     if (hit === -1) {
       api.reset();

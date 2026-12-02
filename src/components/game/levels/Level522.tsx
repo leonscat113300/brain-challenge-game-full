@@ -96,7 +96,7 @@ const ROADS: Road[] = [
 ];
 const HOUSE: [number, number] = [cx(0), cy(1)];
 const SCHOOL: [number, number] = [cx(7), cy(1)];
-const FLAG_POS: Record<string, [number, number]> = { A: [100, 108], B: [172, 180], C: [100, 254] };
+const FLAG_POS: Record<string, [number, number]> = { A: [90, 92], B: [195, 180], C: [90, 268] };
 
 /* road path with a wiggle so B FEELS longer than it is */
 function roadPath(road: Road): string {

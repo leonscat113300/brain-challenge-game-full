@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import type { LevelProps } from "@/lib/game/types";
-import { Scene, sfx, useDragMove, overElement } from "./shared";
+import { Scene, sfx, useDragMove } from "./shared";
 import { num } from "@/lib/game/utils";
 
 /* ------------------------------------------------------------------ */
@@ -170,13 +170,26 @@ export default function Level519({ lang, solved, onSolved, onMistake, onProgress
       return;
     }
     if (!d.everMoved) return;
+    /* compute the medal's live center from the drag deltas — React has not
+       re-rendered yet, so getBoundingClientRect would be one frame behind */
+    const box = medalRef.current?.parentElement?.getBoundingClientRect();
+    const mx = box ? box.x + 0.5 * box.width + d.x : 0;
+    const my = box ? box.y + 0.302 * box.height + d.y : 0;
     let hit = -1;
+    let bestD = Infinity;
     for (let i = 0; i < 3; i++) {
-      /* HARD RULE: element lookup through refs.current[i] */
-      if (overElement(medalRef, runnerRefs.current[i], 14)) {
+      const rr = runnerRefs.current[i]?.getBoundingClientRect();
+      if (!rr) continue;
+      const cx = rr.left + rr.width / 2;
+      const cy = rr.top + rr.height / 2;
+      const dist = Math.hypot(mx - cx, my - cy);
+      if (dist < bestD) {
+        bestD = dist;
         hit = i;
-        break;
       }
+    }
+    if (hit === -1 || bestD > 95) {
+      hit = -1;
     }
     if (hit === -1) {
       api.reset();
@@ -230,13 +243,6 @@ export default function Level519({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* question banner */}
-      <div className="pointer-events-none absolute" style={{ left: "50%", top: "26%", transform: "translateX(-50%)", zIndex: 18, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-4 py-1.5 text-xs font-black" style={{ background: "#FFF8E1", border: "3px solid #C9A227", color: "#5D4037" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "نفر دوم از نفر اول جلو می‌زند؛ حالا چه کسی اول است؟" : "The second runner overtakes the leader; who is first now?"}
-        </span>
-      </div>
-
       {/* runners */}
       {runners.map((r) => {
         const rank = rankOf(r.id);
@@ -252,7 +258,7 @@ export default function Level519({ lang, solved, onSolved, onMistake, onProgress
                 left: `${pctX(r.x)}%`,
                 top: `${pctY(r.y)}%`,
                 width: "13%",
-                minWidth: 96,
+                minWidth: 60,
                 aspectRatio: "110 / 150",
                 transform: "translate(-50%, -50%)",
                 transition: "left 1.25s ease-in-out",
@@ -303,7 +309,7 @@ export default function Level519({ lang, solved, onSolved, onMistake, onProgress
 
       {/* balloon holding the medal */}
       {medalOn === null && (
-        <div className="pointer-events-none absolute" style={{ left: `${pctX(450)}%`, top: `${pctY(96)}%`, width: "9%", minWidth: 64, aspectRatio: "1 / 1.15", transform: "translate(-50%, -50%)", zIndex: 22 }} aria-hidden>
+        <div className="pointer-events-none absolute" style={{ left: `${pctX(450)}%`, top: `${pctY(96)}%`, width: "9%", minWidth: 40, aspectRatio: "1 / 1.15", transform: "translate(-50%, -50%)", zIndex: 22 }} aria-hidden>
           <svg viewBox="0 0 60 70" className="block h-full w-full">
             <ellipse cx="30" cy="24" rx="21" ry="24" fill="#F48FB1" stroke="#B03D7E" strokeWidth="3" />
             <path d="M 30 48 Q 26 56 30 66" fill="none" stroke="#8C5A2B" strokeWidth="2.5" />
@@ -325,7 +331,7 @@ export default function Level519({ lang, solved, onSolved, onMistake, onProgress
           left: medalOn === null ? `${pctX(450)}%` : `${pctX(runners[1].x)}%`,
           top: medalOn === null ? `${pctY(158)}%` : `${pctY(runners[1].y - 6)}%`,
           width: medalOn === null ? "9%" : "0%",
-          minWidth: medalOn === null ? 62 : 0,
+          minWidth: medalOn === null ? 40 : 0,
           aspectRatio: "80 / 96",
           transform: medalOn === null ? `translate(calc(-50% + ${drag.x}px), calc(-50% + ${drag.y}px))` : "translate(-50%, -50%) scale(0)",
           zIndex: medalOn === null ? 26 : 10,
