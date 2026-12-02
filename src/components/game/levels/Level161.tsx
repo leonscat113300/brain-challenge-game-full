@@ -137,7 +137,7 @@ export default function Level161({ lang, solved, onSolved, onMistake, onProgress
         <>
           <div
             className="pointer-events-none absolute z-30 w-fit px-4 py-1.5"
-            style={{ left: "50%", top: "3%", transform: "translateX(-50%)", background: "#FFD154", border: "3px solid #3B2E5A", borderRadius: 999, animation: "pop-in .4s ease both" }}
+            style={{ left: 0, right: 0, top: "3%", margin: "0 auto", width: "fit-content", background: "#FFD154", border: "3px solid #3B2E5A", borderRadius: 999, animation: "pop-in .4s ease both" }}
             role="status"
           >
             <span className="text-sm font-black text-[#3B2E5A]">{lang === "fa" ? "عدد جاافتاده: ۷!" : "The missing number: 7!"}</span>

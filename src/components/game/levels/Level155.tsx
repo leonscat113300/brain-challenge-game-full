@@ -169,7 +169,7 @@ export default function Level155({ lang, solved, onSolved, onMistake, onProgress
       {done && (
         <div
           className="pointer-events-none absolute z-30 w-fit px-4 py-1.5"
-          style={{ left: "50%", top: "6%", transform: "translateX(-50%)", background: "#FFD154", color: "#3B2E5A", border: "3px solid #3B2E5A", borderRadius: 999, animation: "pop-in .4s ease both" }}
+          style={{ left: 0, right: 0, top: "6%", margin: "0 auto", width: "fit-content", background: "#FFD154", color: "#3B2E5A", border: "3px solid #3B2E5A", borderRadius: 999, animation: "pop-in .4s ease both" }}
           role="status"
         >
           <span className="text-sm font-black">{lang === "fa" ? "زنگ تفریح! زنگ افتاد" : "Ding ding! Recess!"}</span>

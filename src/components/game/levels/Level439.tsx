@@ -271,7 +271,7 @@ export default function Level439({ lang, solved, onSolved, onMistake, onProgress
             <SuspectArt i={i} mode={i === 2 ? (jump ? "jump" : stage >= 3 ? "flinch" : "idle") : stage >= i + 1 ? "shrug" : "idle"} />
             {/* catch bubble above suspect 3 */}
             {i === 2 && caught && (
-              <div className="pointer-events-none absolute z-30 w-max px-3 py-1" style={{ left: "50%", top: "-14%", transform: "translateX(-50%)", background: "#FFF8E1", border: "3px solid #E53935", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">
+              <div className="pointer-events-none absolute z-30 w-max px-3 py-1" style={{ left: 0, right: 0, top: "-14%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E53935", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">
                 <span className="text-[11px] font-black text-[#C62828]" dir={fa ? "rtl" : "ltr"}>
                   {fa ? "او رمز را می‌داند!" : "He knows the code!"}
                 </span>
@@ -289,7 +289,7 @@ export default function Level439({ lang, solved, onSolved, onMistake, onProgress
 
       {/* toast bubble */}
       {toast && (
-        <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: "50%", top: "12%", transform: "translateX(-50%)", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
+        <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "12%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
           </span>
@@ -320,7 +320,7 @@ export default function Level439({ lang, solved, onSolved, onMistake, onProgress
       {/* celebration */}
       {celebrate && (
         <>
-          <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: "50%", top: "2.5%", transform: "translateX(-50%)", background: "#FFD154", color: "#4E342E", border: "3px solid #C9A227", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">
+          <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "2.5%", margin: "0 auto", width: "fit-content", background: "#FFD154", color: "#4E342E", border: "3px solid #C9A227", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">
             <span className="text-sm font-black" dir={fa ? "rtl" : "ltr"}>
               {fa ? "رمزدانا پیدا شد! 🕵️✨" : "Found who knows the code! 🕵️✨"}
             </span>

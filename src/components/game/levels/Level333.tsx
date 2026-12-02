@@ -194,7 +194,7 @@ export default function Level333({ lang, solved, onSolved, onMistake, onProgress
       {/* celebration */}
       {done && (
         <>
-          <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: "50%", top: "2%", transform: "translateX(-50%)", background: "#FFD154", color: "#4A3660", border: "3px solid #C9A227", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">
+          <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "2%", margin: "0 auto", width: "fit-content", background: "#FFD154", color: "#4A3660", border: "3px solid #C9A227", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">
             <span className="text-sm font-black">{fa ? "پیام ارسال شد! 📡" : "Message sent! 📡"}</span>
           </div>
           {[0, 1, 2, 3].map((i) => (

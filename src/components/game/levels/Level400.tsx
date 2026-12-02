@@ -551,7 +551,7 @@ export default function Level400({ lang, solved, onSolved, onMistake, onProgress
         <>
           <div
             className="pointer-events-none absolute z-40 w-fit px-4 py-1.5"
-            style={{ left: "50%", top: "2.5%", transform: "translateX(-50%)", background: "#FFD154", color: "#4A3660", border: "3px solid #C9A227", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }}
+            style={{ left: 0, right: 0, top: "2.5%", margin: "0 auto", width: "fit-content", background: "#FFD154", color: "#4A3660", border: "3px solid #C9A227", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }}
             role="status"
           >
             <span className="text-sm font-black" dir={fa ? "rtl" : "ltr"}>

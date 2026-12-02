@@ -112,7 +112,7 @@ export default function Level159({ lang, solved, onSolved, onMistake, onProgress
       {done && (
         <div
           className="pointer-events-none absolute z-30 w-fit max-w-[88%] px-4 py-2 text-center"
-          style={{ left: "50%", top: "30%", transform: "translateX(-50%)", background: "#FFD154", border: "3px solid #3B2E5A", borderRadius: 14, animation: "pop-in .4s ease both" }}
+          style={{ left: 0, right: 0, top: "30%", margin: "0 auto", width: "fit-content", background: "#FFD154", border: "3px solid #3B2E5A", borderRadius: 14, animation: "pop-in .4s ease both" }}
           role="status"
         >
           <span className="text-sm font-black leading-6 text-[#3B2E5A]">

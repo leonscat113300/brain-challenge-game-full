@@ -504,6 +504,26 @@ import Level499 from "./Level499";
 import Level500 from "./Level500";
 import Level501 from "./Level501";
 import Level502 from "./Level502";
+import Level503 from "./Level503";
+import Level504 from "./Level504";
+import Level505 from "./Level505";
+import Level506 from "./Level506";
+import Level507 from "./Level507";
+import Level508 from "./Level508";
+import Level509 from "./Level509";
+import Level510 from "./Level510";
+import Level511 from "./Level511";
+import Level512 from "./Level512";
+import Level513 from "./Level513";
+import Level514 from "./Level514";
+import Level515 from "./Level515";
+import Level516 from "./Level516";
+import Level517 from "./Level517";
+import Level518 from "./Level518";
+import Level519 from "./Level519";
+import Level520 from "./Level520";
+import Level521 from "./Level521";
+import Level522 from "./Level522";
 
 export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> = {
   1: Level1,
@@ -1008,4 +1028,24 @@ export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> =
   500: Level500,
   501: Level501,
   502: Level502,
+  503: Level503,
+  504: Level504,
+  505: Level505,
+  506: Level506,
+  507: Level507,
+  508: Level508,
+  509: Level509,
+  510: Level510,
+  511: Level511,
+  512: Level512,
+  513: Level513,
+  514: Level514,
+  515: Level515,
+  516: Level516,
+  517: Level517,
+  518: Level518,
+  519: Level519,
+  520: Level520,
+  521: Level521,
+  522: Level522,
 };

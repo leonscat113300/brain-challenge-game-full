@@ -338,7 +338,7 @@ export default function Level368({ lang, solved, onSolved, onMistake, onProgress
       {/* celebration */}
       {done && (
         <>
-          <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: "50%", top: "2.5%", transform: "translateX(-50%)", background: "#FFD154", color: "#33502A", border: "3px solid #C9A227", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">
+          <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "2.5%", margin: "0 auto", width: "fit-content", background: "#FFD154", color: "#33502A", border: "3px solid #C9A227", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">
             <span className="text-sm font-black">{fa ? "میوهٔ طلایی چیده شد! ✨" : "Golden fruit picked! ✨"}</span>
           </div>
           {[0, 1, 2, 3].map((i) => (

@@ -230,7 +230,7 @@ export default function Level201({ lang, solved, onSolved, onMistake, onProgress
         <>
           <div
             className="pointer-events-none absolute z-40 w-fit px-4 py-1.5"
-            style={{ left: "50%", top: "3%", transform: "translateX(-50%)", background: "#FFD154", color: "#3B2E5A", border: "3px solid #3B2E5A", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }}
+            style={{ left: 0, right: 0, top: "3%", margin: "0 auto", width: "fit-content", background: "#FFD154", color: "#3B2E5A", border: "3px solid #3B2E5A", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }}
             role="status"
           >
             <span className="text-sm font-black">{fa ? "لامپ روشن شد — علم برنده شد!" : "The lamp is lit — science wins!"}</span>
