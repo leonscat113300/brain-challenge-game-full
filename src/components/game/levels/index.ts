@@ -602,4 +602,12 @@ export const LEVEL_COMPONENTS: Record<number, React.ComponentType<LevelProps>> =
   590: mk(() => import("./Level590")),
   591: mk(() => import("./Level591")),
   592: mk(() => import("./Level592")),
+  593: mk(() => import("./Level593")),
+  594: mk(() => import("./Level594")),
+  595: mk(() => import("./Level595")),
+  596: mk(() => import("./Level596")),
+  597: mk(() => import("./Level597")),
+  598: mk(() => import("./Level598")),
+  599: mk(() => import("./Level599")),
+  600: mk(() => import("./Level600")),
 };

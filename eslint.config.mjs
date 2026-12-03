@@ -44,7 +44,7 @@ const eslintConfig = [...nextCoreWebVitals, ...nextTypescript, {
     "no-useless-escape": "off",
   },
 }, {
-  ignores: ["node_modules/**", ".next/**", "out/**", "build/**", "next-env.d.ts", "examples/**", "skills", "game-original/**", "upload/**", "download/**"]
+  ignores: ["node_modules/**", ".next/**", "out/**", "build/**", "next-env.d.ts", "examples/**", "skills", "game-original/**", "upload/**", "download/**", "apk-build/**", "apk-android/**", "tool-results/**", "tests/**", "agent-ctx/**"]
 }];
 
 export default eslintConfig;

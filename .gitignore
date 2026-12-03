@@ -52,3 +52,12 @@ prompt
 server.log
 # Skills directory
 /skills/
+
+# tool artifacts
+tool-results/
+
+# APK build intermediates (final APKs live in public/apk/ and GitHub Releases)
+apk-build/
+apk-android/build-en/
+apk-android/build-fa/
+apk-android/dist/
