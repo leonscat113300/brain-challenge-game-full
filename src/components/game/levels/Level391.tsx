@@ -421,12 +421,12 @@ export default function Level391({ lang, solved, onSolved, onMistake, onProgress
               : "The tiny creature is free!"
             : split && !freed
               ? fa
-                ? "حالا موجود کوچک را بگیر و بالا ببر تا آزاد شود!"
-                : "Now grab the tiny creature and lift it out to free it!"
+                ? ""
+                : ""
               : !split
                 ? fa
-                  ? "کدو از داخل صدا می‌دهد؛ آن را از وسط باز کن!"
-                  : "The pumpkin rattles; split it open from the middle!"
+                  ? ""
+                  : ""
                 : fa
                   ? "موجود کوچک آزاد شد!"
                   : "The tiny creature is free!"}

@@ -522,11 +522,11 @@ export default function Level420({ lang, solved, onSolved, onMistake, onProgress
               : "The door is open; code 3-2-4 was right!"
             : okLit
               ? fa
-                ? "رمز آماده شد! دکمهٔ تأیید درخشان را بزن"
-                : "The code is set! Press the glowing OK button"
+                ? ""
+                : ""
               : fa
-                ? "با ضربه زدن، اشیاء اتاق را بشمار و رمز را روی قفل در بچین"
-                : "Tap the objects to count them, then set the code on the door lock"}
+                ? ""
+                : ""}
         </p>
       </div>
 

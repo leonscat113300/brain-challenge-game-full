@@ -310,8 +310,8 @@ export default function Level338({ lang, solved, onSolved, onMistake, onProgress
               : capDone
                 ? fa ? "دریچه سفت شد؛ آمادهٔ پرتاب!" : "Cap sealed; ready for launch!"
                 : allFins
-                  ? fa ? "درِ سوخت را دور تا دور بچرخان (۲ دور کامل)." : "Spin the fuel cap around (2 full turns)."
-                  : fa ? "هر باله را به سوکت هم‌نشانه‌اش بکش." : "Drag each fin to its marker-matched socket."}
+                  ? fa ? "" : ""
+                  : fa ? "" : ""}
         </p>
       </div>
 

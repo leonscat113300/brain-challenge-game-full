@@ -202,8 +202,8 @@ export default function Level276({ lang, solved, onSolved, onMistake, onProgress
               : "The city is clean!"
             : allIn
               ? fa
-                ? "حالا روی درِ سطل بزن تا بسته شود."
-                : "Now tap the lid to close it."
+                ? ""
+                : ""
               : fa
                 ? "زباله‌ها را یکی‌یکی داخل سطل بینداز."
                 : "Drag the litter into the bin one by one."}

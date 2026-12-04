@@ -324,15 +324,15 @@ export default function Level376({ lang, solved, onSolved, onProgress, hintPulse
                   : "The cloud tower is ready; the fairy leaps moonward!"
                 : stackedCount === 2
                   ? fa
-                    ? "فقط یک ابر مانده! آن را هم روی بقیه بگذار."
-                    : "Just one cloud left! Stack it on top."
+                    ? ""
+                    : ""
                   : stackedCount === 1
                     ? fa
-                      ? "عالی! یک ابر دیگر روی هم بچین."
-                      : "Great! Stack one more cloud."
+                      ? ""
+                      : ""
                     : fa
-                      ? "پری می‌خواهد ماه را لمس کند! ابرها را روی هم بچین تا سکوی پرواز ساخته شود."
-                      : "The fairy wants to touch the moon! Stack the clouds to build a way up."}
+                      ? ""
+                      : ""}
         </p>
       </div>
 

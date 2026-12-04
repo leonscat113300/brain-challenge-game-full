@@ -165,7 +165,7 @@ export default function Level94({ lang, solved, onSolved, onMistake, onProgress,
 
       {/* helper caption */}
       <div className="pointer-events-none absolute left-1/2 top-[58%] w-[80%] -translate-x-1/2 text-center text-sm font-bold text-[#3B2E5A] opacity-70">
-        {lang === "fa" ? "کتاب‌ها را از بزرگ به کوچک بچین!" : "Sort the books from big to small!"}
+        {lang === "fa" ? "" : ""}
       </div>
 
       {/* books on the floor */}

@@ -321,7 +321,7 @@ export default function Level347({ lang, solved, onSolved, onMistake, onProgress
       {/* gentle nudge chip for near-miss drops */}
       {nudge && !done && (
         <div className="pointer-events-none absolute z-30 w-fit px-4 py-1.5" style={{ left: "50%", bottom: "13%", transform: "translateX(-50%)", background: "#2A3A55", color: "#FFE9A8", border: "3px solid #FFD154", borderRadius: 999, animation: "pop-in .3s ease both", whiteSpace: "nowrap" }} role="status">
-          <span className="text-xs font-black">{fa ? "پنل را داخل ستون نور بگذار" : "Put the panel inside the light beam"}</span>
+          <span className="text-xs font-black">{fa ? "" : ""}</span>
         </div>
       )}
 
@@ -333,8 +333,8 @@ export default function Level347({ lang, solved, onSolved, onMistake, onProgress
             : charging
               ? fa ? `باتری در حال شارژ… ${battery}%` : `Charging… ${battery}%`
               : placed && !inBeam
-                ? fa ? "پنل را داخل ستون نور بگذار تا شارژ شود." : "Put the panel inside the light beam to charge."
-                : fa ? "پنل خورشیدی را بکش و داخل ستون نور بگذار." : "Drag the solar panel into the sunbeam."}
+                ? fa ? "" : ""
+                : fa ? "" : ""}
         </p>
       </div>
 

@@ -382,8 +382,8 @@ export default function Level449({ lang, solved, onSolved, onMistake, onProgress
               ? "فقط مظنون دوم آلابی نداشت، اثر انگشتش روی جعبه بود و از باغ پشتی فرار کرده بود."
               : "Only suspect 2 had no alibi, matched the print and fled through the back garden."
             : fa
-              ? "تمام سرنخ‌ها را کنار هم بگذار و مجرم را پیدا کن."
-              : "Put all the clues together and find the culprit."}
+              ? ""
+              : ""}
         </p>
       </div>
 

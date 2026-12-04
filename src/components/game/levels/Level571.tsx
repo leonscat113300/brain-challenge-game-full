@@ -315,8 +315,8 @@ export default function Level571({ lang, solved, onSolved, onMistake, onProgress
               ? "اهرم را کشیدی و جعبه را برگرداندی؛ توپ آزاد شد!"
               : "You pulled the lever and flipped the box — the ball is free!"
             : fa
-              ? "اول اهرم دریچه را بکش، بعد جعبه را برگردان."
-              : "First pull the hatch lever, then flip the box."}
+              ? ""
+              : ""}
         </p>
       </div>
 

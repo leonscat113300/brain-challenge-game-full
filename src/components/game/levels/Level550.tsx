@@ -158,7 +158,7 @@ export default function Level550({ lang, solved, onSolved, onMistake, onProgress
         timers.current.push(
           window.setTimeout(() => {
             wrong({
-              fa: "ترتیب طبیعی را رعایت کن: اول تخم، بعد جوجه، آخر مرغ!",
+              fa: "",
               en: "Follow nature's order: egg first, chick next, hen last!",
             });
             setSlots([null, null, null]);
@@ -372,7 +372,7 @@ export default function Level550({ lang, solved, onSolved, onMistake, onProgress
       <div className="pointer-events-none absolute rounded-[24px]" style={{ left: `${pctX(96)}%`, top: `${pctY(86)}%`, width: 500, height: 330, transform: "translate(0,0)", boxShadow: hl ? "0 0 0 4px rgba(255,209,84,.9), 0 0 24px #FFD154" : "none", transition: "box-shadow .3s", zIndex: 12 }} aria-hidden />
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "60%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -388,8 +388,8 @@ export default function Level550({ lang, solved, onSolved, onMistake, onProgress
               ? "هر سه قفل باز شد؛ دروازهٔ نهایی به رویت باز است!"
               : "All three locks opened; the final gate is yours!"
             : fa
-              ? "سه قفل، سه الگو — یکی‌یکی باز کن."
-              : "Three locks, three patterns — open them one by one."}
+              ? ""
+              : ""}
         </p>
       </div>
 

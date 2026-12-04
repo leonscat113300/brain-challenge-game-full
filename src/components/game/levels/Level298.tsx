@@ -176,13 +176,6 @@ export default function Level298({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* rotation badge on the piece */}
-      {!snapped && (
-        <div className="pointer-events-none absolute" style={{ right: "1%", top: "26%", width: "16%" }} aria-hidden>
-          <span className="block rounded-full px-1 py-0.5 text-center text-[10px] font-black text-white" style={{ background: "#8A8065" }}>
-            {fa ? "بزن تا بچرخد" : "tap + drag"}
-          </span>
-        </div>
-      )}
 
       {/* caption */}
       <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
@@ -193,7 +186,7 @@ export default function Level298({ lang, solved, onSolved, onMistake, onProgress
               ? fa ? "خیابان کامل شد؛ ماشین می‌گذرد!" : "Street completed; the car drives through!"
               : snapped
                 ? fa ? "قطعه در جایش نشست..." : "The piece snapped in..."
-                : fa ? "قطعه را بچرخان و در جای خالی بگذار." : "Rotate the piece, then drag it into the gap."}
+                : fa ? "" : ""}
         </p>
       </div>
 

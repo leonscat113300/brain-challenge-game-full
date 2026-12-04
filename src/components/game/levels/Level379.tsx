@@ -345,15 +345,15 @@ export default function Level379({ lang, solved, onSolved, onMistake, onProgress
               : "The size potion is ready!"
             : poured === 0
               ? fa
-                ? "مواد را به ترتیب کوچک، متوسط، بزرگ در دیگ بریز!"
-                : "Pour the ingredients in order: small, medium, large!"
+                ? ""
+                : ""
               : poured === 1
                 ? fa
-                  ? "عالی! حالا مادهٔ متوسط را بریز."
-                  : "Great! Now the medium ingredient."
+                  ? ""
+                  : ""
                 : fa
-                  ? "آخرین ماده: قارچ بزرگ را بریز!"
-                  : "Last one: pour the large mushroom!"}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

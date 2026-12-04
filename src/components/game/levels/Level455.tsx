@@ -330,8 +330,8 @@ export default function Level455({ lang, solved, onSolved, onMistake, onProgress
               ? "سیاره‌ها را از کوچک به بزرگ در مدارها چیدم؛ دروازهٔ فضایی با درخشش باز شد."
               : "I sorted the planets small-to-big into the orbits; the space gate flared open."
             : fa
-              ? "دروازهٔ فضایی بسته است؛ سه سیاره را در مدار درست قرار بده."
-              : "The space gate is sealed; place the three planets in their proper orbits."}
+              ? ""
+              : ""}
         </p>
       </div>
 

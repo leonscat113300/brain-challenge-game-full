@@ -46,7 +46,7 @@ const pctY = (y: number) => (y / 460) * 82 + 2;
 const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#2A5C5A", "#8C5A2B", "#FFD154", "#CFE0DC"];
 
-const NUDGE_MSG = { fa: "محکم‌تر بکش تا آینه برگردد!", en: "Swipe harder to turn the mirror!" };
+const NUDGE_MSG = { fa: "", en: "" };
 
 /* sparkle burst stars, positioned in % of the mirror panel box */
 const BURST_STARS = [
@@ -382,8 +382,8 @@ export default function Level579({ lang, solved, onSolved, onMistake, onProgress
               ? "هر کلمه در آینه، با یک چرخش رازش باز می‌شود."
               : "Every word in the mirror reveals its secret with one flip."
             : fa
-              ? "انگشتت را روی آینه به چپ یا راست بکش."
-              : "Swipe your finger left or right across the mirror."}
+              ? ""
+              : ""}
         </p>
       </div>
 

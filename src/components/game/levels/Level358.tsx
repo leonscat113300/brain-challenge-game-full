@@ -225,8 +225,8 @@ export default function Level358({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "کلاه پرواز کرد! ورد جادویی کار کرد." : "The hat is flying! The spell worked."
             : attached
-              ? fa ? "حالا ورد روی طومار را لمس کن تا کلاه پرواز کند!" : "Now tap the spell on the scroll to make the hat fly!"
-              : fa ? "کلاه جادوگر پرواز نمی‌کند؛ پر جادویی را روی کلاه بکش." : "The wizard's hat can't fly; drag the magic feather onto the hat."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

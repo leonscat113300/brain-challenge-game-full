@@ -356,8 +356,8 @@ export default function Level583({ lang, solved, onSolved, onMistake, onProgress
               ? "اشیای متقارن هرگز در آینه عوض نمی‌شوند!"
               : "Symmetric objects never change in the mirror!"
             : fa
-              ? "به خط طلایی آینه نگاه کن؛ اشیایی را پیدا کن که برعکس‌شدنشان هیچ فرقی در شکل‌شان نمی‌دهد."
-              : "Look at the golden mirror line; find objects whose shape stays the same when mirrored."}
+              ? ""
+              : ""}
         </p>
       </div>
 

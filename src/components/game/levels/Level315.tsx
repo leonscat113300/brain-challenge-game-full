@@ -252,8 +252,8 @@ export default function Level315({ lang, solved, onSolved, onMistake, onProgress
               : fed
                 ? ""
                 : snackOut
-                  ? fa ? "خوراکی را به دهانش بکش!" : "Drag the snack to its mouth!"
-                  : fa ? "سنگ‌ها را کنار بزن تا خوراکی پیدا شود." : "Slide the rocks aside to find the snack."}
+                  ? fa ? "" : ""
+                  : fa ? "" : ""}
         </p>
       </div>
 

@@ -354,8 +354,8 @@ export default function Level452({ lang, solved, onSolved, onMistake, onProgress
               ? "ساعت جیبی را روی ۳ تنظیم کردم و روی دروازه گذاشتم؛ دروازه باز شد و شخصیت به زمان حال برگشت."
               : "I set the watch to 3 and dropped it on the gate; it opened and the character came home to the present."
             : fa
-              ? "شخصیت در گذشته گیر افتاده است؛ راه برگشت را پیدا کن."
-              : "The character is stuck in the past; find the way back."}
+              ? ""
+              : ""}
         </p>
       </div>
 

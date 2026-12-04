@@ -113,7 +113,7 @@ export default function Level317({ lang, solved, onSolved, onMistake, onProgress
     if (last && Math.hypot(p.x - last.x, p.y - last.y) < 10) return;
     if (hitsPlanet(p)) {
       failDraw({
-        fa: "خط از روی سیاره رد نشود؛ دورش بزن!",
+        fa: "",
         en: "The line can't cross the planet; go around it!",
       });
       return;
@@ -250,7 +250,7 @@ export default function Level317({ lang, solved, onSolved, onMistake, onProgress
               ? ""
               : segs.length > 0
                 ? fa ? `${3 - segs.length} خط دیگر لازم است.` : `${3 - segs.length} more line${3 - segs.length > 1 ? "s" : ""} needed.`
-                : fa ? "از یک ستاره به ستارهٔ دیگر خط بکش؛ از سیاره رد نشو!" : "Draw from star to star; don't cross the planet!"}
+                : fa ? "" : ""}
         </p>
       </div>
 

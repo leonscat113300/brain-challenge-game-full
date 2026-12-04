@@ -190,8 +190,8 @@ export default function Level265({ lang, solved, onSolved, onMistake, onProgress
                 ? "همین پنجره است!"
                 : "That's his window!"
               : fa
-                ? "پنجرهٔ هم‌نشانه با حباب گفتار را لمس کن."
-                : "Tap the window matching the speech-bubble clues."}
+                ? ""
+                : ""}
         </p>
       </div>
 

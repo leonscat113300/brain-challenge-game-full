@@ -75,10 +75,10 @@ export default function Level97({ lang, solved, onSolved, onMistake, onProgress,
           onMistake({
             fa:
               cur.length === 0
-                ? "اول بشقاب بزرگ را پایین بگذار!"
+                ? ""
                 : cur.length === 1
-                  ? "حالا بشقاب متوسط را روی آن بگذار!"
-                  : "در آخر بشقاب کوچک را روی همه بگذار!",
+                  ? ""
+                  : "",
             en:
               cur.length === 0
                 ? "Start with the big plate on the bottom!"

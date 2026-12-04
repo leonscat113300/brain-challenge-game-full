@@ -305,11 +305,11 @@ export default function Level398({ lang, solved, onSolved, onProgress, hintPulse
               : "Found you!"
             : lifted
               ? fa
-                ? "موجود کوچولو خودش را نشان داد! ضربه‌اش بزن."
-                : "The little creature showed up — tap it!"
+                ? ""
+                : ""
               : fa
-                ? "قاب نقاشی را به سمت بالا بکش تا ببینی چه کسی پنهان شده!"
-                : "Drag the painting frame up to see who is hiding!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

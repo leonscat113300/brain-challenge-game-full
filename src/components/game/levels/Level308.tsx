@@ -182,8 +182,8 @@ export default function Level308({ lang, solved, onSolved, onMistake, onProgress
             : closed
               ? ""
               : found
-                ? fa ? "حالا شیر لوله را ببند!" : "Now close the pipe's valve!"
-                : fa ? "لولهٔ نشتی را بین لوله‌ها پیدا کن." : "Find the leaking pipe among the pipes."}
+                ? fa ? "" : ""
+                : fa ? "" : ""}
         </p>
       </div>
 

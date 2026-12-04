@@ -164,7 +164,7 @@ export default function Level293({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "اتوبوس سبز زودتر رسید!" : "The green bus arrived first!"
             : riding
               ? fa ? "اتوبوس سبز در راه است..." : "The green bus is on its way..."
-              : fa ? "مسیرها را دنبال کن و ایستگاه‌ها را بشمار." : "Follow the routes and count the stations."}
+              : fa ? "" : ""}
         </p>
       </div>
 

@@ -301,7 +301,7 @@ export default function Level311({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "پیام رمزگشایی شد!" : "The message is decoded!"
             : decoded
               ? ""
-              : fa ? "نمادها را با جدول رمز ترجمه کن و در خانه‌ها بگذار." : "Translate the glyphs with the code table and fill the slots."}
+              : fa ? "" : ""}
         </p>
       </div>
 

@@ -70,9 +70,9 @@ const glassPath = (cx: number) =>
 const star = (cx: number, cy: number, r: number) =>
   `M ${cx} ${cy - r} L ${cx + r * 0.32} ${cy - r * 0.32} L ${cx + r} ${cy} L ${cx + r * 0.32} ${cy + r * 0.32} L ${cx} ${cy + r} L ${cx - r * 0.32} ${cy + r * 0.32} L ${cx - r} ${cy} L ${cx - r * 0.32} ${cy - r * 0.32} Z`;
 
-const UNDER_HALF = { fa: "هنوز کمتر از نصف است؛ دوباره بگیر و بریز!", en: "Less than half yet; grab and pour more!" };
-const TOO_MUCH = { fa: "زیادی ریختی! دوباره از اول.", en: "Too much poured! Start over." };
-const EMPTY_CUP = { fa: "لیوان خالی سر جایش می‌ماند؛ از لیوان پر آب بریز!", en: "The empty cup stays put; pour from the full one!" };
+const UNDER_HALF = { fa: "", en: "" };
+const TOO_MUCH = { fa: "", en: "" };
+const EMPTY_CUP = { fa: "", en: "" };
 
 /** Teal water body + wavy surface, scaled from its own bottom (level 0..1). */
 function WaterBody({ cx, level }: { cx: number; level: number }) {
@@ -561,8 +561,8 @@ export default function Level578({ lang, solved, onSolved, onMistake, onProgress
               ? "نصف ریختن، هنرِ برابری است!"
               : "Pouring half is the art of equality!"
             : fa
-              ? "لیوان پر را بگیر، روی لیوان خالی ببر و نگه دار."
-              : "Grab the full cup, carry it over the empty one and hold it there."}
+              ? ""
+              : ""}
         </p>
       </div>
 

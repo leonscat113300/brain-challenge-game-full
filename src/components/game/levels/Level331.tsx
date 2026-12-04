@@ -156,7 +156,7 @@ export default function Level331({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DCCE]">
           {done
             ? fa ? "سایهٔ ماه درخشید!" : "The moon's shadow shines!"
-            : fa ? "سایهٔ گِرد با لبهٔ نورانی را پیدا کن." : "Find the round shadow with the glowing rim."}
+            : fa ? "" : ""}
         </p>
       </div>
 

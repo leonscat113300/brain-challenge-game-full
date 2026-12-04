@@ -171,7 +171,7 @@ export default function Level383({ lang, solved, onSolved, onMistake, onProgress
     for (let i = connectedRef.current + 1; i < DOTS.length; i++) {
       const d = DOTS[i];
       if (Math.hypot(p.x - d.x, p.y - d.y) <= HIT_R) {
-        wrong("نقطه‌ها را به ترتیب به هم وصل کن!", "Connect the dots in order!");
+        wrong("", "");
         resetTrace();
         return;
       }
@@ -415,11 +415,11 @@ export default function Level383({ lang, solved, onSolved, onMistake, onProgress
               : "The five-point star is complete!"
             : tracing
               ? fa
-                ? "همهٔ نقاط را به ترتیب و بدون برداشتن انگشت دنبال کن!"
-                : "Follow every dot in order — without lifting your finger!"
+                ? ""
+                : ""
               : fa
-                ? "از نقطهٔ درخشان شروع کن و ستارهٔ جادویی را بکش!"
-                : "Start at the glowing dot and trace the magic star!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

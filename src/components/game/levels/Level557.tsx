@@ -313,7 +313,7 @@ export default function Level557({ lang, solved, onSolved, onMistake, onProgress
             }}
           >
             <span className="block text-[11px] font-black" style={{ color: "#5d4700" }} dir={fa ? "rtl" : "ltr"}>
-              {fa ? "بردار!" : "Grab it!"}
+              {fa ? "" : ""}
             </span>
           </button>
         </div>
@@ -337,8 +337,8 @@ export default function Level557({ lang, solved, onSolved, onMistake, onProgress
               : "The room was only a drawing!"
             : stage >= 3
               ? fa
-                ? "اتاق روی کاغذ است؛ آن را بردار!"
-                : "The room is on the paper — grab it!"
+                ? ""
+                : ""
               : fa
                 ? "راه خروجی در دیوارها نیست؛ خودِ تصویر را کوچک کن!"
                 : "No exit in these walls — shrink the picture itself!"}

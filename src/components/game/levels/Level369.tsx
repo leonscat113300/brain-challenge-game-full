@@ -275,7 +275,7 @@ export default function Level369({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "روح ناپدید شد و در باز شد! 🏮✨" : "The ghost vanished and the door opened! 🏮✨"
             : stage === 0
-              ? fa ? "روح نگهبان اجازهٔ ورود نمی‌دهد؛ فانوس جادویی را روشن کن!" : "The guardian ghost blocks the way; light the magic lantern!"
+              ? fa ? "" : ""
               : stage === 1
                 ? fa ? "فتیله جرقه می‌زند..." : "The wick is sparking..."
                 : fa ? "نور گرم پخش می‌شود و روح محو می‌شود..." : "Warm light spreads and the ghost fades away..."}

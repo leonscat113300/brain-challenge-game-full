@@ -276,11 +276,11 @@ export default function Level377({ lang, solved, onSolved, onProgress, hintPulse
               : "The crystal light is complete!"
             : alignedCount === 2
               ? fa
-                ? "فقط یک کریستال مانده! آن را هم به سوی گوی بچرخان."
-                : "Just one crystal left! Rotate it toward the orb too."
+                ? ""
+                : ""
               : fa
-                ? "سه کریستال باید نور یکسانی داشته باشند؛ بچرخان تا پرتوها به گوی مرکزی برسند!"
-                : "The three crystals must match their light; rotate them until the beams reach the center orb!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

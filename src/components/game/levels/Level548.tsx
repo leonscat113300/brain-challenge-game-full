@@ -138,11 +138,6 @@ export default function Level548({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* instruction chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(70)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #C9A227", color: "#6d5c00" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "روی هر کاشی بزن تا عوض شود؛ معادله باید ۱۰ شود!" : "Tap tiles to cycle them; the equation must make 10!"}
-        </span>
-      </div>
 
       {/* number + operator tiles */}
       {slots.map((s) => (
@@ -202,8 +197,8 @@ export default function Level548({ lang, solved, onSolved, onMistake, onProgress
               ? `${fmt(nums[0], fa)} ${ops[0]} ${fmt(nums[1], fa)} ${ops[1]} ${fmt(nums[2], fa)} = ۱۰ ✓`
               : `${nums[0]} ${ops[0]} ${nums[1]} ${ops[1]} ${nums[2]} = 10 ✓`
             : fa
-              ? "علامت × همیشه اول حساب می‌شود!"
-              : "× always comes first!"}
+              ? ""
+              : ""}
         </span>
       </div>
 
@@ -224,8 +219,8 @@ export default function Level548({ lang, solved, onSolved, onMistake, onProgress
               ? "معادله درست شد؛ آفرین!"
               : "The equation is fixed — well done!"
             : fa
-              ? "اعداد و علامت‌ها را بچرخان تا جواب ۱۰ شود."
-              : "Cycle numbers and signs until the result is 10."}
+              ? ""
+              : ""}
         </p>
       </div>
 

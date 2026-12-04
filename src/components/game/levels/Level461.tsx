@@ -311,8 +311,8 @@ export default function Level461({ lang, solved, onSolved, onMistake, onProgress
               ? "ساعت‌ها را یکی‌یکی آزمایش کردم؛ ساعت وسطی با نمایشگر یکی بود و دروازه فعال شد."
               : "I tested the clocks one by one; the middle one matched the display and the gate powered up."
             : fa
-              ? "سه ساعت زمان متفاوتی نشان می‌دهند؛ ساعت درست را پیدا کن."
-              : "Three clocks show different times; find the right one."}
+              ? ""
+              : ""}
         </p>
       </div>
 

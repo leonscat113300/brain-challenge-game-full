@@ -197,8 +197,8 @@ export default function Level290({ lang, solved, onSolved, onMistake, onProgress
                 ? "مسیر درست بود؛ آمبولانس در حرکت است..."
                 : "Right road; the ambulance is moving..."
               : fa
-                ? "تابلوی صلیب را پیدا کن و همان خیابان را بزن."
-                : "Find the cross sign and tap that street."}
+                ? ""
+                : ""}
         </p>
       </div>
 

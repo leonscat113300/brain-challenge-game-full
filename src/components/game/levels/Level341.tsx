@@ -205,8 +205,8 @@ export default function Level341({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "فضانورد به سفینه چسبید؛ مأموریت کامل شد!" : "The astronaut docked; mission complete!"
             : nearEnd
-              ? fa ? "نزدیک دریچه‌ای؛ او را تا حلقه هُل بده!" : "Almost at the hatch; pull him to the ring!"
-              : fa ? "فضانورد را بگیر و روی طناب تا دریچهٔ سفینه بکش." : "Grab the astronaut and pull him along the rope."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

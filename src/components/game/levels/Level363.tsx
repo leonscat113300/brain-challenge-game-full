@@ -401,8 +401,8 @@ export default function Level363({ lang, solved, onSolved, onProgress, hintPulse
               ? "درخت نجات پیدا کرد!"
               : "The tree is saved!"
             : fa
-              ? "واژهٔ تبدیل را از کتاب پیدا کن و روی درخت بکش!"
-              : "Find the transform word in the book and drag it onto the tree!"}
+              ? ""
+              : ""}
         </p>
       </div>
 

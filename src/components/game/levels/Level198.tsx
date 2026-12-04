@@ -135,7 +135,7 @@ export default function Level198({ lang, solved, onSolved, onProgress, hintPulse
       <div
         ref={fieldRef}
         role="application"
-        aria-label={fa ? "کاغذ مچاله؛ برای صاف کردن بکش" : "crumpled paper; rub to smooth"}
+        aria-label={fa ? "" : ""}
         onPointerDown={onDown}
         onPointerMove={onMove}
         onPointerUp={onUp}
@@ -188,11 +188,6 @@ export default function Level198({ lang, solved, onSolved, onProgress, hintPulse
       </div>
 
       {/* hint chip */}
-      <div className="absolute left-1/2 -translate-x-1/2" style={{ top: "4%" }} aria-hidden>
-        <span className="w-fit rounded-full bg-white px-3 py-1 text-xs font-black text-[#3B2E5A]" style={{ border: "3px solid #3B2E5A", whiteSpace: "nowrap" }}>
-          {fa ? "کاغذ را صاف کن: بکش، یا دو انگشت را باز کن" : "Smooth it: rub, or spread two fingers"}
-        </span>
-      </div>
 
       {/* celebration */}
       {done && (

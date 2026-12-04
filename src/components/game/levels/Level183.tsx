@@ -216,7 +216,7 @@ export default function Level183({ lang, solved, onSolved, onMistake, onProgress
             {fa ? "زنگ تفریح: " : "Recess: "}
             <span dir="ltr">{fa ? "۱۰:۳۰" : "10:30"}</span>
           </p>
-          {!rung && <span className="text-[10px] font-bold text-[#8B84A3]">{fa ? "بعد از تنظیم ساعت، این کارت را لمس کن" : "set the clock, then tap this card"}</span>}
+          {!rung && <span className="text-[10px] font-bold text-[#8B84A3]">{fa ? "" : ""}</span>}
         </button>
 
         {/* running students appear when the bell rings */}

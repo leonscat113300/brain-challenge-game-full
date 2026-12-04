@@ -425,8 +425,8 @@ export default function Level596({ lang, solved, onSolved, onMistake, onProgress
               ? "جدول لاتین کامل شد؛ هر نشانه یک بار در هر ردیف و ستون!"
               : "Latin square complete — each sign once per row and column!"
             : fa
-              ? "نشانه‌ها را از سینی بکش؛ هر نشانه در هر ردیف و هر ستون فقط یک بار."
-              : "Drag signs from the tray; each sign only once per row and column."}
+              ? ""
+              : ""}
         </p>
       </div>
 

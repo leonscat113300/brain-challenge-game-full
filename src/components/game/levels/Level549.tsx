@@ -156,7 +156,7 @@ export default function Level549({ lang, solved, onSolved, onMistake, onProgress
     const byId: Record<string, number | null> = {};
     sockets.forEach((s) => (byId[s.id] = s.tile));
     if (byId.a1 === null || byId.a2 === null || byId.b1 === null || byId.b2 === null || byId.op === null) {
-      wrong({ fa: "همهٔ خانه‌ها را پر کن، بعد دکمهٔ = را بزن!", en: "Fill every socket first, then press = !" });
+      wrong({ fa: "", en: "" });
       return;
     }
     const dA = [tiles[byId.a1].v, tiles[byId.a2].v];
@@ -361,14 +361,9 @@ export default function Level549({ lang, solved, onSolved, onMistake, onProgress
       </button>
 
       {/* tray label */}
-      <div className="pointer-events-none absolute" style={{ left: `${pctX(190)}%`, top: `${pctY(392)}%`, transform: "translate(-50%, -50%)", zIndex: 18, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-2.5 py-0.5 text-[9px] font-black" style={{ background: "#827717", color: "#FFF7DE" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "کاشی‌ها را بکش" : "drag the tiles"}
-        </span>
-      </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "86%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -384,8 +379,8 @@ export default function Level549({ lang, solved, onSolved, onMistake, onProgress
               ? "۱۰ × ۱۰ = ۱۰۰؛ عدد ۱ پنهان شد و ممنوعه نقض نشد!"
               : "10 × 10 = 100; the 1s are hidden inside bigger numbers!"
             : fa
-              ? "چهار رقم و یک علامت را سر جای‌شان بگذار."
-              : "Place four digits and one operator."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -336,8 +336,8 @@ export default function Level435({ lang, solved, onSolved, onMistake, onProgress
                 ? "بن‌بست! مأمور برمی‌گردد و دوباره امتحان می‌کند."
                 : "Dead end! The agent walks back and tries again."
               : fa
-                ? "کدام راه‌رو به اتاق فرار می‌رسد؟ روی یکی از مسیرها بزن تا مأمور برود."
-                : "Which corridor leads to the escape room? Tap a route to send the agent."}
+                ? ""
+                : ""}
         </p>
       </div>
 

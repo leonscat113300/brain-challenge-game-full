@@ -192,9 +192,9 @@ export default function Level299({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "میدان روشن شد!" : "The square is lit!"
             : !power
-              ? fa ? "اول کلید اصلی برق را بزن." : "First flip the main power switch."
+              ? fa ? "" : ""
               : nextIdx === 0
-                ? fa ? "حالا کلید چراغ‌ها را از چپ به راست بزن." : "Now press the lamp switches, left to right."
+                ? fa ? "" : ""
                 : nextIdx < 3
                   ? fa ? `${3 - nextIdx} چراغ دیگر مانده است!` : `${3 - nextIdx} lamp${3 - nextIdx > 1 ? "s" : ""} to go!`
                   : ""}

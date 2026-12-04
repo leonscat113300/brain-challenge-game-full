@@ -307,11 +307,6 @@ export default function Level546({ lang, solved, onSolved, onMistake, onProgress
       </button>
 
       {/* stack label */}
-      <div className="pointer-events-none absolute" style={{ left: `${pctX(560)}%`, top: `${pctY(240)}%`, transform: "translate(-50%, -50%)", zIndex: 18, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-2 py-0.5 text-[8px] font-black" style={{ background: "#827717", color: "#FFF7DE" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "دومینو را بکش و روی خانه‌ها بگذار" : "drag a domino onto the board"}
-        </span>
-      </div>
 
       {/* verdict chips */}
       {[

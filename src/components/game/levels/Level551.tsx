@@ -169,11 +169,6 @@ export default function Level551({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* question chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(56)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #C9A227", color: "#6d5c00" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "فقط دری را باز کن که حرفش با نشانه‌های محیط جور درمی‌آید!" : "Open only the door whose sentence matches the signs!"}
-        </span>
-      </div>
 
       {/* door tap zones */}
       {DOORS.map((d, i) => (

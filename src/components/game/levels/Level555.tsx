@@ -100,7 +100,7 @@ export default function Level555({ lang, solved, onSolved, onMistake, onProgress
       win();
     } else if (lampsOf(digits).every(Boolean)) {
       /* defensive branch: lamps green but not the unique secret number */
-      wrong({ fa: "چراغ‌ها سبزند ولی این عدد مخفی نیست؛ دوباره نگاه کن!", en: "The lamps are green, yet this is not the secret number — look again!" });
+      wrong({ fa: "", en: "" });
     } else {
       wrong({ fa: "قیدها را نگاه کن؛ چراغ‌های قرمز هنوز روشن‌اند!", en: "Check the constraints — some lamps are still red!" });
     }
@@ -165,11 +165,6 @@ export default function Level555({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* task chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(36)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #C9A227", color: "#6d5c00" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "عدد مخفی سه‌رقمی گنجانه را پیدا کن!" : "Find the vault's secret 3-digit number!"}
-        </span>
-      </div>
 
       {/* digit wheels */}
       {WHEELS_X.map((x, i) => (
@@ -248,7 +243,7 @@ export default function Level555({ lang, solved, onSolved, onMistake, onProgress
       {/* constraint lamps */}
       {[
         { x: 235, text: fa ? `مجموع ارقام = ${num(15, "fa")}` : "digit sum = 15" },
-        { x: 450, text: fa ? `رقم وسط = ${num(2, "fa")} × رقم اول` : "middle digit = 2 × first" },
+        { x: 450, text: fa ? `رقم وسط = ${num(2, "fa")} × رقم اول` : "" },
         { x: 665, text: fa ? "رقم دوم و سوم برابرند" : "2nd and 3rd digits equal" },
       ].map((lamp, li) => {
         const on = lamps[li];
@@ -304,7 +299,7 @@ export default function Level555({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "60%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -321,11 +316,11 @@ export default function Level555({ lang, solved, onSolved, onMistake, onProgress
               : "All constraints held — the vault opened!"
             : allGreen
               ? fa
-                ? "همهٔ قیدها برقرارند — در را باز کن!"
-                : "All constraints hold — open the door!"
+                ? ""
+                : ""
               : fa
-                ? "چرخ‌ها را بچرخان تا هر سه چراغ سبز شوند."
-                : "Turn the wheels until all three lamps glow green."}
+                ? ""
+                : ""}
         </p>
       </div>
 

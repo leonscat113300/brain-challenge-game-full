@@ -232,7 +232,7 @@ export default function Level359({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
           {done
             ? fa ? "سایه به دروازهٔ آبی می‌رسید!" : "The shadow reached the blue gate!"
-            : fa ? "سایهٔ برج را دنبال کن و دروازه‌ای که نوک سایه به آن می‌رسد را لمس کن." : "Trace the tower's shadow and tap the gate its tip touches."}
+            : fa ? "" : ""}
         </p>
       </div>
 

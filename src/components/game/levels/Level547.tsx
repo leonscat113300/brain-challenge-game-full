@@ -231,8 +231,8 @@ export default function Level547({ lang, solved, onSolved, onMistake, onProgress
               ? "گلدان باریک با سطح آبِ بالا، بیشترِ همه آب داشت!"
               : "The narrow vase with the high level held the most water!"
             : fa
-              ? "پهنا و ارتفاع آب را با هم بسنج، بعد لمس کن."
-              : "Weigh width AND level together, then tap."}
+              ? ""
+              : ""}
         </p>
       </div>
 

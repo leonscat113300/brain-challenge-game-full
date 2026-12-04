@@ -217,7 +217,7 @@ export default function Level332({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DCCE]">
           {done
             ? fa ? "سفینه فرار کرد!" : "The ship escaped!"
-            : fa ? "سفینه را بکش و مدام به سمت سیارهٔ سبز هُل بده!" : "Grab the ship and keep pushing toward the green planet!"}
+            : fa ? "" : ""}
         </p>
       </div>
 

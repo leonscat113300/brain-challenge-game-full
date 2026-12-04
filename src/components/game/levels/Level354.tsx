@@ -355,13 +355,13 @@ export default function Level354({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* progress chip */}
-      <div className="absolute z-30 flex justify-center" style={{ left: 0, right: 0, bottom: "4.5%", pointerEvents: "none" }}>
-        <span className="rounded-full px-4 py-1.5 text-xs font-black" style={{ background: torchLit ? "#7FCB8F" : "#2A3A55", color: torchLit ? "#1B2630" : "#E8DCCE", border: "2px solid #26343B" }} aria-hidden>
-          {fa
-            ? torchLit ? "مشعل روشن شد!" : fed ? "شکمش پر شد؛ حالا بزن تا فوت کند!" : "قدم ۱ از ۲: اژدها را سیر کن"
-            : torchLit ? "The torch is lit!" : fed ? "Belly full; now tap it to puff!" : "Step 1 of 2: feed the dragon"}
-        </span>
-      </div>
+      {torchLit && (
+        <div className="absolute z-30 flex justify-center" style={{ left: 0, right: 0, bottom: "4.5%", pointerEvents: "none" }}>
+          <span className="rounded-full px-4 py-1.5 text-xs font-black" style={{ background: "#7FCB8F", color: "#1B2630", border: "2px solid #26343B" }} aria-hidden>
+            {fa ? "مشعل روشن شد!" : "The torch is lit!"}
+          </span>
+        </div>
+      )}
 
       {/* caption */}
       <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
@@ -369,8 +369,8 @@ export default function Level354({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "اژدهای کوچک شعله‌اش را پیدا کرد!" : "The little dragon found its flame!"
             : fed
-              ? fa ? "حالا روی شکم اژدها بزن تا شعلهٔ کوچکی فوت کند." : "Now tap the dragon's belly so it puffs a little flame."
-              : fa ? "کیسهٔ غذای جادویی را به دهان اژدها بکش." : "Drag the magic food sack to the dragon's mouth."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

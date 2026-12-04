@@ -144,7 +144,7 @@ export default function Level295({ lang, solved, onSolved, onMistake, onProgress
               ? fa ? "چرخ‌ها می‌چرخند!" : "The wheels are spinning!"
               : threaded
                 ? fa ? "زنجیر جا افتاد..." : "The chain is on..."
-                : fa ? "زنجیر را از زیر چرخ عقب به چرخ‌دنده بکش." : "Drag the chain from under the rear wheel onto the gear."}
+                : fa ? "" : ""}
         </p>
       </div>
 

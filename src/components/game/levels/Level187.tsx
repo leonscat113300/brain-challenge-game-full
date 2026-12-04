@@ -132,7 +132,7 @@ export default function Level187({ lang, solved, onSolved, onMistake, onProgress
             <rect x="12" y="8" width="7" height="56" fill="#C9712F" stroke="#3B2E5A" strokeWidth="2.4" />
             <path d="M30 34 h30 M30 44 h22" stroke="#FAFAFA" strokeWidth="3" strokeLinecap="round" />
           </svg>
-          <span className="text-[10px] font-bold text-[#6B6584]">{fa ? "کتاب را باز کن" : "tap to open"}</span>
+          <span className="text-[10px] font-bold text-[#6B6584]">{fa ? "" : ""}</span>
         </button>
       ) : (
         <div className="absolute" style={{ inset: "10% 6% 8% 6%" }} dir="ltr">

@@ -255,7 +255,7 @@ export default function Level464({ lang, solved, onSolved, onMistake, onProgress
     setUnplugged(true);
     setPopKick(true);
     sfx.click();
-    info({ fa: "باتری جدا شد؛ حالا بکشش!", en: "Battery unplugged; now drag it!" });
+    info({ fa: "", en: "" });
     onProgress(0.4);
     timers.current.push(window.setTimeout(() => setPopKick(false), 550));
   }

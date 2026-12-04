@@ -297,8 +297,8 @@ export default function Level518({ lang, solved, onSolved, onMistake, onProgress
               ? "مکعب را باز کردم و هر ۸ گوشه را پیدا کردم؛ فقط گوشه‌ها سه وجه رنگی دارند."
               : "I exploded the cube and found all 8 corners; only corners have three painted faces."
             : fa
-              ? "مکعب را باز کن و مکعب‌های سه‌وجه‌رنگی را پیدا کن."
-              : "Explode the cube and find every cube with three painted faces."}
+              ? ""
+              : ""}
         </p>
       </div>
 

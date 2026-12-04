@@ -298,11 +298,11 @@ export default function Level428({ lang, solved, onSolved, onMistake, onProgress
                 : "Great! The mirror message is readable now."
               : readable
                 ? fa
-                  ? "نوشته خوانا شد! روی آن ضربه بزن."
-                  : "Readable! Tap the message."
+                  ? ""
+                  : ""
                 : fa
-                  ? "دستگیرهٔ زیر آینه را بکش تا نوشتهٔ وارونه خوانا شود."
-                  : "Drag the handle below the mirror until the mirrored note becomes readable."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

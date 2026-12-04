@@ -98,7 +98,7 @@ export default function Level141({ lang, solved, onSolved, onMistake, onProgress
       api.reset();
       sfx.boing();
       setShake(true);
-      onMistake({ fa: "کرم شب‌تاب را کنار فیل کوچولو بگذار!", en: "Put the firefly next to the little elephant!" });
+      onMistake({ fa: "", en: "" });
       timers.current.push(setTimeout(() => setShake(false), 480));
     }
   });
@@ -160,7 +160,7 @@ export default function Level141({ lang, solved, onSolved, onMistake, onProgress
           ref={flyRef}
           {...fly.bind}
           role="button"
-          aria-label={lang === "fa" ? "کرم شب‌تاب را بکش" : "drag the firefly"}
+          aria-label={lang === "fa" ? "" : ""}
           className="absolute cursor-grab"
           style={{
             left: "8%",

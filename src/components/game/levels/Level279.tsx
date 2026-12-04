@@ -316,11 +316,11 @@ export default function Level279({ lang, solved, onSolved, onMistake, onProgress
                   : "Photo taken!"
                 : clearedBoth
                   ? fa
-                    ? "حالا سر دوربین را بکش تا دقیقاً به سمت برج بچرخد."
-                    : "Now drag the camera head to aim at the tower."
+                    ? ""
+                    : ""
                   : fa
-                    ? "شاخه را به درخت و سطل را به بوته‌ها بکش تا دید باز شود."
-                    : "Drag the branch to the tree and the can to the hedge."}
+                    ? ""
+                    : ""}
         </p>
       </div>
 

@@ -81,7 +81,7 @@ export default function Level543({ lang, solved, onSolved, onMistake, onProgress
     } else {
       wrong({
         fa: "دودی در کار نیست که رو به جلو برود؛ یک بار دیگر به سقف قطار نگاه کن!",
-        en: "No smoke exists to push ahead; look at the roof of the train again!",
+        en: "",
       });
     }
   }
@@ -208,11 +208,11 @@ export default function Level543({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6d5c00]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "قطار برقی برق می‌کشد؛ دودی ندارد که جهت بگیرد!"
+              ? ""
               : `Electric trains draw power — no smoke at all! (${num(0, fa ? "fa" : "en")} smoke)`
             : fa
-              ? "چیپ درست را انتخاب کن."
-              : "Tap the right answer chip."}
+              ? ""
+              : ""}
         </p>
       </div>
 

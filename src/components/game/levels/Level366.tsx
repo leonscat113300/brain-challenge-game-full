@@ -414,11 +414,11 @@ export default function Level366({ lang, solved, onSolved, onMistake, onProgress
               : "Bridge built — the dragon crossed! 🐉🌉"
             : placedCount === 0
               ? fa
-                ? "اژدها از آب می‌ترسد! سنگ‌ها را روی شکل‌هایشان بچین تا پل شود."
-                : "The dragon fears the water! Place the stones on their matching shapes to build a bridge."
+                ? ""
+                : ""
               : fa
-                ? "آفرین! بقیهٔ سنگ‌ها را هم روی شکل‌هایشان بگذار."
-                : "Well done! Place the remaining stones on their shapes too."}
+                ? ""
+                : ""}
         </p>
       </div>
 

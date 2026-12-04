@@ -161,7 +161,7 @@ export default function Level33({ lang, solved, onSolved, onMistake, onProgress,
             <path d="M16 4 V26 M7 19 L16 30 L25 19" stroke="#6C4AB6" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
-        <span className="text-xs font-bold text-[#6C4AB6]">{lang === "fa" ? "بچرخان" : "tilt"}</span>
+        <span className="text-xs font-bold text-[#6C4AB6]">{lang === "fa" ? "" : ""}</span>
       </div>
 
       {/* wooden lane (rolling track) */}

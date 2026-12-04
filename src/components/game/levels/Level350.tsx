@@ -310,8 +310,8 @@ export default function Level350({ lang, solved, onSolved, onMistake, onProgress
               ? "دروازهٔ کهکشانی فعال شد!"
               : "The galactic gate is active!"
             : fa
-              ? "مدال‌ها را به ترتیب حک‌شدهٔ روی سنگ، در جایگاه‌های شماره‌دار بگذار."
-              : "Place the medallions into the numbered slots in the order carved on the stone."}
+              ? ""
+              : ""}
         </p>
       </div>
 

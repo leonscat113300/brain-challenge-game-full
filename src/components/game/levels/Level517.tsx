@@ -156,7 +156,7 @@ export default function Level517({ lang, solved, onSolved, onMistake, onProgress
       return;
     }
     wrong({
-      fa: "خانه‌های صدگان را بشمار: ۹۰ در برابر ۸۹!",
+      fa: "",
       en: "Count the hundredths squares: 90 versus 89!",
     });
   }
@@ -363,16 +363,9 @@ export default function Level517({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* guidance tag before both bars were explored */}
-      {!frozen && !seenBoth && !expanded && (
-        <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: "84%", margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} aria-hidden>
-          <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF8E1", border: "2.5px solid #C9BBA4", color: "#6D4C41" }} dir={fa ? "rtl" : "ltr"}>
-            {fa ? "روی هر شکلات بزن تا خانه‌های صدگانش باز شود." : "Tap each bar to open its hundredths squares."}
-          </span>
-        </div>
-      )}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "8%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -388,8 +381,8 @@ export default function Level517({ lang, solved, onSolved, onMistake, onProgress
               ? "شکلات ۰٫۹ با ۹۰ خانه از شکلات ۰٫۸۹ با ۸۹ خانه بزرگ‌تر بود؛ نُه‌صدم برنده شد!"
               : "The 0.9 bar with 90 squares beat the 0.89 bar with 89; nine-tenths wins!"
             : fa
-              ? "شکلات‌ها را باز کن، خانه‌ها را بشمار و بزرگ‌تر را انتخاب کن."
-              : "Open the bars, count the squares, and pick the bigger one."}
+              ? ""
+              : ""}
         </p>
       </div>
 

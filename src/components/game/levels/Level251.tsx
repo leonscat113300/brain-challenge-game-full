@@ -243,8 +243,8 @@ export default function Level251({ lang, solved, onSolved, onMistake, onProgress
               ? "راه باز شد؛ آمبولانس می‌رسد!"
               : "Path clear — the ambulance gets through!"
             : fa
-              ? "خودروها را بزن تا در فضای خالی بلغزند و راه باز شود."
-              : "Tap the cars to slide them into the empty space and clear the way."}
+              ? ""
+              : ""}
         </p>
       </div>
 

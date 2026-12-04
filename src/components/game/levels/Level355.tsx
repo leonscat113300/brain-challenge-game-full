@@ -307,13 +307,13 @@ export default function Level355({ lang, solved, onSolved, onMistake, onProgress
       />
 
       {/* progress chip */}
-      <div className="absolute z-30 flex justify-center" style={{ left: 0, right: 0, bottom: "4.5%" }}>
-        <span className="rounded-full px-4 py-1.5 text-xs font-black" style={{ background: ghost ? "#7FCB8F" : "#3B2A55", color: ghost ? "#1B2630" : "#E8DCCE", border: "2px solid #26343B" }} aria-hidden>
-          {fa
-            ? ghost ? "جادوگر نامرئی شد!" : selected === "C" ? "حالا روی جادوگر بزن تا معجون را بریزد!" : "قدم ۱ از ۲: بطری درست را انتخاب کن"
-            : ghost ? "The wizard turned invisible!" : selected === "C" ? "Now tap the wizard to pour!" : "Step 1 of 2: pick the right bottle"}
-        </span>
-      </div>
+      {ghost && (
+        <div className="absolute z-30 flex justify-center" style={{ left: 0, right: 0, bottom: "4.5%" }}>
+          <span className="rounded-full px-4 py-1.5 text-xs font-black" style={{ background: "#7FCB8F", color: "#1B2630", border: "2px solid #26343B" }} aria-hidden>
+            {fa ? "جادوگر نامرئی شد!" : "The wizard turned invisible!"}
+          </span>
+        </div>
+      )}
 
       {/* caption */}
       <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>

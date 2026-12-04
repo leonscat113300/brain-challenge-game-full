@@ -229,10 +229,10 @@ export default function Level323({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "سیگنال به زمین رسید!" : "The signal reached Earth!"
             : locked
-              ? fa ? "قفل شد! دکمهٔ ارسال را بزن." : "Locked on! Press transmit."
+              ? fa ? "" : ""
               : dragging
-                ? fa ? "ادامه بده؛ آنتن را رو به زمین بچرخان." : "Keep going; aim the dish at Earth."
-                : fa ? "دستهٔ آنتن را بگیر و به سمت زمین بچرخان." : "Grab the dish and rotate it toward Earth."}
+                ? fa ? "" : ""
+                : fa ? "" : ""}
         </p>
       </div>
 

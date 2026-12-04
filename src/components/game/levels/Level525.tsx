@@ -160,7 +160,7 @@ export default function Level525({ lang, solved, onSolved, onMistake, onProgress
     if (solved || celebrate || accused !== null) return;
     if (spinsRef.current === 0) {
       sfx.pop();
-      setToast({ fa: "اول با دکمهٔ چرخش، جفت‌های روبه‌رو را ببین!", en: "Use the spin buttons to inspect opposite pairs first!" });
+      setToast({ fa: "", en: "" });
       timers.current.push(window.setTimeout(() => setToast(null), 2000));
       return;
     }

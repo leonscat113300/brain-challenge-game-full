@@ -313,8 +313,8 @@ export default function Level401({ lang, solved, onSolved, onMistake, onProgress
               : "The gem is found!"
             : peeled
               ? fa
-                ? "جواهر زیر فرش بود! رویش ضربه بزن."
-                : "The gem was under the rug! Tap it."
+                ? ""
+                : ""
               : fa
                 ? "اتاق را بگرد؛ جواهر کجاست؟"
                 : "Search the room; where is the gem?"}

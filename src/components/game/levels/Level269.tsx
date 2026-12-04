@@ -173,8 +173,8 @@ export default function Level269({ lang, solved, onSolved, onMistake, onProgress
                 ? "دوچرخه‌سوار در مسیر امن می‌راند!"
                 : "The cyclist rides the safe lane!"
               : fa
-                ? "مسیر جداشده از خیابان خودروها را پیدا کن."
-                : "Find the lane separated from the car road."}
+                ? ""
+                : ""}
         </p>
       </div>
 

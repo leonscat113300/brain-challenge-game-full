@@ -309,8 +309,8 @@ export default function Level469({ lang, solved, onSolved, onMistake, onProgress
               ? "مدارها را با جابه‌جایی جفت‌ها مرتب کردم؛ سفینه از مدار اشتباه بیرون آمد."
               : "I ordered the orbits with tap-swaps; the ship broke free of the wrong lane."
             : fa
-              ? "سفینه در مدار اشتباه قرار گرفته است؛ سیاره‌ها را مرتب کن."
-              : "The ship is on the wrong orbit; put the planets in order."}
+              ? ""
+              : ""}
         </p>
       </div>
 

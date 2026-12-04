@@ -94,7 +94,7 @@ export default function Level531({ lang, solved, onSolved, onMistake, onProgress
     if (solved || celebrate || accused !== null) return;
     if (!pushed.every(Boolean)) {
       sfx.pop();
-      setToast({ fa: "اول هر سه جعبه را هل بده تا مقایسه کنی!", en: "Push all three boxes first to compare!" });
+      setToast({ fa: "", en: "" });
       timers.current.push(window.setTimeout(() => setToast(null), 2000));
       return;
     }

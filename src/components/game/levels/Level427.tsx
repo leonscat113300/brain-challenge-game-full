@@ -359,8 +359,8 @@ export default function Level427({ lang, solved, onSolved, onMistake, onProgress
                   ? "طرح کلید را به خاطر بسپار؛ حالا قفل درست را امتحان کن."
                   : "Remember the key's pattern; now try the right lock."
                 : fa
-                  ? "روی میز سه قفل و یک کلید است؛ اول روی کلید بزن تا طرح دندانه‌هایش را ببینی."
-                  : "Three locks and a key on the table; tap the key first to see its teeth pattern."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

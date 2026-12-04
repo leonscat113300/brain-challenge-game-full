@@ -247,8 +247,8 @@ export default function Level277({ lang, solved, onSolved, onMistake, onProgress
                 ? "کو کو! زمان درست است."
                 : "Cuckoo! The time is right."
               : fa
-                ? "سر هر عقربه را بگیر و بچرخان تا با ساعت دیجیتال یکی شود."
-                : "Grab each hand's tip and drag it to match the digital clock."}
+                ? ""
+                : ""}
         </p>
       </div>
 

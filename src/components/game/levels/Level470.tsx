@@ -187,7 +187,7 @@ export default function Level470({ lang, solved, onSolved, onMistake, onProgress
     }
     if (el && overElement(el, frontRef.current, 34)) {
       api.reset(); /* lamp stays at the front station */
-      wrong({ fa: "سایه باز هم جلوتر می‌دود! پشت سرش بگذار.", en: "The shadow runs ahead again! Put it behind." });
+      wrong({ fa: "", en: "" });
       return;
     }
     api.reset(); /* elsewhere on track → silent stay */
@@ -362,7 +362,7 @@ export default function Level470({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "8%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}

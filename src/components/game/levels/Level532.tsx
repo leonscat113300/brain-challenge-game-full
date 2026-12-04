@@ -90,7 +90,7 @@ export default function Level532({ lang, solved, onSolved, onMistake, onProgress
     if (solved || celebrate || accused !== null) return;
     if (checked.length === 0) {
       sfx.pop();
-      setToast({ fa: "اول با «بررسی» ماشین‌ها را امتحان کن!", en: "Test the machines with Check first!" });
+      setToast({ fa: "", en: "" });
       timers.current.push(window.setTimeout(() => setToast(null), 2000));
       return;
     }
@@ -226,7 +226,7 @@ export default function Level532({ lang, solved, onSolved, onMistake, onProgress
               ? "ماشین شکسته را پیدا کردم؛ نتیجه‌اش با مقدمه‌اش نمی‌خواند!"
               : "I found the broken machine; its conclusion breaks its premise!"
             : fa
-              ? "با «بررسی» توپ را رها کن و روی ماشین شکسته بزن."
+              ? ""
               : "Run Check to release the ball, then tap the broken machine."}
         </p>
       </div>

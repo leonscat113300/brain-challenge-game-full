@@ -183,8 +183,8 @@ export default function Level260({ lang, solved, onSolved, onMistake, onProgress
               ? "نامه به خانهٔ ۱۲ رسید!"
               : "The letter reached house 12!"
             : fa
-              ? "نامه را به صندوق خانهٔ شمارهٔ ۱۲ بکش."
-              : "Drag the letter to house number 12's mailbox."}
+              ? ""
+              : ""}
         </p>
       </div>
 

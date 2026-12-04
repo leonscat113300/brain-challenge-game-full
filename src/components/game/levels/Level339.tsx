@@ -218,8 +218,8 @@ export default function Level339({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "دنباله‌دار به سیاره رسید!" : "The comet reached the planet!"
             : prog > 0.01
-              ? fa ? "همراهش کن؛ انگشتت را ازش جدا نکن!" : "Keep escorting; don't lift your finger!"
-              : fa ? "انگشتت را روی دنباله‌دار بگذار و همراهش حرکت کن." : "Put your finger on the comet and move with it."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

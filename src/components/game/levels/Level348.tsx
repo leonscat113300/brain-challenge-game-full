@@ -302,8 +302,8 @@ export default function Level348({ lang, solved, onSolved, onMistake, onProgress
               ? "سه ماه در مدارهای درست می‌چرخند!"
               : "All three moons spin in their right orbits!"
             : fa
-              ? "ماه‌ها را با اندازه‌شان روی مدارها مرتب کن؛ به نشان روی هر حلقه نگاه کن."
-              : "Sort the moons onto the orbits by size; look at the mark on each ring."}
+              ? ""
+              : ""}
         </p>
       </div>
 

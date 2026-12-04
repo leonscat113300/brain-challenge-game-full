@@ -228,7 +228,7 @@ export default function Level326({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "سفینه با موفقیت عبور کرد!" : "The ship passed through!"
             : attract
               ? fa ? "قطب‌ها جذب شدند؛ دروازه باز است!" : "Poles attract; the gate is open!"
-              : fa ? "روی آهنرباها بزن تا قطب‌های روبه‌رو مخالف شوند." : "Tap the magnets so facing poles become opposite."}
+              : fa ? "" : ""}
         </p>
       </div>
 

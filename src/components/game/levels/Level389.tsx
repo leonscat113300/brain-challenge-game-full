@@ -347,8 +347,8 @@ export default function Level389({ lang, solved, onSolved, onMistake, onProgress
                 ? "آب جاری شد؛ به گل‌ها و خرگوش نگاه کن!"
                 : "The water flows; watch the flower and bunny!"
               : fa
-                ? "رودخانهٔ جادویی جریان ندارد؛ سنگ را کنار بزن!"
-                : "The magic river has stopped flowing; push the boulder aside!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

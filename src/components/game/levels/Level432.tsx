@@ -169,7 +169,7 @@ export default function Level432({ lang, solved, onSolved, onMistake, onProgress
     if (solved || doneRef.current) return;
     if (Date.now() - justDraggedRef.current < 400) return;
     if (!weighed.includes(i)) {
-      wrong(i, { fa: "اول وزنش را با ترازو بسنج.", en: "Weigh it on the scale first." });
+      wrong(i, { fa: "", en: "" });
       return;
     }
     if (i === 1) {
@@ -345,8 +345,8 @@ export default function Level432({ lang, solved, onSolved, onMistake, onProgress
                 ? "آفرین! جعبهٔ مشکوک همان جعبهٔ وسطی بود."
                 : "Great! The suspicious box was the middle one."
               : fa
-                ? "جعبه‌ها را روی ترازو بکش و وزن هر کدام را با برچسبش مقایسه کن."
-                : "Drag the boxes onto the scale and compare each weight with its label."}
+                ? ""
+                : ""}
         </p>
       </div>
 

@@ -258,11 +258,11 @@ export default function Level351({ lang, solved, onSolved, onMistake, onProgress
               : "The wizard is casting spells again!"
             : tipped
               ? fa
-                ? "عصا را پیدا کردی! حالا آن را به دست جادوگر بکش."
-                : "You found it! Now drag the wand to the wizard's hand."
+                ? ""
+                : ""
               : fa
-                ? "جادوگر عصایش را گم کرده است؛ کتاب جادوی بزرگ را لمس کن!"
-                : "The wizard lost his wand; touch the big magic book!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

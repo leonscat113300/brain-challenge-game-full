@@ -43,7 +43,7 @@ const CATCH_TOL = 80;
 
 type Phase = "waiting" | "rolling" | "falling" | "caught" | "splat";
 
-const SPLAT_TOAST = { fa: "توپ به زمین خورد! سبد را زیر سایهٔ توپ ببر.", en: "The ball hit the ground! Park the basket under its shadow." };
+const SPLAT_TOAST = { fa: "", en: "" };
 
 function BallSvg({ squashed }: { squashed: boolean }) {
   return (
@@ -350,8 +350,8 @@ export default function Level593({ lang, solved, onSolved, onMistake, onProgress
               ? "توپ درست روی سبد نشست؛ نجات پیدا کرد!"
               : "The ball landed right in the basket — rescued!"
             : fa
-              ? "سبد را زیر مسیر سقوط ببر و در لحظهٔ مناسب نگهش دار."
-              : "Slide the basket under the fall line and hold it at the right moment."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -240,8 +240,8 @@ export default function Level281({ lang, solved, onSolved, onMistake, onProgress
                   ? "غلتک می‌آید تا خیابان را صاف کند!"
                   : "The roller is coming to smooth the street!"
                 : fa
-                  ? "هر قطعهٔ آسفالت را روی چالهٔ هم‌شکلش بکش."
-                  : "Drag each asphalt patch onto its matching hole."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

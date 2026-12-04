@@ -336,8 +336,8 @@ export default function Level380({ lang, solved, onSolved, onMistake, onProgress
               : "The magic bridge is complete!"
             : placedCount === 0
               ? fa
-                ? "تکه‌های پل را با نشان‌های لبه‌شان به جای خالی ببر!"
-                : "Drag the planks to the gaps by their edge emblems!"
+                ? ""
+                : ""
               : fa
                 ? "آفرین! بقیهٔ تکه‌ها را هم جور کن."
                 : "Well done! Match the remaining planks."}

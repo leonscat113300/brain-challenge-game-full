@@ -268,8 +268,8 @@ export default function Level446({ lang, solved, onSolved, onMistake, onProgress
               ? "سایه‌ها ترتیب زمان را لو دادند! 🌳"
               : "The shadows told the timeline! 🌳"
             : fa
-              ? "چهار عکس از یک حادثه وجود دارد؛ ترتیب واقعی را مشخص کن."
-              : "Four photos of one incident; put them in the true order."}
+              ? ""
+              : ""}
         </p>
       </div>
 

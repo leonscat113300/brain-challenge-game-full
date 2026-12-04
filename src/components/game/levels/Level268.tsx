@@ -299,15 +299,15 @@ export default function Level268({ lang, solved, onSolved, onMistake, onProgress
                   : "The door is closed!"
                 : allIn
                   ? fa
-                    ? "حالا در مغازه را ببند."
-                    : "Now close the shop door."
+                    ? ""
+                    : ""
                   : awnFolded
                     ? fa
-                      ? "اجناس بیرون را داخل مغازه ببر."
-                      : "Bring the outside items into the shop."
+                      ? ""
+                      : ""
                     : fa
-                      ? "اول سایبان را جمع کن."
-                      : "First fold the awning."}
+                      ? ""
+                      : ""}
         </p>
       </div>
 

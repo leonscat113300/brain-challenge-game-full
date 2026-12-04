@@ -290,8 +290,8 @@ export default function Level586({ lang, solved, onSolved, onMistake, onProgress
               ? "عدد جادویی هر دو شرط را با هم درست کرد!"
               : "The magic number satisfied both conditions at once!"
             : fa
-              ? "دستگاه به‌طور زنده وارونهٔ عددت را حساب می‌کند؛ دو چرخ‌دنده را طوری بچرخان که هر دو نشان سبز شوند."
-              : "The machine computes the mirror of your number live; turn both dials until every badge glows green."}
+              ? ""
+              : ""}
         </p>
       </div>
 

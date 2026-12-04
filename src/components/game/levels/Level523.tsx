@@ -103,7 +103,7 @@ export default function Level523({ lang, solved, onSolved, onMistake, onProgress
     if (sel === null) {
       if (state[i] === 0) {
         sfx.pop();
-        setToast({ fa: "این ظرف خالی است؛ یکی با آب انتخاب کن.", en: "That jug is empty; pick one with water." });
+        setToast({ fa: "", en: "" });
         timers.current.push(window.setTimeout(() => setToast(null), 1800));
         return;
       }
@@ -250,8 +250,8 @@ export default function Level523({ lang, solved, onSolved, onMistake, onProgress
               ? "با شش ریختن، ظرف ۵ لیتری را ۴ لیتری کردم!"
               : "After six pours, the 5-liter jug held exactly 4!"
             : fa
-              ? "ظرف پر را انتخاب کن، بعد مقصد را بزن تا آب بریزد."
-              : "Select a full jug, then tap a destination to pour."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -225,7 +225,7 @@ export default function Level499({ lang, solved, onSolved, onMistake, onProgress
   function tapObject(key: ObjKey) {
     if (winRef.current || solved || celebrate) return;
     if (!ready) {
-      wrong({ fa: "اول ببین چه اتفاقی افتاده!", en: "First watch what happened!" });
+      wrong({ fa: "", en: "" });
       return;
     }
     if (!moved[key] || returned.includes(key)) {
@@ -235,7 +235,7 @@ export default function Level499({ lang, solved, onSolved, onMistake, onProgress
     if (key !== expectedNext) {
       setShaking(key);
       timers.current.push(window.setTimeout(() => setShaking(null), 520));
-      wrong({ fa: "اول باید آخرین شیء جابه‌جاشده برگردد!", en: "The last moved object must return first!" });
+      wrong({ fa: "", en: "" });
       return;
     }
     const rc = returned.length + 1;
@@ -383,7 +383,7 @@ export default function Level499({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "8%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}

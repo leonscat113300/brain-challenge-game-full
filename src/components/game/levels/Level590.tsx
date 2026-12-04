@@ -226,7 +226,7 @@ export default function Level590({ lang, solved, onSolved, onMistake, onProgress
       <div className="absolute flex flex-col items-center gap-1.5" style={{ left: "5%", right: "5%", top: "2%", zIndex: 24 }}>
         <div className="flex flex-wrap justify-center gap-1.5" dir={fa ? "rtl" : "ltr"}>
           <span className="rounded-full px-2.5 py-1 text-[10px] font-black" style={chip(rel1, "")} dir={fa ? "rtl" : "ltr"}>
-            {fa ? "اول = ۲ × دوم" : "first = 2 × second"} {rel1 ? "✓" : ""}
+            {fa ? "" : ""} {rel1 ? "✓" : ""}
           </span>
           <span className="rounded-full px-2.5 py-1 text-[10px] font-black" style={chip(rel2, "")} dir={fa ? "rtl" : "ltr"}>
             {fa ? "سوم = ۳ × دوم" : "third = 3 × second"} {rel2 ? "✓" : ""}

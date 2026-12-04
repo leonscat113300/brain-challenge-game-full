@@ -311,8 +311,8 @@ export default function Level542({ lang, solved, onSolved, onMistake, onProgress
               ? "مهرهٔ I را گذاشتم؛ زنجیرهٔ F تا J کامل شد!"
               : "The bead I completed the chain F→J!"
             : fa
-              ? "مهرهٔ درست را بکش و در جای خالی بگذار."
-              : "Drag the right bead into the empty socket."}
+              ? ""
+              : ""}
         </p>
       </div>
 

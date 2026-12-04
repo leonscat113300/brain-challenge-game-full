@@ -86,7 +86,7 @@ export default function Level553({ lang, solved, onSolved, onMistake, onProgress
   function confirmAnswer() {
     if (solved || celebrate) return;
     if (scoops < 3) {
-      wrong({ fa: "اول با بیل کمی از گودال بردار!", en: "Dig a little first — take something from the hole!" });
+      wrong({ fa: "", en: "" });
       return;
     }
     sfx.pop();
@@ -95,7 +95,7 @@ export default function Level553({ lang, solved, onSolved, onMistake, onProgress
 
   function pitClick() {
     if (solved || celebrate || scoops >= 3) return;
-    wrong({ fa: "اول با بیل کمی از گودال بردار!", en: "Dig a little first — take something from the hole!" });
+    wrong({ fa: "", en: "" });
   }
 
   const frozen = solved || celebrate;
@@ -210,7 +210,7 @@ export default function Level553({ lang, solved, onSolved, onMistake, onProgress
         type="button"
         onClick={dig}
         disabled={frozen || done}
-        aria-label={fa ? "بیل بزن!" : "Dig!"}
+        aria-label={fa ? "" : ""}
         className="absolute block rounded-full border-0 p-0 transition-transform active:scale-105"
         style={{
           left: `${pctX(112)}%`,
@@ -235,9 +235,6 @@ export default function Level553({ lang, solved, onSolved, onMistake, onProgress
         </span>
       </button>
       <div className="pointer-events-none absolute" style={{ left: `${pctX(112)}%`, top: `${pctY(432)}%`, transform: "translate(-50%, -50%)", zIndex: 18, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-2 py-0.5 text-[9px] font-black" style={{ background: "#4A2C6D", color: "#F7F2FC" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "بیل بزن!" : "Dig!"}
-        </span>
       </div>
 
       {/* confirm chip after 3 scoops — centered over the pit via auto margins */}
@@ -264,7 +261,7 @@ export default function Level553({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "60%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -284,8 +281,8 @@ export default function Level553({ lang, solved, onSolved, onMistake, onProgress
                 ? "دیدی؟ هرچه از گودال برداری، بزرگ‌تر می‌شود!"
                 : "See? The more you take from the hole, the bigger it gets!"
               : fa
-                ? "سه بار بیل بزن و به گودال نگاه کن."
-                : "Dig three times and watch the hole."}
+                ? ""
+                : ""}
         </p>
       </div>
 

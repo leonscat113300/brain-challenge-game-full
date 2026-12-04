@@ -316,7 +316,7 @@ export default function Level62({ lang, solved, onSolved, onMistake, onProgress,
           </g>
         </svg>
         <div className="mt-0.5 text-center text-[10px] font-bold text-[#33205E]" aria-hidden>
-          {lang === "fa" ? "به همین ترتیب" : "in this order"}
+          {lang === "fa" ? "" : ""}
         </div>
       </div>
 

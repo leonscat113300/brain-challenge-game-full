@@ -264,15 +264,15 @@ export default function Level287({ lang, solved, onSolved, onMistake, onProgress
                 : "The train is moving..."
             : !cleared
               ? fa
-                ? "جعبه را از روی ریل کنار بگذار."
-                : "Drag the crate off the rail."
+                ? ""
+                : ""
             : !closed
               ? fa
-                ? "دستگیرهٔ در را به سمت چپ بکش تا درها بسته شوند."
-                : "Slide the handle left to shut the doors."
+                ? ""
+                : ""
               : fa
-                ? "دکمهٔ حرکت را بزن!"
-                : "Press the depart button!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

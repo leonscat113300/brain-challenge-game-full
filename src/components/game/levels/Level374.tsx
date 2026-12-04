@@ -319,11 +319,11 @@ export default function Level374({ lang, solved, onSolved, onProgress, hintPulse
               : "The forest gate is found!"
             : revealed
               ? fa
-                ? "دروازه پیدا شد! روی دروازه بزن تا باز شود."
-                : "The gate is revealed! Tap it to open."
+                ? ""
+                : ""
               : fa
-                ? "دروازهٔ جنگل ناپدید شده است! درخت‌ها را به طرفین بکش."
-                : "The forest gate has vanished! Drag the trees aside."}
+                ? ""
+                : ""}
         </p>
       </div>
 

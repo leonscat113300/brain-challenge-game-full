@@ -171,7 +171,7 @@ export default function Level252({ lang, solved, onSolved, onMistake, onProgress
         <svg viewBox="0 0 420 80" className="block w-full">
           <rect x="0" y="6" width="420" height="62" rx="16" fill="#BCAAA4" stroke="#3B2E5A" strokeWidth="4.5" />
           <text x="210" y="42" textAnchor="middle" fontSize="15" fontWeight="900" fill="#5D4037">
-            {fa ? "چراغ‌ها را سر جای خودشان بگذار" : "put the lamps in their places"}
+            {fa ? "" : ""}
           </text>
         </svg>
       </div>

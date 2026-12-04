@@ -362,12 +362,12 @@ export default function Level370({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "کتاب جادو باز شد! 📖✨" : "The spellbook unlocked! 📖✨"
             : !pageOpen
-              ? fa ? "کتاب جادو قفل‌شده است؛ گوشهٔ صفحهٔ اول را لمس کن تا ترتیب را ببینی!" : "The spellbook is locked; tap the page corner to peek at the order!"
+              ? fa ? "" : ""
               : placed === 0
-                ? fa ? "توکن‌ها را به ترتیب بکش: اول چشم، بعد کلید، بعد قلب!" : "Drag the tokens in order: eye first, then key, then heart!"
+                ? fa ? "" : ""
                 : placed === 1
-                  ? fa ? "عالی! حالا کلید را جای دوم بگذار." : "Great! Now the key goes in the second spot."
-                  : fa ? "آخرین نماد: قلب را جای سوم بگذار!" : "Last one: the heart goes in the third spot!"}
+                  ? fa ? "" : ""
+                  : fa ? "" : ""}
         </p>
       </div>
 

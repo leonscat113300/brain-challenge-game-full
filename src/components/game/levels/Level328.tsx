@@ -235,7 +235,7 @@ export default function Level328({ lang, solved, onSolved, onMistake, onProgress
           {/* instruction when idle */}
           {!light && !done && (
             <text x={VW / 2} y="70" textAnchor="middle" fontSize="24" fontWeight="900" fill="#8A93A5" style={{ direction: fa ? "rtl" : "ltr" }}>
-              {fa ? "چراغ‌قوه را روی آسمان بکش ✨" : "Drag the flashlight across the sky ✨"}
+              {fa ? "" : ""}
             </text>
           )}
         </svg>
@@ -246,7 +246,7 @@ export default function Level328({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DCCE]">
           {done
             ? fa ? "ستارهٔ پنهان پیدا شد!" : "The hidden star is found!"
-            : fa ? "ستارهٔ طلایی را زیر نور نگه دار." : "Hold the light over the golden star."}
+            : fa ? "" : ""}
         </p>
       </div>
 

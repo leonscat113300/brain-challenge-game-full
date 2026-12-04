@@ -179,8 +179,8 @@ export default function Level262({ lang, solved, onSolved, onMistake, onProgress
               ? "مسیر درست به ورودی ۲ رسید؛ مترو ایستاد!"
               : "The clean route reached entrance 2 — metro arrived!"
             : fa
-              ? "خط‌ها را از میدان اصلی دنبال کن؛ «توقف ممنوع»ها را دور بزن."
-              : "Trace the lines from the main square; avoid the “no entry” marks."}
+              ? ""
+              : ""}
         </p>
       </div>
 

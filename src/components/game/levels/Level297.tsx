@@ -170,7 +170,7 @@ export default function Level297({ lang, solved, onSolved, onMistake, onProgress
                 ? fa ? "ماشین آتش‌نشانی در راه است!" : "The fire truck is coming!"
                 : allParked
                   ? fa ? "مسیر باز شد!" : "The lane is clear!"
-                  : fa ? "هر خودرو را به جای پارک خالی بکش." : "Drag each car to an empty parking bay."}
+                  : fa ? "" : ""}
         </p>
       </div>
 

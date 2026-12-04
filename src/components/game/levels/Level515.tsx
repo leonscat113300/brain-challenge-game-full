@@ -110,11 +110,8 @@ export default function Level515({ lang, solved, onSolved, onMistake, onProgress
   const dialRef = useRef<HTMLDivElement | null>(null);
   const frozen = solved || celebrate;
 
-  const AGAIN = { fa: "دوباره بشمار!", en: "Count again!" };
-  const SPECIAL = {
-    fa: `${num(17, lang)} منهای ${num(9, lang)} نکن! «همه به‌جز ${num(9, lang)}» یعنی خودِ ${num(9, lang)}!`,
-    en: "Don't compute 17−9! \u201cAll but 9\u201d means 9 remain!",
-  };
+  const AGAIN = { fa: "", en: "" };
+  const SPECIAL = { fa: "", en: "" };
 
   useEffect(() => {
     return () => {
@@ -360,7 +357,7 @@ export default function Level515({ lang, solved, onSolved, onMistake, onProgress
           <svg viewBox="0 0 90 76" className="block h-full w-full" aria-hidden>
             <rect x="14" y="44" width="62" height="18" rx="9" fill="#8C5A2B" />
             <text x="45" y="57" textAnchor="middle" fill="#F7E7C5" fontSize="13" fontWeight={900}>
-              {fa ? "بشمار!" : "Count!"}
+              {fa ? "" : ""}
             </text>
             <rect x="42" y="14" width="10" height="34" rx="5" fill="#A9713B" stroke="#8C5A2B" strokeWidth="3" transform="rotate(12 47 48)" />
             <circle cx="64" cy="14" r="13" fill="#E5493D" stroke="#A33328" strokeWidth="4" />
@@ -368,7 +365,7 @@ export default function Level515({ lang, solved, onSolved, onMistake, onProgress
         </button>
 
         {/* toast bubble */}
-        {toast && (
+        {toast && toast.fa && (
           <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "8%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
             <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
               {fa ? toast.fa : toast.en}

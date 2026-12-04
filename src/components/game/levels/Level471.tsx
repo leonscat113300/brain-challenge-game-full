@@ -375,8 +375,8 @@ export default function Level471({ lang, solved, onSolved, onMistake, onProgress
               ? "اتاق‌ها را مقایسه کردم؛ ساعت رومیزی در اتاق راست نبود و با لمسش پرده راز کنار رفت."
               : "I compared the rooms; the desk clock was missing on the right; tapping it lifted the mystery."
             : fa
-              ? "دو نسخه از یک اتاق وجود دارد؛ شیء گمشده را پیدا کن."
-              : "Two copies of one room exist; find the missing object."}
+              ? ""
+              : ""}
         </p>
       </div>
 

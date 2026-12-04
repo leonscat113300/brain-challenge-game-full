@@ -346,11 +346,11 @@ export default function Level365({ lang, solved, onSolved, onMistake, onProgress
               : "The fairy flies! 🧚✨"
             : !boxOpen
               ? fa
-                ? "پری نمی‌تواند پرواز کند. اول جعبهٔ درخشان را باز کن!"
-                : "The fairy can't fly. First open the glowing box!"
+                ? ""
+                : ""
               : fa
-                ? "بال‌ها را بگیر و روی پری بکش!"
-                : "Grab the wings and drag them onto the fairy!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

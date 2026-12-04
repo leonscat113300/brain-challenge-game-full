@@ -179,8 +179,8 @@ export default function Level275({ lang, solved, onSolved, onMistake, onProgress
                   ? "جاده آزاد شد؛ اتوبوس حرکت می‌کند!"
                   : "The road is clear — the bus is moving!"
                 : fa
-                  ? "خودروی جلوی اتوبوس را بکش و در جای خالی پارکش کن."
-                  : "Drag the car blocking the bus into the free bay."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

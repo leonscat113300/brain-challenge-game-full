@@ -153,8 +153,8 @@ export default function Level247({ lang, solved, onSolved, onMistake, onProgress
               ? "مربع کامل شد؛ بازوها به هم رسیدند!"
               : "Square complete — the arms connect!"
             : fa
-              ? "گوشه‌ها را لمس کن تا هر بازو رو به همسایهٔ بعدی بچرخد."
-              : "Tap the corners until each arm points to its next neighbor."}
+              ? ""
+              : ""}
         </p>
       </div>
 

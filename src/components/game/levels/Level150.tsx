@@ -157,7 +157,7 @@ export default function Level150({ lang, solved, onSolved, onMistake, onProgress
       sfx.boing();
       setShaking(true);
       timers.current.push(setTimeout(() => setShaking(false), 520));
-      onMistake({ fa: "اول هر سه نشانه را پیدا کن!", en: "Find all three clues first!" });
+      onMistake({ fa: "", en: "" });
       return;
     }
     doneRef.current = true;

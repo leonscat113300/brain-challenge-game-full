@@ -88,7 +88,7 @@ export default function Level267({ lang, solved, onSolved, onMistake, onProgress
     removeLoad(
       "ladder",
       ok,
-      ok ? { fa: "", en: "" } : { fa: "نردبان را به پایین و روی زمین کنار جاده بکش!", en: "Drag the ladder down onto the roadside ground!" }
+      ok ? { fa: "", en: "" } : { fa: "", en: "" }
     );
   });
   const pipesDrag = useDragMove((d, api) => {
@@ -98,7 +98,7 @@ export default function Level267({ lang, solved, onSolved, onMistake, onProgress
     removeLoad(
       "pipes",
       ok,
-      ok ? { fa: "", en: "" } : { fa: "لوله‌ها را به پایین و روی زمین کنار جاده بکش!", en: "Drag the pipes down onto the roadside ground!" }
+      ok ? { fa: "", en: "" } : { fa: "", en: "" }
     );
   });
   const crateDrag = useDragMove((d, api) => {
@@ -108,7 +108,7 @@ export default function Level267({ lang, solved, onSolved, onMistake, onProgress
     removeLoad(
       "crate",
       ok,
-      ok ? { fa: "", en: "" } : { fa: "جعبهٔ بلند را به پایین و روی زمین کنار جاده بکش!", en: "Drag the tall crate down onto the roadside ground!" }
+      ok ? { fa: "", en: "" } : { fa: "", en: "" }
     );
   });
   const dragFor = (id: LoadId) => (id === "ladder" ? ladderDrag : id === "pipes" ? pipesDrag : crateDrag);
@@ -164,7 +164,7 @@ export default function Level267({ lang, solved, onSolved, onMistake, onProgress
       >
         <svg viewBox="0 0 180 60" className="block h-full w-full">
           <rect x="3" y="4" width="174" height="52" rx="10" fill="none" stroke="#8D6E63" strokeWidth="4" strokeDasharray="9 8" />
-          <text x="90" y="37" textAnchor="middle" fontSize="17" fontWeight="900" fill="#8D6E63">{fa ? "این‌جا بگذار" : "drop here"}</text>
+          <text x="90" y="37" textAnchor="middle" fontSize="17" fontWeight="900" fill="#8D6E63">{fa ? "" : ""}</text>
         </svg>
         {/* parked loads */}
         {removed.length > 0 && (
@@ -296,8 +296,8 @@ export default function Level267({ lang, solved, onSolved, onMistake, onProgress
                     ? "کامیون کوتاه شد؛ حالا عبور کن!"
                     : "The truck is short now — off it goes!"
                   : fa
-                    ? "بارهای بلند سقف را یکی‌یکی روی زمین بکش."
-                    : "Drag each tall roof load down to the ground."}
+                    ? ""
+                    : ""}
         </p>
       </div>
 

@@ -288,7 +288,7 @@ export default function Level360({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "اژدها از غار بیرون آمد و خوشحال است!" : "The dragon came out and is so happy!"
             : placed
               ? fa ? "سنگ کنار رفت! اژدها دارد می‌آید بیرون..." : "The rock is aside! The dragon is coming out..."
-              : fa ? "اژدها نمی‌تواند از غار بیرون بیاید؛ سنگ بزرگ را به سمت بیرون بکش." : "The dragon can't leave the cave; drag the big rock outside."}
+              : fa ? "" : ""}
         </p>
       </div>
 

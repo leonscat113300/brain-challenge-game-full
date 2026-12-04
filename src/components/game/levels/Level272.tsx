@@ -279,15 +279,15 @@ export default function Level272({ lang, solved, onSolved, onMistake, onProgress
                   : "The doors opened!"
                 : arrived
                   ? fa
-                    ? "آسانسور به همکف رسید؛ حالا در را باز کن."
-                    : "The car reached the lobby — now open the doors."
+                    ? ""
+                    : ""
                   : holding
                     ? fa
-                      ? "نگه دار... آسانسور آرام پایین می‌آید."
-                      : "Keep holding... the car is descending."
+                      ? ""
+                      : ""
                     : fa
-                      ? "دکمهٔ همکف را نگه دار تا آسانسور پایین بیاید."
-                      : "Hold the G button to lower the elevator."}
+                      ? ""
+                      : ""}
         </p>
       </div>
 

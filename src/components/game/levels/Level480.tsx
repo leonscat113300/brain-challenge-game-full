@@ -224,7 +224,7 @@ export default function Level480({ lang, solved, onSolved, onMistake, onProgress
       else onProgress(n / 4);
     } else {
       if (count > 0) setCount(0);
-      wrong({ fa: "ترتیب اشتباه شد؛ از ستارهٔ ۱ شروع کن!", en: "Wrong order; start again from star 1!" });
+      wrong({ fa: "", en: "" });
     }
   }
 
@@ -392,7 +392,7 @@ export default function Level480({ lang, solved, onSolved, onMistake, onProgress
       })}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "8%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -408,8 +408,8 @@ export default function Level480({ lang, solved, onSolved, onMistake, onProgress
               ? "صورت فلکی را با تصویر راهنما تطبیق دادم و ترتیب ستاره‌ها را وارد کردم."
               : "I matched the constellation with the guide and entered the star order."
             : fa
-              ? "دروازهٔ زمان به رمز نیاز دارد؛ رمز را از روی ستاره‌ها پیدا کن."
-              : "The time gate needs a code; find it in the stars."}
+              ? ""
+              : ""}
         </p>
       </div>
 

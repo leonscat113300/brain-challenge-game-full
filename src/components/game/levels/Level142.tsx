@@ -98,7 +98,7 @@ export default function Level142({ lang, solved, onSolved, onMistake, onProgress
       api.reset();
       sfx.boing();
       setShake(true);
-      onMistake({ fa: "گیر کرده! محکم‌تر و یک‌باره به بیرون بکش.", en: "It's stuck! Pull firmly, one strong tug outward." });
+      onMistake({ fa: "", en: "" });
       timers.current.push(setTimeout(() => setShake(false), 480));
     }
   });
@@ -143,7 +143,7 @@ export default function Level142({ lang, solved, onSolved, onMistake, onProgress
           ref={stickRef}
           {...pull.bind}
           role="button"
-          aria-label={lang === "fa" ? "چوب را بکش بیرون" : "pull the stick out"}
+          aria-label={lang === "fa" ? "" : ""}
           className="absolute cursor-grab"
           style={{
             left: "34%",

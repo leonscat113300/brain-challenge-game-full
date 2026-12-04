@@ -185,7 +185,7 @@ export default function Level530({ lang, solved, onSolved, onMistake, onProgress
     setRejectN((n) => n + 1);
     sfx.fail();
     onProgress(0.5);
-    setToast({ fa: "این یکی آینه‌ای است؛ فقط با چرخش جور نمی‌شود! رویش بزن.", en: "This one is mirrored; turning alone can never match! Tap it." });
+    setToast({ fa: "", en: "" });
     timers.current.push(window.setTimeout(() => setToast(null), 2600));
   }
 
@@ -200,9 +200,9 @@ export default function Level530({ lang, solved, onSolved, onMistake, onProgress
       return;
     }
     if (exposed) {
-      wrong({ fa: "این جور می‌شود؛ همان که پس زده شد را بزن!", en: "This one fits; pick the one that was rejected!" });
+      wrong({ fa: "", en: "" });
     } else {
-      setToast({ fa: "نامزد را بکش و روی شکل نمونه بگذار.", en: "Drag a candidate onto the sample outline." });
+      setToast({ fa: "", en: "" });
       timers.current.push(window.setTimeout(() => setToast(null), 1700));
     }
   }
@@ -274,7 +274,7 @@ export default function Level530({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "60%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -290,8 +290,8 @@ export default function Level530({ lang, solved, onSolved, onMistake, onProgress
               ? "سه نامزد با چرخش جور شدند؛ آینه‌ای را اعلام کردم!"
               : "Three candidates fit by turning; I declared the mirrored one!"
             : fa
-              ? "نامزدها را روی نمونه بکش تا امتحان شوند."
-              : "Drag candidates onto the sample to test them."}
+              ? ""
+              : ""}
         </p>
       </div>
 

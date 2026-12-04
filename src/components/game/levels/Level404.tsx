@@ -349,8 +349,8 @@ export default function Level404({ lang, solved, onSolved, onMistake, onProgress
                 ? "گاوصندوق باز شد!"
                 : "The safe is open!"
               : fa
-                ? "قاب‌های دیوار را بشمار، شمع‌ها را بشمار، بعد رمز را وارد کن!"
-                : "Count the wall frames, count the candles, then enter the code!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

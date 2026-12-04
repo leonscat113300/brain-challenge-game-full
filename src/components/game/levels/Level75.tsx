@@ -77,7 +77,7 @@ const FRAMES: Array<{ members: MemberSpec[]; msg: { fa: string; en: string }; co
   {
     /* four people, but the girl lost her pigtails */
     members: [DAD, MOM, BOY, GIRL_NO_PIGTAILS],
-    msg: { fa: "زیرک‌تر نگاه کن! این قاب با عکس اصلی جور نیست.", en: "Look closer! This frame doesn't match the original photo." },
+    msg: { fa: "", en: "" },
     correct: false,
   },
   {

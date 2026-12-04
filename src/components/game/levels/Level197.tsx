@@ -128,11 +128,6 @@ export default function Level197({ lang, solved, onSolved, onMistake, onProgress
   return (
     <Scene bg="linear-gradient(180deg,#DFF3F1 0%,#CBE6E1 100%)">
       {/* question ribbon */}
-      <div className="absolute left-1/2 -translate-x-1/2" style={{ top: "3.5%" }} aria-hidden>
-        <span className="w-fit rounded-full bg-white px-3 py-1 text-xs font-black text-[#3B2E5A]" style={{ border: "3px solid #3B2E5A", whiteSpace: "nowrap" }}>
-          {fa ? "اول روی هم بچین، بعد ضخیم‌ترین را لمس کن!" : "Stack them first, then tap the thickest!"}
-        </span>
-      </div>
 
       {/* stack pad + stacked books */}
       <div className="absolute" style={{ left: "18%", bottom: "12%", width: "64%" }}>
@@ -166,9 +161,6 @@ export default function Level197({ lang, solved, onSolved, onMistake, onProgress
         </svg>
         {stack.length < 3 && (
           <div className="absolute inset-x-0 text-center" style={{ bottom: "-38%" }} aria-hidden>
-            <span className="rounded-full bg-white/80 px-2 py-0.5 text-[10px] font-black text-[#3B2E5A]" style={{ border: "2px solid #3B2E5A" }}>
-              {fa ? "اینجا روی هم بچین" : "stack here"}
-            </span>
           </div>
         )}
       </div>

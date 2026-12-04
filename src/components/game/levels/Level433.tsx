@@ -357,11 +357,11 @@ export default function Level433({ lang, solved, onSolved, onMistake, onProgress
                 : "Everything is back in its original spot!"
               : placed.length > 0
                 ? fa
-                  ? "آفرین! یکی سر جایش نشست؛ بقیه را هم برگردان."
-                  : "Nice! One is home; put the rest back too."
+                  ? ""
+                  : ""
                 : fa
-                  ? "دزد سه شیء را جابه‌جا کرده؛ به عکس قدیمی نگاه کن و هر شیء را به جای اصلی‌اش بکش."
-                  : "The thief moved three things; check the old photo and drag each one back to its original spot."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

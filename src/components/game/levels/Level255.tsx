@@ -139,8 +139,8 @@ export default function Level255({ lang, solved, onSolved, onMistake, onProgress
               ? "کودک بادکنکش را گرفت!"
               : "The child caught his balloon!"
             : fa
-              ? "بادکنک را بگیر و تا دست‌های کودک پایین بکش."
-              : "Grab the balloon and pull it down to the child's hands."}
+              ? ""
+              : ""}
         </p>
       </div>
 

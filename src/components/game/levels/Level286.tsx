@@ -212,8 +212,8 @@ export default function Level286({ lang, solved, onSolved, onMistake, onProgress
                 ? "نقشه با جهت ماشین هماهنگ است؛ حرکت!"
                 : "The map matches the car's heading; go!"
               : fa
-                ? "نقشه را بچرخان تا فلش آن به سمت راست بیفتد."
-                : "Rotate the map until its arrow points right."}
+                ? ""
+                : ""}
         </p>
       </div>
 

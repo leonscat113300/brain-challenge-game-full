@@ -307,8 +307,8 @@ export default function Level595({ lang, solved, onSolved, onMistake, onProgress
               ? "پاسخ استاد «راز» بود!"
               : "The master's answer: a secret!"
             : fa
-              ? "حباب‌ها را امتحان کن؛ چیزی را پیدا کن که با گفتن از دست می‌رود."
-              : "Test the bubbles; find what vanishes the moment you share it."}
+              ? ""
+              : ""}
         </p>
       </div>
 

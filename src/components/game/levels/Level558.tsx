@@ -278,8 +278,8 @@ export default function Level558({ lang, solved, onSolved, onMistake, onProgress
               ? "حروف ماه از دلِ مهربان، شما و خانه درمی‌آیند!"
               : "M-A-H (moon) hides inside the three wall words!"
             : fa
-              ? "حرف‌ها را بزن و واژهٔ کنار ماه را بساز."
-              : "Tap letters to spell the word beside the moon."}
+              ? ""
+              : ""}
         </p>
       </div>
 

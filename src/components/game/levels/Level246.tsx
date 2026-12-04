@@ -252,11 +252,11 @@ export default function Level246({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]">
           {phase === "sugar-in"
             ? fa
-              ? "حالا قاشق را لمس کن تا هم بزنی!"
-              : "Now tap the spoon to stir!"
+              ? ""
+              : ""
             : fa
-              ? "کدام ماده در آب حل می‌شود؟ شیشه را روی لیوان بکش."
-              : "Which one dissolves? Drag a jar over the glass."}
+              ? ""
+              : ""}
         </p>
       </div>
 

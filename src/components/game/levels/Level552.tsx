@@ -178,8 +178,8 @@ export default function Level552({ lang, solved, onSolved, onMistake, onProgress
               ? "آسیابِ خلاف‌جهت را پیدا کردی؛ چشمِ تیزبینی داری!"
               : "You spotted the counter-rotating pinwheel — sharp eyes!"
             : fa
-              ? "جهتِ چرخش هر آسیاب را زیر نظر بگیر."
-              : "Watch the spin direction of each pinwheel."}
+              ? ""
+              : ""}
         </p>
       </div>
 

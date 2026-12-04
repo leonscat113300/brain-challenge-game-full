@@ -265,7 +265,7 @@ export default function Level554({ lang, solved, onSolved, onMistake, onProgress
           {/* key tray strip */}
           <rect x="58" y="358" width="784" height="88" rx="18" fill="#EFE7F8" stroke="#B39DDB" strokeWidth="4" />
           <text x="450" y="378" fontSize="11" fontWeight="900" fill="#6B5A93" textAnchor="middle">
-            {fa ? "کلیدها را بکش!" : "drag the keys!"}
+            {fa ? "" : ""}
           </text>
         </svg>
       </div>
@@ -345,8 +345,8 @@ export default function Level554({ lang, solved, onSolved, onMistake, onProgress
               ? "هر کلید با نشانه‌اش درِ خودش را باز کرد!"
               : "Every key opened the door with its matching sign!"
             : fa
-              ? "کلید را بکش و نزدیک درِ هم‌نشانه رها کن."
-              : "Drag a key near the door with the matching sign."}
+              ? ""
+              : ""}
         </p>
       </div>
 

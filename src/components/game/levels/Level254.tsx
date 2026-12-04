@@ -112,7 +112,7 @@ export default function Level254({ lang, solved, onSolved, onMistake, onProgress
             {fa ? "مقصد: کتابخانه" : "Destination: Library"}
           </text>
           <text x="142" y="60" textAnchor="middle" fontSize="11" fontWeight="700" fill="#8D6E63">
-            {fa ? "کارت هر تاکسی را مطابق کن" : "match each taxi's route card"}
+            {fa ? "" : ""}
           </text>
         </svg>
       </div>

@@ -349,8 +349,8 @@ export default function Level521({ lang, solved, onSolved, onMistake, onProgress
               ? "هر دو چرخ را روی ۶ گذاشتم و ۳۶ مهر شد؛ ۶ به توان دو برابر ۳۶ است."
               : "I set both wheels to 6 and stamped 36; six squared is 36."
             : fa
-              ? "هر دو چرخ را روی ۶ بگذار، اهرم را بکش و مهر ۳۶ را بزن."
-              : "Set both wheels to 6, pull the crank, then tap the 36 stamp."}
+              ? ""
+              : ""}
         </p>
       </div>
 

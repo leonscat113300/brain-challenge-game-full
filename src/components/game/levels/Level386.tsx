@@ -100,7 +100,7 @@ export default function Level386({ lang, solved, onSolved, onMistake, onProgress
       }
       sfx.whoosh();
       setEggShakeT(Date.now());
-      wrong("ای وای! تخم را داخل لانه رها کن.", "Oops! Drop the egg inside the nest.");
+      wrong("", "");
       return;
     }
     setPhase(1);
@@ -123,7 +123,7 @@ export default function Level386({ lang, solved, onSolved, onMistake, onProgress
       }
       sfx.whoosh();
       setBlanketShakeT(Date.now());
-      wrong("پتو را روی تخمِ داخل لانه بکش!", "Drag the blanket over the egg in the nest!");
+      wrong("", "");
       return;
     }
     winSeq();
@@ -362,11 +362,11 @@ export default function Level386({ lang, solved, onSolved, onMistake, onProgress
               : "The egg is warm and the baby dragon peeks out!"
             : phase === 0
               ? fa
-                ? "تخم روی زمین سرد لرزیده؛ آن را داخل لانه بگذار!"
-                : "The egg is shivering on the cold ground; put it in the nest!"
+                ? ""
+                : ""
               : fa
-                ? "آفرین! حالا پتو را روی تخم بکش تا گرم شود."
-                : "Well done! Now drag the blanket over the egg to warm it."}
+                ? ""
+                : ""}
         </p>
       </div>
 

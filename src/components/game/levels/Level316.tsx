@@ -195,7 +195,7 @@ export default function Level316({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "چرخش متوقف شد!" : "Spin stopped!"
             : stable
               ? ""
-              : fa ? "رانشگر مخالف فلش‌های چرخش را بزن." : "Tap the thruster opposite the spin arrows."}
+              : fa ? "" : ""}
         </p>
       </div>
 

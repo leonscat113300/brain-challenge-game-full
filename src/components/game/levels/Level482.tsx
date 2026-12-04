@@ -308,7 +308,7 @@ export default function Level482({ lang, solved, onSolved, onMistake, onProgress
         className="absolute"
         role="button"
         aria-label={fa ? "سیارهٔ سبز آهسته" : "slow green planet"}
-        onClick={() => tapPlanet({ fa: "سیاره‌ها را نمی‌شود گرفت؛ از نوار کنترل استفاده کن!", en: "You can't grab the planets; use the control bar!" })}
+        onClick={() => tapPlanet({ fa: "", en: "" })}
         style={{
           left: `${pctX(g0x)}%`,
           top: `${pctY(g0y)}%`,
@@ -331,7 +331,7 @@ export default function Level482({ lang, solved, onSolved, onMistake, onProgress
         className="absolute"
         role="button"
         aria-label={fa ? "سیارهٔ صورتی تند" : "fast pink planet"}
-        onClick={() => tapPlanet({ fa: "سیاره‌ها را نمی‌شود گرفت؛ از نوار کنترل استفاده کن!", en: "You can't grab the planets; use the control bar!" })}
+        onClick={() => tapPlanet({ fa: "", en: "" })}
         style={{
           left: `${pctX(p0x)}%`,
           top: `${pctY(p0y)}%`,

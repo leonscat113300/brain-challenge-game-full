@@ -320,11 +320,11 @@ export default function Level408({ lang, solved, onSolved, onMistake, onProgress
               : "The fingerprint on the doorknob is found! 🔍✨"
             : revealed
               ? fa
-                ? "آفرین! حالا روی اثر انگشت بزن تا بررسی‌اش کنی."
-                : "Great! Now tap the fingerprint to examine it."
+                ? ""
+                : ""
               : fa
-                ? "ذره‌بین را روی دستگیرهٔ در ببر تا اثر انگشت پیدا شود!"
-                : "Drag the magnifier onto the doorknob to reveal the fingerprint!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

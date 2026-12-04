@@ -365,11 +365,11 @@ export default function Level411({ lang, solved, onSolved, onMistake, onProgress
               : "Message decoded: it reads 'father'! ✨"
             : placedCount > 0
               ? fa
-                ? "آفرین! بقیهٔ حروف را هم جای درستشان بگذار."
-                : "Great! Place the rest of the letters too."
+                ? ""
+                : ""
               : fa
-                ? "حروف را با کمک کلید رمز در شکاف‌ها بگذار!"
-                : "Use the cipher key to place the letters in the slots!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

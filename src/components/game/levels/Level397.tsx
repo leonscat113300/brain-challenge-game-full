@@ -545,11 +545,11 @@ export default function Level397({ lang, solved, onSolved, onMistake, onProgress
               : "The wand is fixed!"
             : joined
               ? fa
-                ? "حالا کریستال را روی نوک عصا بگذار!"
-                : "Now set the crystal on the wand tip!"
+                ? ""
+                : ""
               : fa
-                ? "دو قطعهٔ عصا را به هم وصل کن و کریستال را در نوکش بگذار!"
-                : "Join the two wand pieces and set the crystal on the tip!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

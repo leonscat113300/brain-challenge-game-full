@@ -224,8 +224,8 @@ export default function Level271({ lang, solved, onSolved, onMistake, onProgress
                   ? "توزیع کامل شد!"
                   : "All delivered!"
                 : fa
-                  ? "هر نامه را به صندوق هم‌شماره‌اش بکش."
-                  : "Drag each letter to the mailbox with the same number."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

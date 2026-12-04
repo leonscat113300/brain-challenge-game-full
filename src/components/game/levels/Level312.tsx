@@ -211,7 +211,7 @@ export default function Level312({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "قفل باز شد و در باز شد!" : "Unlocked and opened!"
             : unlocked
               ? ""
-              : fa ? "دکمه‌ها را با ترتیب رنگی نمایشگر بزن." : "Press the buttons in the display's color order."}
+              : fa ? "" : ""}
         </p>
       </div>
 

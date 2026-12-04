@@ -229,11 +229,11 @@ export default function Level263({ lang, solved, onSolved, onMistake, onProgress
                 : "The package reached the door!"
               : cleared
                 ? fa
-                  ? "حالا بسته را روی در ورودی بگذار."
-                  : "Now place the package on the entrance door."
+                  ? ""
+                  : ""
                 : fa
-                  ? "جعبهٔ مانع را روی جای پیاده‌رو بکش."
-                  : "Drag the blocking crate onto the sidewalk spot."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

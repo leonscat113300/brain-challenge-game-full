@@ -98,7 +98,7 @@ const CMDS: Cmd[] = [
 ];
 
 const EDGE_TOAST = { fa: "ربات به لبهٔ زمین خورد!", en: "The robot bumped the edge!" };
-const EMPTY_TOAST = { fa: "اول چند دستور انتخاب کن!", en: "Pick some commands first!" };
+const EMPTY_TOAST = { fa: "", en: "" };
 
 function RobotArt({ dir, bump }: { dir: number; bump: boolean }) {
   return (
@@ -336,9 +336,6 @@ export default function Level585({ lang, solved, onSolved, onMistake, onProgress
 
       {/* command panel */}
       <div className="absolute flex flex-col" style={{ left: "60%", right: "3.5%", top: "7%", gap: 8, zIndex: 24 }}>
-        <div className="rounded-2xl px-3 py-2 text-[11px] font-black text-center" style={{ background: "rgba(246,233,229,.94)", border: "3px solid #8E3B46", color: "#5E3A1C" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "دستورها را به‌ترتیب انتخاب کن و ربات را به پرچم برسان!" : "Pick commands in order and drive the robot to the flag!"}
-        </div>
         <div className={`grid grid-cols-2 gap-2 ${fa ? "" : ""}`} dir={fa ? "rtl" : "ltr"}>
           {CMDS.map((c) => (
             <button
@@ -421,8 +418,8 @@ export default function Level585({ lang, solved, onSolved, onMistake, onProgress
               ? "ربات کوچک با برنامهٔ تو به خانه رسید!"
               : "The little robot reached home with your program!"
             : fa
-              ? "ربات فقط جهت خودش را می‌شناسد؛ اول بچرخانش، بعد قدم‌به‌قدم جلو ببرش."
-              : "The robot only knows its own direction; turn it first, then step it forward cell by cell."}
+              ? ""
+              : ""}
         </p>
       </div>
 

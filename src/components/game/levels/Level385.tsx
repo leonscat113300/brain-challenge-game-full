@@ -275,7 +275,7 @@ export default function Level385({ lang, solved, onSolved, onMistake, onProgress
         type="button"
         aria-label={fa ? "پری داخل آینه" : "fairy inside the mirror"}
         disabled={!active}
-        onClick={() => wrong("پری را نزن! آینه را بچرخان تا نور ماه به آن برسد.", "Don't tap the fairy! Rotate the mirror so the moonlight reaches it.")}
+        onClick={() => wrong("", "")}
         className="absolute border-none bg-transparent p-0"
         style={{ left: `${pctX(620)}%`, top: `${pctY(226)}%`, width: "13%", minWidth: 86, aspectRatio: "1 / 1.1", transform: "translate(-50%, -50%)", zIndex: 30, cursor: active ? "pointer" : "default" }}
       />
@@ -368,11 +368,11 @@ export default function Level385({ lang, solved, onSolved, onMistake, onProgress
               : "The fairy is free and flying!"
             : near
               ? fa
-                ? "دارد نزدیک می‌شود! کمی دیگر بچرخان…"
-                : "Getting close! Rotate a little more…"
+                ? ""
+                : ""
               : fa
-                ? "آینه را بچرخان تا نور ماه به آن بتابد!"
-                : "Rotate the mirror to catch the moonbeam!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

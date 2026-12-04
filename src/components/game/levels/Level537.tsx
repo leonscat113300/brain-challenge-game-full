@@ -120,7 +120,7 @@ export default function Level537({ lang, solved, onSolved, onMistake, onProgress
     } else {
       wrong({
         fa: "با چرخش، شکل این عدد عوض می‌شود! دوباره وارونه کن و ببین.",
-        en: "This number changes shape when flipped! Rotate and check again.",
+        en: "",
       });
     }
   }
@@ -249,8 +249,8 @@ export default function Level537({ lang, solved, onSolved, onMistake, onProgress
               ? "۸۸ از هر دو طرف، خودش است!"
               : "88 reads 88 from both sides!"
             : fa
-              ? "صفحه را وارونه کن، بعد عدد درست را انتخاب کن."
-              : "Flip the page, then pick the unchanged number."}
+              ? ""
+              : ""}
         </p>
       </div>
 

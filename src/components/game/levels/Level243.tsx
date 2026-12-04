@@ -158,7 +158,7 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
     const line = ptsRef.current;
     if (line.length < 4) {
       failDraw({
-        fa: "خط خیلی کوتاه است؛ از شروع تا خروجی بکش.",
+        fa: "",
         en: "The line is too short; draw from start to exit.",
       });
       return;
@@ -167,7 +167,7 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
     const last = line[line.length - 1];
     if (Math.hypot(last.x - ex.x, last.y - ex.y) > 85) {
       failDraw({
-        fa: "انگشتت را در خانهٔ خروجی (پرچم) رها کن!",
+        fa: "",
         en: "Release your finger inside the exit cell (the flag)!",
       });
       return;
@@ -317,7 +317,7 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
       {/* caption */}
       <div className="absolute" style={{ left: "12%", bottom: "2.5%", width: "76%" }} aria-hidden>
         <p className="text-center text-xs font-black text-[#00695C]">
-          {fa ? "انگشتت را از «شروع» تا پرچمِ «خروجی» بکش؛ به دیوارها نخور!" : "Drag from “start” to the exit flag; do not touch the walls!"}
+          {fa ? "" : ""}
         </p>
       </div>
 

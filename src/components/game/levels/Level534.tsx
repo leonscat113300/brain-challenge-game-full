@@ -231,8 +231,8 @@ export default function Level534({ lang, solved, onSolved, onMistake, onProgress
               ? "امروزِ واقعی، چهارشنبه است!"
               : "The real today is Wednesday!"
             : fa
-              ? "در نوار «هفتهٔ واقعی» روی روز درست بزن."
-              : "Tap the right day on the real-week strip."}
+              ? ""
+              : ""}
         </p>
       </div>
 

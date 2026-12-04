@@ -258,7 +258,7 @@ export default function Level126({ lang, solved, onSolved, onMistake, onProgress
         onPointerUp={handleUp}
         onPointerCancel={handleCancel}
         onContextMenu={(e) => e.preventDefault()}
-        aria-label={lang === "fa" ? "صفحهٔ یخ؛ بکش تا پنگوئن سُر بخورد" : "Ice board; swipe to slide the penguin"}
+        aria-label={lang === "fa" ? "" : ""}
         className="absolute left-1/2 top-[13%] z-10 grid aspect-square w-[78%] -translate-x-1/2 select-none grid-cols-4 grid-rows-4"
         style={{ touchAction: "none" }}
       >

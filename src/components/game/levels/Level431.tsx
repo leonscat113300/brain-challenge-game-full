@@ -266,8 +266,8 @@ export default function Level431({ lang, solved, onSolved, onMistake, onProgress
                   ? "وارونه شد! به شکل میان کوه‌ها نگاه کن."
                   : "Flipped! Look at the shape among the mountains."
                 : fa
-                  ? "نقاشی یک سرنخ پنهان دارد؛ با دکمهٔ چرخش آن را وارونه کن."
-                  : "The painting hides a clue; use the rotate button to flip it!"}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

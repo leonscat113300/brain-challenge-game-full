@@ -273,8 +273,8 @@ export default function Level284({ lang, solved, onSolved, onMistake, onProgress
                 : "Watering..."
             : !connected
               ? fa
-                ? "سر شلنگ را به شیر آب وصل کن."
-                : "Connect the hose end to the tap."
+                ? ""
+                : ""
             : bloomCount < 3
               ? fa
                 ? `نازل را روی گلدان‌ها بکش؛ ${toFa(3 - bloomCount)} گلدان مانده.`

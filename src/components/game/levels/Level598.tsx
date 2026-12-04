@@ -241,8 +241,8 @@ export default function Level598({ lang, solved, onSolved, onMistake, onProgress
               ? "ستاره با ۷ بار قهرمان تکرار بود!"
               : "The star led with 7 appearances!"
             : fa
-              ? "یک نماد را انتخاب کن تا همهٔ نمونه‌هایش روی تخته شمارش شوند."
-              : "Pick a symbol to light up and count every copy on the board."}
+              ? ""
+              : ""}
         </p>
       </div>
 

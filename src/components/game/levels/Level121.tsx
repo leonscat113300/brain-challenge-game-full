@@ -309,11 +309,11 @@ export default function Level121({ lang, solved, onSolved, onMistake, onProgress
         onPointerCancel={release}
         onPointerLeave={release}
         onContextMenu={(e) => e.preventDefault()}
-        aria-label={lang === "fa" ? "نگه دار تا آب بریزد" : "hold to pour"}
+        aria-label={lang === "fa" ? "" : ""}
         className="absolute bottom-[4%] left-1/2 aspect-square w-[30%] -translate-x-1/2 select-none rounded-full border-[5px] border-[#3B2E5A] bg-[#FF6B81] text-lg font-extrabold text-white shadow-[0_6px_0_rgba(59,46,90,0.35)] transition-transform active:translate-y-1"
         style={{ touchAction: "none" }}
       >
-        {lang === "fa" ? "نگه دار!" : "Hold!"}
+        {lang === "fa" ? "" : ""}
       </button>
     </Scene>
   );

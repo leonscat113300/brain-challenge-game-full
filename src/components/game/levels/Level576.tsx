@@ -261,10 +261,10 @@ export default function Level576({ lang, solved, onSolved, onMistake, onProgress
   const coinFy = CRATE_Y - 78 - TRAY.y;
   const chipText = identify
     ? fa
-      ? "حالا جعبهٔ طلا را لمس کن"
-      : "Now tap the gold box"
+      ? ""
+      : ""
     : fa
-      ? "همهٔ برچسب‌ها اشتباه‌اند؛ فقط یک برداشت داری. جعبهٔ طلا را پیدا کن"
+      ? ""
       : "All labels are wrong; you may draw only once. Find the gold box";
 
   return (
@@ -539,8 +539,8 @@ export default function Level576({ lang, solved, onSolved, onMistake, onProgress
               : "One draw, three truths — fully deduced!"
             : reveal
               ? fa
-                ? "حالا جعبهٔ طلا را لمس کن."
-                : "Now tap the gold box."
+                ? ""
+                : ""
               : fa
                 ? "از یکی از جعبه‌ها برداشت کن."
                 : "Draw one object from one of the crates."}

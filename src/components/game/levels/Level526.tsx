@@ -290,8 +290,8 @@ export default function Level526({ lang, solved, onSolved, onMistake, onProgress
               ? "با یک خط، مساوی شد نابرابر؛ حالا جمله درست است!"
               : "One stroke turned equals into not-equals; the statement is true now!"
             : fa
-              ? "کبریت یدکی را روی علامت مساوی بگذار."
-              : "Drop the spare match on the equals sign."}
+              ? ""
+              : ""}
         </p>
       </div>
 

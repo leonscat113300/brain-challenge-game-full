@@ -396,7 +396,7 @@ export default function Level372({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "همهٔ ستاره‌ها جمع شد!" : "All stars gathered!"
             : collected === 0
-              ? fa ? "عصای جادویی را بگیر و ستاره‌ها را تا صندوق هدایت کن!" : "Grab the magic wand and herd the stars into the chest!"
+              ? fa ? "" : ""
               : fa ? "عالی! بقیهٔ ستاره‌ها را هم به صندوق برسان." : "Great! Bring the rest of the stars to the chest."}
         </p>
       </div>

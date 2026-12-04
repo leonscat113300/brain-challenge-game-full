@@ -79,7 +79,7 @@ export default function Level145({ lang, solved, onSolved, onMistake, onProgress
     drawing.current = false;
     setFailed(true);
     sfx.fail();
-    onMistake({ fa: "خط به مانع خورد! دورش بزن.", en: "Your line hit an obstacle; go around it!" });
+    onMistake({ fa: "", en: "" });
   };
 
   const onDown = (e: React.PointerEvent) => {

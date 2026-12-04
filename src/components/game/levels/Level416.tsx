@@ -375,8 +375,8 @@ export default function Level416({ lang, solved, onSolved, onMistake, onProgress
                 : "The hatch is open and light pours out!"
             : placed && printCount >= PRINTS.length
               ? fa
-                ? "رد کفش‌ها تا دریچهٔ سقف می‌رود! روی دریچه ضربه بزن"
-                : "The prints lead to the roof hatch! Tap the hatch"
+                ? ""
+                : ""
             : placed
               ? fa
                 ? "نردبان وصل شد! رد کفش‌ها پیدا می‌شوند…"

@@ -234,8 +234,8 @@ export default function Level527({ lang, solved, onSolved, onMistake, onProgress
               ? "۶ مثلث شمردم؛ واگن با ۶ توکن حرکت کرد!"
               : "I counted 6 triangles; the wagon left with 6 tokens!"
             : fa
-              ? "توکن‌ها را در واگن بگذار و اهرم را بکش."
-              : "Load tokens into the wagon, then pull the lever."}
+              ? ""
+              : ""}
         </p>
       </div>
 

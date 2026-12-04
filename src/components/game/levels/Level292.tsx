@@ -226,11 +226,11 @@ export default function Level292({ lang, solved, onSolved, onMistake, onProgress
                 : "The grate is open!"
               : taps === 0
                 ? fa
-                  ? "دریچهٔ فاضلاب را پیدا کن و سه بار رویش بزن."
-                  : "Find the sewer grate and tap it three times."
+                  ? ""
+                  : ""
                 : fa
-                  ? "دوباره بزن!"
-                  : "Keep tapping!"}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

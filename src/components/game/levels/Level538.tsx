@@ -276,8 +276,8 @@ export default function Level538({ lang, solved, onSolved, onMistake, onProgress
               ? "هر نفر سه نفر را می‌بیند و خودش هم هست؛ فقط ۴ نفر!"
               : "Each sees three, plus themselves — exactly 4!"
             : fa
-              ? "چراغ‌قوه را بکش و هر چهار گوشه را روشن کن."
-              : "Drag the beam and light all four corners."}
+              ? ""
+              : ""}
         </p>
       </div>
 

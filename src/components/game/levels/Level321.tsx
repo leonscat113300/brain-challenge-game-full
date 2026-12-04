@@ -254,7 +254,7 @@ export default function Level321({ lang, solved, onSolved, onMistake, onProgress
               ? fa ? "در حال کشیدن به سفینه..." : "Reeling in..."
               : clipped
                 ? ""
-                : fa ? "قلاب را بکش و به حلقهٔ لباس موجود برسان." : "Drag the hook to the ring on the alien's suit."}
+                : fa ? "" : ""}
         </p>
       </div>
 

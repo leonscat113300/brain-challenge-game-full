@@ -111,7 +111,7 @@ export default function Level438({ lang, solved, onSolved, onMistake, onProgress
       setPhotoStage("dark");
       setEjectKey((k) => k + 1);
       wrong({
-        fa: "تاریک است! فلاش را روشن کن.",
+        fa: "",
         en: "Too dark! Turn on the flash.",
       });
       return;
@@ -271,7 +271,7 @@ export default function Level438({ lang, solved, onSolved, onMistake, onProgress
       {flashBlink && <div className="pointer-events-none absolute inset-0 z-40" style={{ background: "#FFFDF2", animation: "l438-flash .25s ease-out both" }} aria-hidden />}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "26%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -288,11 +288,11 @@ export default function Level438({ lang, solved, onSolved, onMistake, onProgress
               : "The clue came out of the darkness! 🔍"
             : flashOn
               ? fa
-                ? "فلاش روشن شد! حالا دکمهٔ شاتر را بزن."
-                : "Flash is on! Now press the shutter."
+                ? ""
+                : ""
               : fa
-                ? "اتاق تاریک است؛ اول فلاش را روشن کن، بعد عکس بگیر."
-                : "The room is dark; turn the flash on first, then take the photo."}
+                ? ""
+                : ""}
         </p>
       </div>
 

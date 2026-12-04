@@ -221,7 +221,7 @@ export default function Level510({ lang, solved, onSolved, onMistake, onProgress
       if (winRef.current || idleShownRef.current) return;
       idleShownRef.current = true;
       sfx.pop();
-      setToast({ fa: "خاطره‌ات را ورق بزن: چه چیزی شکلش عوض شده؟", en: "Flip through your memory: which thing changed shape?" });
+      setToast({ fa: "", en: "" });
       timers.current.push(window.setTimeout(() => setToast(null), 2000));
     }, 12000);
     timers.current.push(id);

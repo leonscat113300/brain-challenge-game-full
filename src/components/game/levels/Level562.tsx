@@ -509,8 +509,8 @@ export default function Level562({ lang, solved, onSolved, onMistake, onProgress
               ? "هر قطعه در سوراخِ هم‌اندازهٔ خود نشست؛ دروازهٔ آخر باز شد!"
               : "Every piece clicked into its matching socket — the last gate is open!"
             : fa
-              ? "سه قطعه را پیدا کن و به ترتیب اندازه در دروازه بچین."
-              : "Find the three pieces and set them by size in the gate."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -211,15 +211,6 @@ export default function Level231({ lang, solved, onSolved, onMistake, onProgress
       <Battery id="b2" lang={lang} left="66%" flipped={flipped.b2} placed={!!placed.b2} disabled={solved || done} hintOn={hintPulse > 0 && !solved} slotLRef={slotLRef} slotRRef={slotRRef} onFlip={handleFlip} onDrop={handleDrop} />
 
       {/* flip hint chip */}
-      {!done && (
-        <span
-          className="absolute rounded-full bg-white px-2.5 py-0.5 text-[10px] font-black text-[#3B2E5A]"
-          style={{ border: "2.5px solid #3B2E5A", left: "13%", bottom: "1%", whiteSpace: "nowrap" }}
-          aria-hidden
-        >
-          {fa ? "لمس = چرخش" : "tap = flip"}
-        </span>
-      )}
 
       {/* celebration */}
       {done && (

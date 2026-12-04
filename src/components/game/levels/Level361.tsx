@@ -387,10 +387,10 @@ export default function Level361({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "ستارهٔ جادویی روشن شد!" : "The magic star shines again!"
             : ready
-              ? fa ? "سه قطعه نور کنار ستاره‌اند؛ حالا روی ستاره بزن!" : "Three shards orbit the star; now tap the star!"
+              ? fa ? "" : ""
               : collected > 0
                 ? fa ? `${collected} قطعه از سه قطعه پیدا شد؛ بقیه را پیدا کن!` : `${collected} of 3 shards found; keep searching!`
-                : fa ? "ستاره جادویی خاموش شده است؛ سه قطعه نور را در باغ پیدا کن." : "The magic star went dark; find three light shards in the garden."}
+                : fa ? "" : ""}
         </p>
       </div>
 

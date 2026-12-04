@@ -268,7 +268,7 @@ export default function Level353({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
           {done
             ? fa ? "قفل با رمز جادویی باز شد!" : "The magic code opened the lock!"
-            : fa ? "به ترتیب نمادهای روی کتاب جادو نگاه کن و هر صفحهٔ گردان را بزن." : "Look at the symbol order on the magic book and tap each dial."}
+            : fa ? "" : ""}
         </p>
       </div>
 

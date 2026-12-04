@@ -317,8 +317,8 @@ export default function Level371({ lang, solved, onSolved, onMistake, onProgress
             : dragonOut
               ? fa ? "اژدهای کوچک دنبال رد می‌آید..." : "The baby dragon is following the trail home..."
               : step === 0
-                ? fa ? "اژدهای کوچک گم شده است؛ رد شعله‌ها را از کنار غار دنبال کن!" : "The baby dragon is lost; follow the flame trail from the cave!"
-                : fa ? "آفرین! شعلهٔ بعدی را در رد پیدا کن." : "Well done! Find the next flame on the trail."}
+                ? fa ? "" : ""
+                : fa ? "" : ""}
         </p>
       </div>
 

@@ -198,11 +198,11 @@ export default function Level261({ lang, solved, onSolved, onMistake, onProgress
               : "The park is glowing — nights are lovely too!"
             : connected
               ? fa
-                ? "حالا کلید اصلی را لمس کن."
-                : "Now tap the main switch."
+                ? ""
+                : ""
               : fa
-                ? "دوشاخهٔ سیم را به پریز چراغ بکش."
-                : "Drag the wire plug to the lamp's socket."}
+                ? ""
+                : ""}
         </p>
       </div>
 

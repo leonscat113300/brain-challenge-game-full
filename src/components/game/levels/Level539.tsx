@@ -178,7 +178,7 @@ export default function Level539({ lang, solved, onSolved, onMistake, onProgress
       {!frozen && !fall && (
         <button
           type="button"
-          onClick={() => wrong({ fa: "لیوان را لمس نکن! میز را کج کن.", en: "Don't touch the glass! Tilt the table instead." })}
+          onClick={() => wrong({ fa: "", en: "" })}
           aria-label={fa ? "لیوان آب" : "glass of water"}
           className="absolute border-0 bg-transparent p-0"
           style={{ left: `${pctX(gsx)}%`, top: `${pctY(gsy)}%`, width: 44, height: 44, transform: "translate(-50%, -100%)", zIndex: 24, cursor: "not-allowed" }}
@@ -219,14 +219,9 @@ export default function Level539({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* question chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: "5.5%", margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-4 py-1.5 text-xs font-black" style={{ background: "#FFF8E1", border: "3px solid #1B5E20", color: "#1B5E20" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "آب را بدون لمس لیوان، از لیوان بیرون بیاور!" : "Spill the water without touching the glass!"}
-        </span>
-      </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "20%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -242,8 +237,8 @@ export default function Level539({ lang, solved, onSolved, onMistake, onProgress
               ? "میز را کج کردم؛ لیوان سر خورد و آب ریخت!"
               : "I tilted the table; the glass slid off and spilled!"
             : fa
-              ? "دستگیرهٔ زیر میز را بگیر و به پایین بکش."
-              : "Grab the handle under the table and pull down."}
+              ? ""
+              : ""}
         </p>
       </div>
 

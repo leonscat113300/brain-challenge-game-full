@@ -159,8 +159,8 @@ export default function Level283({ lang, solved, onSolved, onMistake, onProgress
                 ? "حسگر آزاد شد؛ چراغ دارد خاموش می‌شود..."
                 : "The sensor is free; the lamp is switching off..."
               : fa
-                ? "پوشش روی حسگر را بکش و کنار بگذار."
-                : "Drag the cover off the sensor and set it aside."}
+                ? ""
+                : ""}
         </p>
       </div>
 

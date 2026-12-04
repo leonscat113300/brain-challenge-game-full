@@ -312,15 +312,15 @@ export default function Level405({ lang, solved, onSolved, onMistake, onProgress
               : "The secret note is read!"
             : revealed
               ? fa
-                ? "نوشتهٔ مخفی پیدا شد! رویش ضربه بزن"
-                : "The hidden word appeared! Tap it"
+                ? ""
+                : ""
               : snapped
                 ? fa
                   ? "گرما دارد کارش را می‌کند…"
                   : "The warmth is working…"
                 : fa
-                  ? "کاغذ را بگیر و جلوی چراغِ روشن ببر تا نوشتهٔ مخفی پدیدار شود"
-                  : "Grab the paper and hold it near the lit lamp to reveal the secret note"}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

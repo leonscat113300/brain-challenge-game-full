@@ -35,8 +35,8 @@ const HANDS = [
   { angle: 61, len: 122, w: 5, color: "#26A69A", dark: "#00796B", tip: { x: 557, y: 169 }, fa: "عقربهٔ ثانیه", en: "second hand" },
 ];
 const STAGE_MSGS: Array<{ fa: string; en: string }> = [
-  { fa: "اول باید عقربهٔ ساعت را بچرخانی!", en: "Spin the hour hand first!" },
-  { fa: "حالا نوبت عقربهٔ دقیقه است!", en: "Now the minute hand is next!" },
+  { fa: "", en: "" },
+  { fa: "", en: "" },
   { fa: "آخرین عقربه، عقربهٔ ثانیه است!", en: "The second hand is the last one!" },
 ];
 const TICKS = Array.from({ length: 12 }, (_, k) => {
@@ -250,15 +250,15 @@ export default function Level395({ lang, solved, onSolved, onMistake, onProgress
               : "Time flows again!"
             : stage === 1
               ? fa
-                ? "آفرین! حالا عقربهٔ دقیقه را بچرخان."
-                : "Great! Now spin the minute hand."
+                ? ""
+                : ""
               : stage === 2
                 ? fa
                   ? "عالی! آخرین عقربه: ثانیه."
                   : "Nice! Last one: the second hand."
                 : fa
-                  ? "عقربه‌ها را به ترتیب ساعت، دقیقه و ثانیه بچرخان!"
-                  : "Spin the hands in order: hour, minute, then second!"}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

@@ -176,11 +176,11 @@ export default function Level257({ lang, solved, onSolved, onMistake, onProgress
               : "The shop is open — the shopkeeper is happy!"
             : unlocked
               ? fa
-                ? "حالا دستگیره را بگیر و کرکره را بالا بکش."
-                : "Now grab the handle and drag the shutter up."
+                ? ""
+                : ""
               : fa
-                ? "اول قفل پایین کرکره را باز کن."
-                : "First unlock the padlock at the bottom."}
+                ? ""
+                : ""}
         </p>
       </div>
 

@@ -480,11 +480,11 @@ export default function Level396({ lang, solved, onSolved, onMistake, onProgress
                 : "The fairy is crossing the lit path!"
               : filledCount > 0
                 ? fa
-                  ? "آفرین! بقیهٔ کرم‌های شب‌تاب را هم بگذار."
-                  : "Great! Place the rest of the fireflies too."
+                  ? ""
+                  : ""
                 : fa
-                  ? "کرم‌های شب‌تاب را روی دایره‌های مسیر بگذار تا پری از تاریکی عبور کند!"
-                  : "Put the fireflies on the path circles so the fairy can cross the darkness!"}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

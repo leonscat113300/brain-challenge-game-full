@@ -148,7 +148,7 @@ export default function Level304({ lang, solved, onSolved, onMistake, onProgress
               ? ""
               : zoomed
                 ? fa ? "پشت سیاره را ببین!" : "Look behind the planet!"
-                : fa ? "ذره‌بین را بزن تا صحنه بزرگ شود." : "Tap the magnifier to zoom the scene."}
+                : fa ? "" : ""}
         </p>
       </div>
 

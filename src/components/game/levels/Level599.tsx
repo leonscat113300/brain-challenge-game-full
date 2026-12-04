@@ -397,8 +397,8 @@ export default function Level599({ lang, solved, onSolved, onMistake, onProgress
               ? "چهار یادگار جهان‌ها روی محراب نشستند!"
               : "All four relics now rest on the altar!"
             : fa
-              ? "یادگارها را بکش و روی سیلوئت هم‌شکل رها کن؛ جنگل، کلید، کریستال و مغز."
-              : "Drag each relic onto its matching silhouette: tree, key, crystal and brain."}
+              ? ""
+              : ""}
         </p>
       </div>
 

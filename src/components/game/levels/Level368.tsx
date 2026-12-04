@@ -326,12 +326,12 @@ export default function Level368({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "میوهٔ طلایی پیدا شد! ✨🍎" : "The golden fruit is found! ✨🍎"
             : revealed === 0
-              ? fa ? "برگ‌های درخت را کنار بزن تا میوهٔ طلایی دیده شود!" : "Brush the leaves aside to reveal the fruits!"
+              ? fa ? "" : ""
               : revealed === 1
-                ? fa ? "یک میوه نمایان شد! برگ‌های باقی‌مانده را هم کنار بزن." : "One fruit revealed! Brush the rest of the leaves too."
+                ? fa ? "" : ""
                 : revealed === 2
                   ? fa ? "فقط یک خوشهٔ برگ مانده است!" : "Only one leaf cluster is left!"
-                  : fa ? "حالا فقط میوهٔ درخشانِ طلایی را انتخاب کن!" : "Now pick only the shimmering golden fruit!"}
+                  : fa ? "" : ""}
         </p>
       </div>
 

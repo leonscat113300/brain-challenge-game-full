@@ -277,8 +277,8 @@ export default function Level342({ lang, solved, onSolved, onMistake, onProgress
             : passed
               ? fa ? "رسید به آن‌طرف!" : "Made it across!"
               : slim
-                ? fa ? "ربات باریک شد؛ حالا او را از شکاف عبور بده." : "The robot is slim; now slide it through the gap."
-                : fa ? "نوک دست‌ها و آنتن را بگیر و به بدنش بچسبان." : "Grab the arm tips and the antenna; tuck them in."}
+                ? fa ? "" : ""
+                : fa ? "" : ""}
         </p>
       </div>
 

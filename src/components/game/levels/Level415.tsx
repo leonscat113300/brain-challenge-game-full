@@ -440,7 +440,7 @@ export default function Level415({ lang, solved, onSolved, onMistake, onProgress
           role="status"
         >
           <span className="text-xs font-black text-[#5D4037]" dir={fa ? "rtl" : "ltr"}>
-            {fa ? "دسته‌گل را بکش!" : "Drag the bouquet!"}
+            {fa ? "" : ""}
           </span>
         </div>
       )}
@@ -462,8 +462,8 @@ export default function Level415({ lang, solved, onSolved, onMistake, onProgress
                 : "The key flies to the lock…"
               : revealed
                 ? fa
-                  ? "کلید طلایی زیر گلدان بود! رویش ضربه بزن"
-                  : "The golden key was under the vase! Tap it"
+                  ? ""
+                  : ""
                 : fa
                   ? "کلید اتاق مخفی گم شده! شاید زیر دسته‌گل روی میز باشد…"
                   : "The secret room's key is missing! Maybe under the bouquet on the table…"}

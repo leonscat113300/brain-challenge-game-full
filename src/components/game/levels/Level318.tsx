@@ -239,7 +239,7 @@ export default function Level318({ lang, solved, onSolved, onMistake, onProgress
               ? ""
               : checked === "wrong"
                 ? ""
-                : fa ? "هر نوع را بشمار و به ترتیب ستاره، سیاره، ماه وارد کن." : "Count each kind and enter star, planet, moon order."}
+                : fa ? "" : ""}
         </p>
       </div>
 

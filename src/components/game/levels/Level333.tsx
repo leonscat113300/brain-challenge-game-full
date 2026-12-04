@@ -187,7 +187,7 @@ export default function Level333({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "پیام کامل شد و به کهکشان فرستاده شد!" : "The message is complete and beamed across the galaxy!"
             : filled
               ? fa ? "در حال ارسال…" : "Transmitting…"
-              : fa ? "نماد گمشدهٔ الگو را از گزینه‌ها انتخاب کن." : "Pick the missing pattern glyph from the options."}
+              : fa ? "" : ""}
         </p>
       </div>
 

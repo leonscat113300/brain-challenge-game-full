@@ -238,7 +238,7 @@ export default function Level327({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DCCE]">
           {done
             ? fa ? "موجود فضایی صدای زمین را شنید!" : "The alien hears Earth now!"
-            : fa ? "دوشاخه‌ها را به مترجم و بلندگو بزن؛ گوی بنفش تله است!" : "Plug both ends: translator + speaker; the purple orb is a trap!"}
+            : fa ? "" : ""}
         </p>
       </div>
 

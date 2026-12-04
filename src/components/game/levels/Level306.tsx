@@ -176,8 +176,8 @@ export default function Level306({ lang, solved, onSolved, onMistake, onProgress
               : cleared.every(Boolean)
                 ? ""
                 : cleared.some(Boolean)
-                  ? fa ? "سنگ باقی‌مانده را هم کنار بزن!" : "Clear the remaining rock too!"
-                  : fa ? "سنگ‌ها را از مسیر سفینه بیرون بکش." : "Drag the rocks away from the ship's lane."}
+                  ? fa ? "" : ""
+                  : fa ? "" : ""}
         </p>
       </div>
 

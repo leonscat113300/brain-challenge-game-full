@@ -381,11 +381,11 @@ export default function Level418({ lang, solved, onSolved, onMistake, onProgress
               : "The MIDNIGHT note is read!"
             : revealed
               ? fa
-                ? "نوشتهٔ پنهان پیدا شد! روی آن ضربه بزن"
-                : "The hidden word appeared! Tap it!"
+                ? ""
+                : ""
               : fa
-                ? "چراغ مطالعه را بگیر و آرام روی همهٔ کاغذ حرکت بده تا نوشتهٔ پنهان گرم شود"
-                : "Grab the desk lamp and sweep it slowly across the whole paper to warm the hidden writing"}
+                ? ""
+                : ""}
         </p>
       </div>
 

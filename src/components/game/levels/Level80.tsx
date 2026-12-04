@@ -128,7 +128,7 @@ const SLOTS: Slot[] = [
       </div>
     ),
     correct: false,
-    msg: { fa: "بند یکی از این کفش‌ها پاره شده؛ اول باید درستش کرد!", en: "One of these sneakers has a torn lace; it needs fixing first!" },
+    msg: { fa: "", en: "" },
   },
 ];
 

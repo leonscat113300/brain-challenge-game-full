@@ -386,8 +386,8 @@ export default function Level568({ lang, solved, onSolved, onMistake, onProgress
               ? "شش ضرب در شش می‌شود سی‌وشش! مربع‌ها کامل شدند."
               : "Six by six makes 36 — the squares are complete!"
             : fa
-              ? "به نقطه‌های هر لوح نگاه کن و مربع بعدی را بنویس."
-              : "Look at the dots on each tablet and type the next square."}
+              ? ""
+              : ""}
         </p>
       </div>
 

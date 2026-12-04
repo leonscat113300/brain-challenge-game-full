@@ -284,7 +284,7 @@ export default function Level490({ lang, solved, onSolved, onMistake, onProgress
           if (bowlElRef.current) bowlElRef.current.style.transition = "";
         }, 340),
       );
-      if (d.moved) wrong({ fa: "کاسه را زیر تپهٔ شن بگذار!", en: "Set the bowl under the sand pile!" });
+      if (d.moved) wrong({ fa: "", en: "" });
     }
   }
 
@@ -306,7 +306,7 @@ export default function Level490({ lang, solved, onSolved, onMistake, onProgress
     while (delta < -Math.PI) delta += 2 * Math.PI;
     d.last = a;
     if (!placedRef.current) {
-      wrong({ fa: "اول کاسه را زیر شن‌ها بگذار!", en: "First place the bowl under the sand!" });
+      wrong({ fa: "", en: "" });
       return;
     }
     if (winRef.current || bowlCountRef.current >= GRAIN_TOTAL) return;
@@ -329,7 +329,7 @@ export default function Level490({ lang, solved, onSolved, onMistake, onProgress
 
   function tapGrain() {
     if (solved || celebrate || winRef.current) return;
-    wrong({ fa: "شن‌ها را با جاروی چرخان جمع کن!", en: "Collect the grains with the rotating sweeper!" });
+    wrong({ fa: "", en: "" });
   }
 
   const frozen = solved || celebrate;
@@ -562,7 +562,7 @@ export default function Level490({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "8%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}

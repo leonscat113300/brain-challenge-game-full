@@ -305,11 +305,11 @@ export default function Level390({ lang, solved, onSolved, onMistake, onProgress
               : "The treasure is open!"
             : step > 0 && !lidOpen
               ? fa
-                ? "آفرین! نماد بعدی را از روی نقاشی بزن."
-                : "Well done! Tap the next symbol from the mural."
+                ? ""
+                : ""
               : fa
-                ? "صندوق گنج باز نمی‌شود؛ نمادهای نقاشی دیوار را به ترتیب روی قفل بزن!"
-                : "The treasure chest won't open; tap the mural's symbols on the lock in order!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

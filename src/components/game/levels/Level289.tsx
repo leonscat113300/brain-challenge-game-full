@@ -281,11 +281,11 @@ export default function Level289({ lang, solved, onSolved, onMistake, onProgress
                 : "The owner is calling!"
             : bushAside
               ? fa
-                ? "قلاده را بکش و به دست صاحب بده."
-                : "Drag the leash to the owner's hand."
+                ? ""
+                : ""
               : fa
-                ? "درختچه را کنار بکش؛ چیزی زیرش پنهان است."
-                : "Drag the bush aside; something hides underneath."}
+                ? ""
+                : ""}
         </p>
       </div>
 

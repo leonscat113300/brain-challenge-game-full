@@ -227,7 +227,7 @@ export default function Level473({ lang, solved, onSolved, onMistake, onProgress
   function tapShip() {
     if (solved || winRef.current) return;
     if (placed.filter(Boolean).length < 3) {
-      wrong({ fa: "راه هنوز بسته است؛ شهاب‌سنگ‌ها را جابه‌جا کن!", en: "The path is still blocked; move the meteors!" });
+      wrong({ fa: "", en: "" });
     }
   }
 

@@ -267,7 +267,7 @@ export default function Level250({ lang, solved, onSolved, onMistake, onProgress
         <svg viewBox="0 0 260 60" className="block w-full">
           <rect x="0" y="4" width="260" height="48" rx="14" fill="#BCAAA4" stroke="#3B2E5A" strokeWidth="4.5" />
           <text x="130" y="34" textAnchor="middle" fontSize="14" fontWeight="900" fill="#5D4037">
-            {fa ? "قطعه‌ها را جا بزن" : "fit the pieces"}
+            {fa ? "" : ""}
           </text>
         </svg>
       </div>
@@ -295,15 +295,15 @@ export default function Level250({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#456]">
           {allIn && !running && !done
             ? fa
-              ? "همهٔ قطعه‌ها جا افتاد؛ حالا اهرم را بکش!"
-              : "All pieces seated; now pull the lever!"
+              ? ""
+              : ""
             : running || done
               ? fa
                 ? "ماشین روشن شد!"
                 : "The machine is alive!"
               : fa
-                ? "هر قطعه را در خانهٔ هم‌شکل خودش بگذار."
-                : "Place each piece into its matching socket."}
+                ? ""
+                : ""}
         </p>
       </div>
 

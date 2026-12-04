@@ -114,7 +114,7 @@ export default function Level565({ lang, solved, onSolved, onMistake, onProgress
       timers.current.push(window.setTimeout(() => setSideMsg(false), 1900));
       timers.current.push(
         window.setTimeout(() => {
-          wrong({ fa: "شمع کنار را خاموش کنی فقط یکی روشن می‌ماند!", en: "Blow out a side candle and only one stays lit!" });
+          wrong({ fa: "", en: "" });
         }, 950)
       );
     }
@@ -298,7 +298,7 @@ export default function Level565({ lang, solved, onSolved, onMistake, onProgress
         ))}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "60%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -314,8 +314,8 @@ export default function Level565({ lang, solved, onSolved, onMistake, onProgress
               ? "همین! شمعِ وسط که خاموش شود، دو شمع کناری روشن می‌مانند."
               : "Exactly! Blow out the middle one and the two sides stay lit."
             : fa
-              ? "یک شمع را لمس کن تا خاموش شود؛ دو شمع باید روشن بمانند."
-              : "Tap a candle to blow it out; two candles must stay lit."}
+              ? ""
+              : ""}
         </p>
       </div>
 

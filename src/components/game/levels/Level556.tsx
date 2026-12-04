@@ -358,8 +358,8 @@ export default function Level556({ lang, solved, onSolved, onMistake, onProgress
                   ? "یک لحظه چشم بردار…"
                   : "Eyes closed for a moment…"
                 : fa
-                  ? "دو شیء جابه‌جاشده را لمس کن!"
-                  : "Tap the two swapped objects!"}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

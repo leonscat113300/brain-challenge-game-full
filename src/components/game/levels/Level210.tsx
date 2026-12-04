@@ -196,13 +196,6 @@ export default function Level210({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* measurement tip */}
-      {measured === 0 && !done && (
-        <div className="absolute" style={{ left: "12%", bottom: "12%" }} aria-hidden>
-          <span className="rounded-full bg-white px-3 py-1.5 text-[11px] font-black text-[#3B2E5A]" style={{ border: "2.5px solid #3B2E5A", whiteSpace: "nowrap" }}>
-            {fa ? "دماسنج را کنار لامپ‌ها ببر!" : "measure with the thermometer!"}
-          </span>
-        </div>
-      )}
 
       {/* celebration */}
       {done && (

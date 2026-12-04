@@ -244,8 +244,8 @@ export default function Level99({ lang, solved, onSolved, onMistake, onProgress,
       <div className="pointer-events-none absolute left-1/2 top-[4%] w-[86%] -translate-x-1/2 text-center text-sm font-bold text-[#3B2E5A] opacity-75">
         {lang === "fa"
           ? filled.every(Boolean)
-            ? "سطح آب‌ها را ببین؛ کدام پایین می‌آید؟"
-            : "قوری را روی هر سه ظرف ببر و آب بریز!"
+            ? ""
+            : ""
           : filled.every(Boolean)
             ? "Watch the levels; which one goes down?"
             : "Pour water into all three containers!"}

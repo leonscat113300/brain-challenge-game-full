@@ -253,8 +253,8 @@ export default function Level259({ lang, solved, onSolved, onMistake, onProgress
                 ? `دستگیره را نگه دار؛ پمپ ${STROKES_NEEDED} بار!`
                 : `Hold the handle — pump ${STROKES_NEEDED} strokes!`
               : fa
-                ? "نوک سیم پمپ را به سوخت لاستیک بکش."
-                : "Drag the pump nozzle onto the tire valve."}
+                ? ""
+                : ""}
         </p>
       </div>
 

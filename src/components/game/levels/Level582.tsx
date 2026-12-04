@@ -330,13 +330,6 @@ export default function Level582({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* riddle chip */}
-      {!celebrate && (
-        <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: "2.8%", margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-          <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #E0A62B", color: "#6d5200" }} dir={fa ? "rtl" : "ltr"}>
-            {fa ? "جفت‌های روبه‌روی هم را پیدا کن؛ مجموع هر جفت ۱۳ است" : "Find the opposite pairs; each pair sums to 13"}
-          </span>
-        </div>
-      )}
 
       {/* live pairs counter chip */}
       <div className="pointer-events-none absolute" style={{ right: "3.2%", top: "9%", zIndex: 16, whiteSpace: "nowrap" }} role="status">
@@ -408,8 +401,8 @@ export default function Level582({ lang, solved, onSolved, onMistake, onProgress
               ? "۱۲ با ۱، ۱۱ با ۲… روبه‌روی هم نشستند و ۱۳ شدند."
               : "12 with 1, 11 with 2… opposite pairs that make 13."
             : fa
-              ? "دو عدد را انتخاب کن؛ مجموعشان باید ۱۳ باشد."
-              : "Pick two numbers; their sum must be 13."}
+              ? ""
+              : ""}
         </p>
       </div>
 

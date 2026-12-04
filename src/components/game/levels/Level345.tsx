@@ -204,7 +204,7 @@ export default function Level345({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "ایستگاه فضایی به زمین متصل شد!" : "The space station is connected to Earth!"
             : linked
               ? fa ? "انرژی در حال عبور است..." : "Energy is flowing..."
-              : fa ? "روی حلقه‌ها بزن تا قفل‌ها روبه‌روی هم قرار بگیرند." : "Tap the rings so the locks face each other."}
+              : fa ? "" : ""}
         </p>
       </div>
 

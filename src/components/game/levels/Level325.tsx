@@ -117,7 +117,7 @@ export default function Level325({ lang, solved, onSolved, onMistake, onProgress
       }
     }
     if (Math.hypot(ux - 668, uy - 202) < 22) {
-      shake("earth", { fa: "این خشکی است؛ آب‌ها را لمس کن!", en: "That's land; touch the water!" });
+      shake("earth", { fa: "", en: "" });
     }
   };
 
@@ -223,8 +223,8 @@ export default function Level325({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "اقیانوس‌های زمین پیدا شدند!" : "Earth's oceans found!"
             : stage === 1
-              ? fa ? "سیارهٔ آبی با خشکی سبز را انتخاب کن." : "Tap the blue planet with green land."
-              : fa ? "روی سه اقیانوس موج‌دار بزن." : "Tap all three shimmering oceans."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

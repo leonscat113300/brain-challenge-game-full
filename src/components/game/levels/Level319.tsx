@@ -140,7 +140,7 @@ export default function Level319({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "سایه‌اش با نور هماهنگ بود؛ فضانورد واقعی!" : "The shadow matched the light; the real astronaut!"
             : picked >= 0
               ? ""
-              : fa ? "نور از چپ می‌تابد؛ سایهٔ درست را پیدا کن." : "Light comes from the left; find the matching shadow."}
+              : fa ? "" : ""}
         </p>
       </div>
 

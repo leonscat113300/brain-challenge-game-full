@@ -113,7 +113,7 @@ export default function Level441({ lang, solved, onSolved, onMistake, onProgress
     if (solved || celebrate) return;
     if (!revealed) {
       wrong({
-        fa: "اول آینه را کنار بکش تا پشتش را ببینی!",
+        fa: "",
         en: "Slide the mirror aside first to see behind it!",
       });
       return;
@@ -251,7 +251,7 @@ export default function Level441({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "12%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -268,11 +268,11 @@ export default function Level441({ lang, solved, onSolved, onMistake, onProgress
               : "The escape route was behind the mirror! 🚪"
             : !revealed
               ? fa
-                ? "اتاق قفل است... آینهٔ بزرگ را کنار بکش!"
-                : "The room is locked... slide the big mirror aside!"
+                ? ""
+                : ""
               : fa
-                ? "یک در مخفی! کلیدش را بزن تا باز شود."
-                : "A hidden door! Tap it to open."}
+                ? ""
+                : ""}
         </p>
       </div>
 

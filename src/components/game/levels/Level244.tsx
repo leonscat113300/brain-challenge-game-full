@@ -212,8 +212,8 @@ export default function Level244({ lang, solved, onSolved, onMistake, onProgress
               : "The piece is missing; search under the work table!"
             : !seated
               ? fa
-                ? "قطعه را بکش و در مرکز ماشین زمان جا بزن."
-                : "Drag the piece into the time machine's center."
+                ? ""
+                : ""
               : fa
                 ? "ماشین زمان روشن شد!"
                 : "The time machine is alive!"}

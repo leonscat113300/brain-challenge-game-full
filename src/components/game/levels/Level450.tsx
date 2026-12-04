@@ -337,8 +337,8 @@ export default function Level450({ lang, solved, onSolved, onMistake, onProgress
               ? "سه مدرک اصلی روی تخته به هم وصل شدند و معلوم شد نگهبان شب کلید را جابه‌جا کرده است."
               : "The three key documents linked up and revealed the night guard had moved the key."
             : fa
-              ? "پروندهٔ بزرگ کارآگاه را حل کن! مدارک را روی تختهٔ شواهد بگذار."
-              : "Crack the detective's big case! Place the documents on the evidence board."}
+              ? ""
+              : ""}
         </p>
       </div>
 

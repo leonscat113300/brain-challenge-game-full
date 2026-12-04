@@ -157,8 +157,8 @@ export default function Level303({ lang, solved, onSolved, onMistake, onProgress
               : scanning >= 0
                 ? fa ? "در حال اندازه‌گیری..." : "Measuring..."
                 : allMeasured
-                  ? fa ? "حالا بزرگ‌ترین را انتخاب کن!" : "Now pick the biggest one!"
-                  : fa ? "روی هر سیاره بزن تا قطرش اندازه گرفته شود." : "Tap each planet to measure its diameter."}
+                  ? fa ? "" : ""
+                  : fa ? "" : ""}
         </p>
       </div>
 

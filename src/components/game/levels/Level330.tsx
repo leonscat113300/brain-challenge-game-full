@@ -228,8 +228,8 @@ export default function Level330({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "ربات از جاذبه فرار کرد!" : "The robot escaped gravity!"
             : armed
-              ? fa ? "سوخت کامل است؛ موتور را روشن کن!" : "Fuel ready; hit the ignition!"
-              : fa ? "دستگیرهٔ سوخت را تا ناحیهٔ سبز بالا بکش." : "Drag the fuel handle into the green zone."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

@@ -369,8 +369,8 @@ export default function Level393({ lang, solved, onSolved, onMistake, onProgress
                 ? "آفرین! بقیه را هم به خانه برسان."
                 : "Great! Bring the rest home too."
               : fa
-                ? "سه موجود جادویی باید به خانه برگردند؛ هر را به خانهٔ خودش ببر!"
-                : "Three magical creatures must go home; drag each to its own home!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

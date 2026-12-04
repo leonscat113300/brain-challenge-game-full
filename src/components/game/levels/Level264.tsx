@@ -202,11 +202,11 @@ export default function Level264({ lang, solved, onSolved, onMistake, onProgress
                 : "The water is flowing!"
               : connected
                 ? fa
-                  ? "حالا شیر آب را بچرخان."
-                  : "Now turn the water valve."
+                  ? ""
+                  : ""
                 : fa
-                  ? "لولهٔ جداشده را به خروجی پمپ بکش."
-                  : "Drag the detached pipe onto the pump outlet."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

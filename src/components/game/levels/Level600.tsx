@@ -549,11 +549,11 @@ export default function Level600({ lang, solved, onSolved, onMistake, onProgress
               : "“WITS” was with you all along — you are the Grand Puzzle Master!"
             : revealed
               ? fa
-                ? "کلمهٔ آشکارشده را بکش و به دست‌های استاد بده."
-                : "Drag the revealed word and drop it into the master's hands."
+                ? ""
+                : ""
               : fa
                 ? `صندوق‌ها را کنار بزن؛ بعد تابلوی عنوان را مالش بده تا پاسخ آشکار شود.`
-                : "Slide the chests aside; then rub the title plaque until the answer shows."}
+                : ""}
         </p>
       </div>
     </Scene>

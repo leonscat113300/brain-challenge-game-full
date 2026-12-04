@@ -389,11 +389,11 @@ export default function Level381({ lang, solved, onSolved, onProgress, hintPulse
               : "The invisible fruit is found!"
             : fruitRevealed
               ? fa
-                ? "میوهٔ درخشان را لمس کن تا در سبد بیفتد!"
-                : "Tap the glowing fruit to pluck it into the basket!"
+                ? ""
+                : ""
               : fa
-                ? "فانوس جادویی را روی درخت‌ها ببر تا میوهٔ پنهان آشکار شود!"
-                : "Carry the magic lantern over the trees to reveal the hidden fruit!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

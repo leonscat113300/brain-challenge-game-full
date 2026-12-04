@@ -194,8 +194,8 @@ export default function Level253({ lang, solved, onSolved, onMistake, onProgress
               ? "علامت عبور سبز شد؛ عابر در حال گذر است!"
               : "Walk sign is green; the pedestrian is crossing!"
             : fa
-              ? "دکمهٔ زرد روی جدول را لمس کن تا عبور فعال شود."
-              : "Tap the yellow pole button to activate the crossing."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -94,7 +94,7 @@ export default function Level302({ lang, solved, onSolved, onMistake, onProgress
     sfx.fail();
     onMistake(
       o2
-        ? { fa: "حالا طناب ایمنی را به او برسان.", en: "Now bring him the safety rope." }
+        ? { fa: "", en: "" }
         : { fa: "او سرگیجه گرفته؛ اول اکسیژن برسان.", en: "He feels dizzy; bring oxygen first." }
     );
   };
@@ -213,8 +213,8 @@ export default function Level302({ lang, solved, onSolved, onMistake, onProgress
               : tethered
                 ? fa ? "طناب وصل شد!" : "Rope attached!"
                 : o2
-                  ? fa ? "حالا طناب ایمنی را به او برسان." : "Now bring him the safety rope."
-                  : fa ? "کپسول اکسیژن را به فضانورد بکش." : "Drag the oxygen capsule to the astronaut."}
+                  ? fa ? "" : ""
+                  : fa ? "" : ""}
         </p>
       </div>
 

@@ -335,7 +335,7 @@ export default function Level484({ lang, solved, onSolved, onMistake, onProgress
 
   function tapGoal() {
     if (winRef.current || solved || celebrate) return;
-    wrong({ fa: "اول مسیر را انتخاب کن!", en: "Pick a path first!" });
+    wrong({ fa: "", en: "" });
   }
 
   const frozen = solved || celebrate;
@@ -523,7 +523,7 @@ export default function Level484({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "8%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}

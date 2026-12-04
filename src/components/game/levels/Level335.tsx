@@ -211,8 +211,8 @@ export default function Level335({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "پرچم کاشته شد! فضانورد قهرمان است." : "The flag is planted! The astronaut is a hero."
             : stacked
-              ? fa ? "او بلندتر شد؛ حالا پرچم را بگیر." : "He's taller now; grab the flag."
-              : fa ? "جعبه ابزار را بکش و زیر پای فضانورد بگذار." : "Drag the toolbox under the astronaut's feet."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

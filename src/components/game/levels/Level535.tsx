@@ -75,7 +75,7 @@ export default function Level535({ lang, solved, onSolved, onMistake, onProgress
       if (!solved) onProgress(0.5);
       setToast({
         fa: "دیگر عدد ۲۵ نیست! حالا پاسخ را ثبت کن.",
-        en: "It is not 25 anymore! Now submit the answer.",
+        en: "",
       });
       timers.current.push(window.setTimeout(() => setToast(null), 2200));
       return;
@@ -90,7 +90,7 @@ export default function Level535({ lang, solved, onSolved, onMistake, onProgress
     if (solved || celebrate || submitting) return;
     wrong({
       fa: "تله! بعد از اولین کم‌کردن، دیگر عدد ۲۵ نیست.",
-      en: "Trap! After the first subtraction there is no 25 left.",
+      en: "",
     });
   }
 
@@ -251,8 +251,8 @@ export default function Level535({ lang, solved, onSolved, onMistake, onProgress
               ? "فقط یک بار! بعد از آن دیگر عدد ۲۵ وجود نداشت."
               : "Just once! After that, the number 25 was gone."
             : fa
-              ? "دکمهٔ قرمز را بزن و خوب فکر کن!"
-              : "Press the red button and think hard!"}
+              ? ""
+              : ""}
         </p>
       </div>
 

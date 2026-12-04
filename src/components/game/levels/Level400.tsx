@@ -538,11 +538,11 @@ export default function Level400({ lang, solved, onSolved, onMistake, onProgress
               : "The king of the wizards is found!"
             : stageGiving
               ? fa
-                ? "حالا نشان‌ها را به جادوگرِ ریش‌سفید بده!"
-                : "Now give the royal signs to the white-bearded wizard!"
+                ? ""
+                : ""
               : fa
-                ? "تاج، عصای طلایی و ردا را پیدا کن و به پادشاه بده!"
-                : "Find the crown, golden staff and robe, then give them to the king!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

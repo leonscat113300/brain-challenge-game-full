@@ -317,11 +317,6 @@ export default function Level573({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* riddle chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: "2.6%", margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #6FB3A8", color: "#26403a" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "دو قطعه را روی هم بگذار تا شکل مرکب کامل شود" : "Stack the two pieces to complete the composite shape"}
-        </span>
-      </div>
 
       {/* tray piece ۱ — triangle roof */}
       {!placed.roof && (
@@ -412,8 +407,8 @@ export default function Level573({ lang, solved, onSolved, onMistake, onProgress
               ? "دو شکل ساده به یک شکل مرکب تبدیل شدند!"
               : "Two simple shapes became one composite shape!"
             : fa
-              ? "قطعه‌ها را بکش و در جای درست بگذار."
-              : "Drag each piece and drop it in its right spot."}
+              ? ""
+              : ""}
         </p>
       </div>
 

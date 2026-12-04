@@ -220,10 +220,10 @@ export default function Level301({ lang, solved, onSolved, onMistake, onProgress
               : count !== null
                 ? fa ? "آماده باش..." : "Get ready..."
                 : fueled
-                  ? fa ? "سوخت کامل شد؛ دکمهٔ استارت را بزن!" : "Tank full; press START!"
+                  ? fa ? "" : ""
                   : connected
                     ? fa ? "سوخت جاری است..." : "Fuel is flowing..."
-                    : fa ? "سر لولهٔ سوخت را به ورودی سفینه بکش." : "Drag the fuel nozzle to the ship's intake."}
+                    : fa ? "" : ""}
         </p>
       </div>
 

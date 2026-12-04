@@ -181,7 +181,7 @@ export default function Level524({ lang, solved, onSolved, onMistake, onProgress
       return;
     }
     if (value === "1:10") {
-      wrong({ fa: "وارونهٔ سادهٔ رقم‌ها فریب می‌دهد!", en: "The simple digit flip is a trap!" });
+      wrong({ fa: "", en: "" });
     } else {
       wrong({ fa: "آینه دروغ نمی‌گوید؛ دوباره حساب کن!", en: "Mirrors never lie; calculate again!" });
     }
@@ -286,8 +286,8 @@ export default function Level524({ lang, solved, onSolved, onMistake, onProgress
               ? "۱۲:۰۰ منهای ۱۰:۱۰ می‌شود ۱:۵۰؛ آینه برق زد و ساعت واقعی پیدا شد!"
               : "12:00 minus 10:10 is 1:50; the mirror cleared and the real clock appeared!"
             : fa
-              ? "کارت زمان درست را بگیر و روی آینه بگذار."
-              : "Drag the correct time card onto the mirror."}
+              ? ""
+              : ""}
         </p>
       </div>
 

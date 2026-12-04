@@ -219,8 +219,8 @@ export default function Level280({ lang, solved, onSolved, onMistake, onProgress
                   ? "بستنی تازه را به کودک بده."
                   : "Give the fresh cone to the child."
                 : fa
-                  ? "روی ویترین بستنی‌فروشی بزن تا بستنی تازه بگیری."
-                  : "Tap the freezer window to get a fresh cone."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

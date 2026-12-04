@@ -206,7 +206,7 @@ export default function Level300({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "دروازه باز شد؛ سفر آغاز می‌شود!" : "The gate is open; the journey begins!"
             : open
               ? fa ? "دروازه باز می‌شود..." : "The gate is opening..."
-              : fa ? "بلیت، کلید و نقشه را پیدا کن." : "Find the ticket, the key and the map."}
+              : fa ? "" : ""}
         </p>
       </div>
 

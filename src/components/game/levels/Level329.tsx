@@ -233,8 +233,8 @@ export default function Level329({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "درِ پایگاه باز شد!" : "The base door is open!"
             : engaged
-              ? fa ? "بی‌حرکت نگه دار…" : "Hold it still…"
-              : fa ? "دست فضانورد را روی حسگر بگذار و رها نکن." : "Drag the hand onto the sensor and keep holding."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

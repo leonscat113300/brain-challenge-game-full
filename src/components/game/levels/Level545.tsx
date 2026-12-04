@@ -230,8 +230,8 @@ export default function Level545({ lang, solved, onSolved, onMistake, onProgress
                 ? "به حرف‌های بچه‌ها گوش بده…"
                 : "Listen to what they say…"
               : fa
-                ? "حالا انتخاب کن: کدام نفر اول رنگ کلاهش را فهمید؟"
-                : "Now pick: who knew their hat color first?"}
+                ? ""
+                : ""}
         </p>
       </div>
 

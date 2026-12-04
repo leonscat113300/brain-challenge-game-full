@@ -388,8 +388,8 @@ export default function Level574({ lang, solved, onSolved, onMistake, onProgress
               ? "تاریکی هرچه بیشتر باشد، دنیا تاریک‌تر و دید کمتر!"
               : "The more darkness there is, the darker the world and the less you see!"
             : fa
-              ? "یک کارت را انتخاب کن."
-              : "Pick one card."}
+              ? ""
+              : ""}
         </p>
       </div>
 

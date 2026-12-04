@@ -254,7 +254,7 @@ export default function Level344({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "موجود فضایی رنگارنگ شد!" : "The alien is colorful again!"
             : paintedCount > 0
               ? fa ? `${paintedCount} لکه رنگ شد؛ قوطی‌های دیگر را هم بکش!` : `${paintedCount} spot painted; keep dragging the jars!`
-              : fa ? "موجود فضایی رنگ خود را گم کرده؛ هر قوطی را روی لکهٔ هم‌رنگش بکش." : "The alien lost its colors; drag each jar onto the matching ringed spot."}
+              : fa ? "" : ""}
         </p>
       </div>
 

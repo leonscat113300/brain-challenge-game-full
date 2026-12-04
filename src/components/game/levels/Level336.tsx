@@ -208,7 +208,7 @@ export default function Level336({ lang, solved, onSolved, onMistake, onProgress
               <path d="M -170 76 L -60 76" stroke="#FFB74D" strokeWidth="10" strokeDasharray="16 10" strokeLinecap="round" />
               {!open && (
                 <text x="0" y="10" textAnchor="middle" fontSize="34" fontWeight="900" fill="#9FB9CE">
-                  {fa ? "بزن تا باز شود" : "TAP TO OPEN"}
+                  {fa ? "" : ""}
                 </text>
               )}
             </g>
@@ -258,8 +258,8 @@ export default function Level336({ lang, solved, onSolved, onMistake, onProgress
             : allIn
               ? fa ? "در حال روشن شدن…" : "Powering up…"
               : open
-                ? fa ? "هر فیوز را به جای هم‌شکل و هم‌رنگش بکش." : "Drag each fuse to its matching slot."
-                : fa ? "پنل برق اضطراری را باز کن." : "Open the emergency power panel."}
+                ? fa ? "" : ""
+                : fa ? "" : ""}
         </p>
       </div>
 

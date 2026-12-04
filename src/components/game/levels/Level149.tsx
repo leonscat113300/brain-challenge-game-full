@@ -200,7 +200,7 @@ export default function Level149({ lang, solved, onSolved, onMistake, onProgress
       });
       if (!hit) {
         sfx.boing();
-        onMistake({ fa: "هر حیوان را روی خانه‌اش رها کن!", en: "Drop each animal onto its own home!" });
+        onMistake({ fa: "", en: "" });
         return;
       }
       if (MATCH[animal] !== hit) {

@@ -309,8 +309,8 @@ export default function Level375({ lang, solved, onSolved, onProgress, hintPulse
                 ? "سایه روی دیوار برگشت!"
                 : "The shadow is back on the wall!"
               : fa
-                ? "جادوگر سایه‌اش را گم کرده! چراغ را پشت او بگذار تا سایه روی دیوار بیفتد."
-                : "The wizard lost his shadow! Place the lamp behind him so it casts onto the wall."}
+                ? ""
+                : ""}
         </p>
       </div>
 

@@ -97,7 +97,7 @@ export default function Level158({ lang, solved, onSolved, onMistake, onProgress
           style={{ left: 0, right: 0, top: "5%", margin: "0 auto", width: "fit-content", background: "#FFD154", border: "3px solid #3B2E5A", borderRadius: 999, animation: "pop-in .35s ease both" }}
           role="status"
         >
-          <span className="text-sm font-black text-[#3B2E5A]">{lang === "fa" ? "حالا بلندترین را لمس کن!" : "Now tap the longest one!"}</span>
+          <span className="text-sm font-black text-[#3B2E5A]">{lang === "fa" ? "" : ""}</span>
         </div>
       )}
 

@@ -234,13 +234,6 @@ export default function Level167({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* hint chip once everyone is on the mat */}
-      {allPlaced && !done && (
-        <div className="pointer-events-none absolute left-1/2 z-30" style={{ top: "3%", transform: "translateX(-50%)" }}>
-          <div className="rounded-full border-[3px] border-[#3B2E5A] bg-[#FAFAFA] px-4 py-1.5 text-sm font-black text-[#3B2E5A]" style={{ animation: "breathe 1.6s ease-in-out infinite", whiteSpace: "nowrap" }} role="status">
-            {lang === "fa" ? "حالا قدبلندتر را لمس کن!" : "Now tap the tallest!"}
-          </div>
-        </div>
-      )}
 
       {/* celebration */}
       {done &&

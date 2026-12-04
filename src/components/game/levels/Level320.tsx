@@ -228,7 +228,7 @@ export default function Level320({ lang, solved, onSolved, onMistake, onProgress
           </svg>
         </button>
         <span className="absolute" style={{ left: "54%", top: "82%", width: "34%", fontSize: 9, fontWeight: 900, color: "#B0BEC5", textAlign: "center" }} aria-hidden>
-          {fa ? "نگه دار" : "hold"}
+          {fa ? "" : ""}
         </span>
         <span className="absolute" style={{ left: "4%", top: "82%", width: "40%", fontSize: 9, fontWeight: 900, color: "#B0BEC5", textAlign: "center" }} aria-hidden>
           {fa ? "متر یخ" : "freeze meter"}
@@ -242,7 +242,7 @@ export default function Level320({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "سیاره دوباره یخ زد!" : "The planet refroze!"
             : frozen
               ? ""
-              : fa ? "دریچه را ببند، خنک‌کننده را روشن کن، بعد دکمهٔ یخ را نگه دار." : "Close the valve, switch the cooler on, then hold the freeze button."}
+              : fa ? "" : ""}
         </p>
       </div>
 

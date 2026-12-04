@@ -193,7 +193,7 @@ export default function Level305({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "ربات شارژ شد!" : "The robot is fully charged!"
             : aimed
               ? fa ? "در حال شارژ شدن..." : "Charging..."
-              : fa ? "پنل را رو به خورشید بچرخان!" : "Turn the panel toward the sun!"}
+              : fa ? "" : ""}
         </p>
       </div>
 

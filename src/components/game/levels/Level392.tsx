@@ -305,8 +305,8 @@ export default function Level392({ lang, solved, onSolved, onMistake, onProgress
                 ? "رنگین‌کمان ساخته شد!"
                 : "The rainbow is made!"
               : fa
-                ? "جادوگر باید رنگین‌کمان بسازد؛ منشور را داخل پرتو نور ببر!"
-                : "The wizard must make a rainbow; drag the prism into the beam!"}
+                ? ""
+                : ""}
         </p>
       </div>
 

@@ -376,11 +376,11 @@ export default function Level399({ lang, solved, onSolved, onMistake, onProgress
                 : "All three doors are open!"
               : opened[0] || opened[1] || opened[2]
                 ? fa
-                  ? "یک در باز شد! بقیه را هم باز کن."
-                  : "One door is open — open the rest too!"
+                  ? ""
+                  : ""
                 : fa
-                  ? "کلید هر شکل را روی قفلِ هم‌شکلش بکش تا هر سه در باز شود!"
-                  : "Drag each shaped key onto its matching lock to open all three doors!"}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

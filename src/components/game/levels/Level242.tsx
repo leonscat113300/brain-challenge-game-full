@@ -164,7 +164,7 @@ export default function Level242({ lang, solved, onSolved, onMistake, onProgress
       {/* caption */}
       <div className="absolute" style={{ left: "16%", bottom: "3%", width: "68%" }} aria-hidden>
         <p className="text-center text-xs font-black text-[#3B2E5A]">
-          {fa ? "چراغ خاموش یعنی سیمش قطع شده؛ جرقه را پیدا کن!" : "A dark lamp means its wire is cut — find the spark!"}
+          {fa ? "" : ""}
         </p>
       </div>
 

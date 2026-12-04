@@ -397,8 +397,8 @@ export default function Level426({ lang, solved, onSolved, onMistake, onProgress
               : "Suspect 2 was holding his hat! 🎩"
             : photoSeen
               ? fa
-                ? "حالا مظنون‌ها را مقایسه کن؛ کدام یک کلاهش را در دست گرفته؟"
-                : "Now compare the suspects; who is holding his hat?"
+                ? ""
+                : ""
               : fa
                 ? "شاهد می‌گوید: «او کلاه نداشت!» عکس دوربین ورودی را ببین."
                 : "The witness says: \"He had no hat!\" Check the entrance camera photo."}

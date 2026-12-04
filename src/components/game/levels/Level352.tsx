@@ -298,8 +298,8 @@ export default function Level352({ lang, solved, onSolved, onMistake, onProgress
                 ? "آب به ریشه‌ها رسید؛ درخت جان می‌گیرد..."
                 : "Water reached the roots; the tree is waking up..."
               : fa
-                ? "قطرهٔ آب را از ابر بگیر و روی ریشه‌های درخت ببر."
-                : "Grab the water drop from the cloud and bring it to the tree roots."}
+                ? ""
+                : ""}
         </p>
       </div>
 

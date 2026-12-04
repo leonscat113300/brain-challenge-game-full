@@ -341,11 +341,11 @@ export default function Level349({ lang, solved, onSolved, onMistake, onProgress
               : "Mission complete!"
             : cellFound
               ? fa
-                ? "گام ۲: مسیر امن را انتخاب کن"
-                : "Step 2: choose the safe route"
+                ? ""
+                : ""
               : fa
-                ? "گام ۱: خانهٔ مقصد را پیدا کن"
-                : "Step 1: find the destination cell"}
+                ? ""
+                : ""}
         </span>
       </div>
 
@@ -362,10 +362,10 @@ export default function Level349({ lang, solved, onSolved, onMistake, onProgress
                 : "The ship is heading home..."
               : cellFound
                 ? fa
-                  ? "حالا از میان سه مسیر، راه امن را انتخاب کن!"
-                  : "Now pick the safe route among the three!"
+                  ? ""
+                  : ""
                 : fa
-                  ? "مقصد «C-2» است: حرف C، عدد ۲. همان خانه را روی نقشه بزن."
+                  ? ""
                   : 'The destination is "C-2": letter C, number 2. Tap that cell on the map.'}
         </p>
       </div>

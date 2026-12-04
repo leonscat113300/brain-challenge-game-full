@@ -233,7 +233,7 @@ export default function Level134({ lang, solved, onSolved, onMistake, onProgress
           }}
           {...fire.bind}
           role="button"
-          aria-label={lang === "fa" ? "آتش کوچک را بکش" : "drag the little fire"}
+          aria-label={lang === "fa" ? "" : ""}
           className="absolute w-[18%] cursor-grab"
           style={{
             left: "24%",

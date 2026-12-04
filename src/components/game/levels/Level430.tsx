@@ -296,11 +296,11 @@ export default function Level430({ lang, solved, onSolved, onMistake, onProgress
                 : "Great! The sentence is complete: meeting at 9:00, behind the gate."
               : endReached
                 ? fa
-                  ? "به انتهای موج رسیدی! کلمهٔ آخر را انتخاب کن."
-                  : "You reached the end of the wave! Pick the last word."
+                  ? ""
+                  : ""
                 : fa
-                  ? "دستهٔ پخش را روی موج صوتی بکش تا انتهای ضبط پیدا شود."
-                  : "Drag the playhead along the audio wave to reach the end of the recording."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

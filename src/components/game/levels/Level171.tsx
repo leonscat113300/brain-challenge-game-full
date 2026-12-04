@@ -220,8 +220,8 @@ export default function Level171({ lang, solved, onSolved, onMistake, onProgress
                 : "Sharp and ready!"
               : joined
                 ? lang === "fa"
-                  ? "حالا داخل تراش بگذار"
-                  : "Now put it in the sharpener"
+                  ? ""
+                  : ""
                 : lang === "fa"
                   ? "تکه‌ها را به هم وصل کن"
                   : "Join the two pieces"}

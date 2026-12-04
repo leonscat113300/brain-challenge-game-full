@@ -163,7 +163,7 @@ export default function Level245({ lang, solved, onSolved, onMistake, onProgress
       {/* caption */}
       <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
         <p className="text-center text-xs font-black text-[#37474F]">
-          {fa ? "روی هر دکمه نقشِ دو چراغی که عوض می‌کند کشیده شده؛ دکمهٔ درست را فشار بده!" : "Each button shows the two lamps it flips; press the right one!"}
+          {fa ? "" : ""}
         </p>
       </div>
 

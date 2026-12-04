@@ -195,7 +195,7 @@ export default function Level143({ lang, solved, onSolved, onMistake, onProgress
         reset();
         if (moved) {
           sfx.boing();
-          onMistake({ fa: "پاها را به پایین بکش و بعد رها کن!", en: "Drag the legs down first, then release!" });
+          onMistake({ fa: "", en: "" });
         }
         return;
       }

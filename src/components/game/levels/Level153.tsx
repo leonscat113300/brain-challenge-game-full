@@ -95,7 +95,7 @@ export default function Level153({ lang, solved, onSolved, onMistake, onProgress
     sfx.pop();
     setChalkWob(true);
     timers.current.push(setTimeout(() => setChalkWob(false), 500));
-    onMistake(lang === "fa" ? { fa: "پاک‌کن را بردار!", en: "Grab the eraser!" } : undefined);
+    onMistake(lang === "fa" ? { fa: "", en: "" } : undefined);
   };
 
   return (

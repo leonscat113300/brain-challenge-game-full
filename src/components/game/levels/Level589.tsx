@@ -70,7 +70,7 @@ const BLOCKERS = [
   polar(86, 155),
 ];
 
-const DEAD_TOAST = { fa: "این راه بن‌بست است! برگرد و راه درون را بزن.", en: "That way is a dead end! Go back and turn inward." };
+const DEAD_TOAST = { fa: "", en: "" };
 
 /** small arrow group pointing in screen direction dirDeg. */
 function Arrow({ dirDeg, color }: { dirDeg: number; color: string }) {

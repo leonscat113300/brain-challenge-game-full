@@ -198,7 +198,7 @@ export default function Level519({ lang, solved, onSolved, onMistake, onProgress
     if (!watched) {
       api.reset();
       sfx.pop();
-      setToast({ fa: "اول مسابقه را ببین!", en: "Watch the race first!" });
+      setToast({ fa: "", en: "" });
       timers.current.push(window.setTimeout(() => setToast(null), 1900));
       return;
     }
@@ -389,8 +389,8 @@ export default function Level519({ lang, solved, onSolved, onMistake, onProgress
               ? "نفر دوم سبقت گرفت و خودش اول شد؛ مدال طلایی را روی او گذاشتم."
               : "The second runner overtook and became first; I dropped the gold medal on him."
             : fa
-              ? "مسابقه را ببین، بعد مدال طلایی را روی دوندهٔ اولِ حالا بگذار."
-              : "Watch the race, then drop the gold medal on whoever is first now."}
+              ? ""
+              : ""}
         </p>
       </div>
 

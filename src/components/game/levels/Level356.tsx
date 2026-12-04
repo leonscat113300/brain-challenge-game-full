@@ -265,7 +265,7 @@ export default function Level356({ lang, solved, onSolved, onMistake, onProgress
       {nudge && (
         <div className="absolute z-30" style={{ left: "50%", top: "24%", transform: "translateX(-50%)", animation: "pop-in .3s ease both" }} role="status">
           <div className="rounded-2xl px-3 py-1.5" style={{ background: "#FFF7E8", border: "3px solid #C9A227", color: "#4A3660" }}>
-            <span className="text-xs font-black">{fa ? "اول گلبرگ‌ها را کنار بزن!" : "Push the petals aside first!"}</span>
+            <span className="text-xs font-black">{fa ? "" : ""}</span>
           </div>
         </div>
       )}
@@ -283,8 +283,8 @@ export default function Level356({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "پری کوچک آزاد شد و پرواز کرد!" : "The little fairy is free and flying!"
             : allOpen
-              ? fa ? "پری ظاهر شد؛ روی او بزن تا پرواز کند!" : "The fairy is out; tap her to fly up!"
-              : fa ? "گلبرگ‌های گل را یکی‌یکی کنار بزن تا پری کوچک پیدایش شود." : "Push the flower's petals aside one by one to find the little fairy."}
+              ? fa ? "" : ""
+              : fa ? "" : ""}
         </p>
       </div>
 

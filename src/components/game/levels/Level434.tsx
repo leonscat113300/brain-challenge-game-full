@@ -293,7 +293,7 @@ export default function Level434({ lang, solved, onSolved, onMistake, onProgress
             ))}
           </div>
           <p className="mt-1.5 text-center text-[10px] font-black" style={{ color: "#8D8064" }} dir={fa ? "rtl" : "ltr"}>
-            {open ? (fa ? "قفل باز شد!" : "The lock is open!") : fa ? "به قفل بزن تا رمز باز شود" : "Tap the lock to open it"}
+            {open ? (fa ? "قفل باز شد!" : "The lock is open!") : fa ? "" : ""}
           </p>
         </div>
       )}
@@ -311,15 +311,15 @@ export default function Level434({ lang, solved, onSolved, onMistake, onProgress
                 : "The lock is open!"
               : allRevealed
                 ? fa
-                  ? "کلمهٔ رمز آماده است؛ به قفل بزن!"
-                  : "The code word is ready; tap the lock!"
+                  ? ""
+                  : ""
                 : revealed.length > 0
                   ? fa
-                    ? "آفرین! بقیهٔ حرف‌ها را به ترتیب بردار."
-                    : "Nice! Keep collecting the letters in order."
+                    ? ""
+                    : ""
                   : fa
-                    ? "تیترهای شماره‌دار را به ترتیب بزن و حرف اولشان را بردار."
-                    : "Tap the numbered headlines in order and collect their first letters."}
+                    ? ""
+                    : ""}
         </p>
       </div>
 

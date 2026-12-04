@@ -123,7 +123,7 @@ export default function Level151({ lang, solved, onSolved, onMistake, onProgress
       if (Math.abs(d.x) < 60) {
         if (d.everMoved) {
           sfx.boing();
-          onMistake({ fa: "دفتر را بیشتر کنار بکش!", en: "Slide the notebook further aside!" });
+          onMistake({ fa: "", en: "" });
         }
         return;
       }

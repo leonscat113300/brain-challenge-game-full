@@ -206,7 +206,7 @@ export default function Level423({ lang, solved, onSolved, onMistake, onProgress
     if (solved || doneRef.current) return;
     if (!revealed.every(Boolean)) {
       wrongTap(setHatchShake, {
-        fa: "هنوز ردی دیده نمی‌شود؛ چراغ را روی زمین بکش.",
+        fa: "",
         en: "No trail visible yet; sweep the lamp over the floor.",
       });
       return;
@@ -418,15 +418,15 @@ export default function Level423({ lang, solved, onSolved, onMistake, onProgress
               : "The blood trail led to the floor hatch! 🔦"
             : allRevealed
               ? fa
-                ? "رد پدیدار شد! حالا خروجیِ انتهای مسیر را بزن."
-                : "The trail appeared! Tap the exit where it ends."
+                ? ""
+                : ""
               : revealedCount > 0
                 ? fa
-                  ? "قطره‌ها درخشیدند! بقیهٔ رد را با چراغ پیدا کن."
-                  : "Drops are glowing! Find the rest of the trail with the lamp."
+                  ? ""
+                  : ""
                 : fa
-                  ? "زمین تمیز به نظر می‌رسد؛ چراغ فرابنفش را بگیر و روی کف اتاق بکش."
-                  : "The floor looks clean; grab the UV lamp and sweep it over the floor."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

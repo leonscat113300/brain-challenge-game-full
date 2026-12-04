@@ -156,7 +156,7 @@ export default function Level533({ lang, solved, onSolved, onMistake, onProgress
       setLines([]);
       setDraft(null);
       wrong({
-        fa: "دو خط باید عمود بر هم باشند؛ مثل علامت +. دوباره بکش!",
+        fa: "",
         en: "The two lines must be perpendicular, like a + sign. Draw again!",
       });
     }
@@ -272,7 +272,7 @@ export default function Level533({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "20%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -288,8 +288,8 @@ export default function Level533({ lang, solved, onSolved, onMistake, onProgress
               ? "دو خط عمود از مرکز؛ مربع چهار قسمت مساوی شد!"
               : "Two perpendicular lines through the center — four equal parts!"
             : fa
-              ? "داخل مربع انگشتت را بکش تا خط رسم شود."
-              : "Drag inside the square to draw a line."}
+              ? ""
+              : ""}
         </p>
       </div>
 

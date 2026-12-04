@@ -135,12 +135,12 @@ export default function Level184({ lang, solved, onSolved, onMistake, onProgress
       {/* helper caption */}
       {!allTilted && !done && (
         <p className="absolute w-full text-center text-xs font-bold text-[#6B6584]" style={{ bottom: "2%" }} aria-hidden>
-          {fa ? "روی هر بطری بزن تا کج شود…" : "Tap each bottle to tilt it…"}
+          {fa ? "" : ""}
         </p>
       )}
       {allTilted && !done && (
         <p className="absolute w-full text-center text-xs font-black text-[#12869C]" style={{ bottom: "2%", animation: "breathe 1.6s ease-in-out infinite" }} aria-hidden>
-          {fa ? "حالا پرترین بطری را لمس کن!" : "Now tap the fullest bottle!"}
+          {fa ? "" : ""}
         </p>
       )}
 

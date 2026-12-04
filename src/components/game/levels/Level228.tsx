@@ -161,7 +161,7 @@ export default function Level228({ lang, solved, onSolved, onMistake, onProgress
         role="status"
       >
         <span className="text-xs font-black text-[#3B2E5A]">
-          {phase === "showing" ? (fa ? "خوب نگاه کن..." : "Watch closely...") : fa ? "حالا به همان ترتیب لمس کن!" : "Now repeat the order!"}
+          {phase === "showing" ? (fa ? "خوب نگاه کن..." : "Watch closely...") : fa ? "" : ""}
         </span>
       </div>
 

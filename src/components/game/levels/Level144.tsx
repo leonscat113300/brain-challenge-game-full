@@ -101,7 +101,7 @@ export default function Level144({ lang, solved, onSolved, onMistake, onProgress
           sfx.boing();
           setWiggle(true);
           timers.current.push(setTimeout(() => setWiggle(false), 460));
-          onMistake({ fa: "آرام‌تر و سراسری روی پیله بکش!", en: "Brush gently and all the way across!" });
+          onMistake({ fa: "", en: "" });
         }
         return;
       }

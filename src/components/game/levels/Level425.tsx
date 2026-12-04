@@ -318,15 +318,15 @@ export default function Level425({ lang, solved, onSolved, onMistake, onProgress
               : "The culprit's house is found on the map! 🏠"
             : mapSolved
               ? fa
-                ? "خیابان‌ها وصل شدند! حالا ضربدر قرمز را بزن."
-                : "Streets connected! Now tap the red X."
+                ? ""
+                : ""
               : swaps > 0
                 ? fa
                   ? "جابه‌جایی خوب بود! ادامه بده تا همهٔ خیابان‌ها از لبه به لبه بپيوندند."
                   : "Nice swap! Keep going until every street reaches the edges."
                 : fa
-                  ? "قطعه‌های نقشه جابه‌جا شده‌اند؛ دو قطعه را انتخاب کن تا جایشان عوض شود."
-                  : "The map pieces are scrambled; tap two pieces to swap them."}
+                  ? ""
+                  : ""}
         </p>
       </div>
 

@@ -316,11 +316,11 @@ export default function Level407({ lang, solved, onSolved, onMistake, onProgress
               : "The thief had escaped through the back door!"
             : trailDone
               ? fa
-                ? "همهٔ رد پیدا شد! حالا در پشتی را باز کن"
-                : "The whole trail is found! Now open the back door"
+                ? ""
+                : ""
               : fa
-                ? "ردِ رنگ را از شروع دنبال کن و بعد در پشتی را باز کن"
-                : "Follow the paint trail from its start, then open the back door"}
+                ? ""
+                : ""}
         </p>
       </div>
 

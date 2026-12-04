@@ -38,7 +38,7 @@ const STAGE_GAP = [0, 42, 54, 66]; // gap % thresholds (of painting width)
 const BLUR = [7, 4.5, 2, 0];
 const SCALE = [1, 1.09, 1.19, 1.32];
 
-const IN_TOAST = { fa: "انگشت‌ها را از هم باز کن!", en: "Spread your fingers apart!" };
+const IN_TOAST = { fa: "", en: "" };
 
 function CatPainting({ clear }: { clear: boolean }) {
   return (
@@ -354,8 +354,8 @@ export default function Level591({ lang, solved, onSolved, onMistake, onProgress
               ? "گربهٔ استاد با تاج طلایی‌اش شکلک زد!"
               : "The master's cat winked from behind its golden crown!"
             : fa
-              ? "دو دستگیرهٔ طلایی را مثل دو انگشت از هم باز کن تا تصویر تار واضح و بزرگ شود."
-              : "Spread the two golden handles apart like two fingers to sharpen and enlarge the blurry painting."}
+              ? ""
+              : ""}
         </p>
       </div>
 

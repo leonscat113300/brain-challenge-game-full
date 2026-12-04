@@ -298,10 +298,10 @@ export default function Level362({ lang, solved, onSolved, onMistake, onProgress
           {done
             ? fa ? "معجون جدید ساخته شد!" : "The new potion is brewed!"
             : step === 0
-              ? fa ? "طبق کتاب جادو: اول قارچ را در دیگ بگذار!" : "Follow the magic book: first drag the mushroom in!"
+              ? fa ? "" : ""
               : step === 1
-                ? fa ? "عالی! حالا بلور را در دیگ بگذار." : "Nice! Now the crystal goes in."
-                : fa ? "آخرین ماده: گیاه را در دیگ بگذار!" : "Last one: drag the herb in!"}
+                ? fa ? "" : ""
+                : fa ? "" : ""}
         </p>
       </div>
 

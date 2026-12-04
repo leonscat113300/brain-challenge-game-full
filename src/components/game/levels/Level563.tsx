@@ -200,7 +200,7 @@ export default function Level563({ lang, solved, onSolved, onMistake, onProgress
     } else {
       setWrongTok((p) => ({ i, t: p.t + 1 }));
       timers.current.push(window.setTimeout(() => setWrongTok((p) => ({ i: -1, t: p.t })), 650));
-      wrong({ fa: "این لحظه بعد از لیوان سالم است؛ نشانه‌های اولیه را پیدا کن!", en: "This moment happens AFTER the glass was whole — find the early signs!" });
+      wrong({ fa: "", en: "" });
     }
   }
 
@@ -327,7 +327,7 @@ export default function Level563({ lang, solved, onSolved, onMistake, onProgress
       })}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "60%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -340,11 +340,11 @@ export default function Level563({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#8C5A2B]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "ترتیب اتفاق: لیوان سالم، لِزیدن، سقوط، شکستن!"
-              : "The order: whole glass, tipping, falling, broken!"
+              ? ""
+              : ""
             : fa
-              ? "چهار لحظه از یک اتفاق؛ اولی را پیدا کن"
-              : "Four moments of one event; find the first"}
+              ? ""
+              : ""}
         </p>
       </div>
 

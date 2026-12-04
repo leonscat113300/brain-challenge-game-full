@@ -47,7 +47,7 @@ const CAST = [
 ];
 
 const COUNT_RIGHT = {
-  fa: "از سمت راست بشمار! دوباره تلاش کن.",
+  fa: "",
   en: "Count from the right side! Try again.",
 };
 

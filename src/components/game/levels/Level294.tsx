@@ -171,7 +171,7 @@ export default function Level294({ lang, solved, onSolved, onMistake, onProgress
               ? fa ? "نور پخش شد..." : "Light is spreading..."
               : placed
                 ? fa ? "حباب در جایش نشست..." : "The bulb is in place..."
-                : fa ? "حباب نو را به جایگاه لامپ بکش." : "Drag the new bulb to the lamp socket."}
+                : fa ? "" : ""}
         </p>
       </div>
 

@@ -227,7 +227,7 @@ export default function Level176({ lang, solved, onSolved, onMistake, onProgress
           <path d="M12 3 a6 6 0 0 1 6 6 v4 l2 3 H4 l2 -3 v-4 a6 6 0 0 1 6 -6 Z" fill="#E8A81C" stroke="#3B2E5A" strokeWidth="2" strokeLinejoin="round" />
           <circle cx="12" cy="19.5" r="2" fill="#3B2E5A" />
         </svg>
-        {fa ? "زنگ را بزن!" : "Ring the bell!"}
+        {fa ? "" : ""}
       </button>
       </div>
 

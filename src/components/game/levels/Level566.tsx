@@ -397,8 +397,8 @@ export default function Level566({ lang, solved, onSolved, onMistake, onProgress
               ? "هر شش شیء گرد پیدا شد؛ حتی آن‌ها که پنهان بودند!"
               : "All six round things found — even the hidden ones!"
             : fa
-              ? "اشیای گرد را لمس کن؛ بعضی‌ها پشت صندلی و زیر قالی پنهان‌اند!"
-              : "Tap the round things; some hide behind the chair and under the rug!"}
+              ? ""
+              : ""}
         </p>
       </div>
 

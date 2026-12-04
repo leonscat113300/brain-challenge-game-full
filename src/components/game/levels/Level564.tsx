@@ -358,8 +358,8 @@ export default function Level564({ lang, solved, onSolved, onMistake, onProgress
               ? "قفل با ترتیب حکاکی باز شد!"
               : "The lock opened in the carving's order!"
             : fa
-              ? "حکاکی دیوار را از چپ به راست بخوان و همان ترتیب را وارد کن."
-              : "Read the wall carving left to right and enter the same order."}
+              ? ""
+              : ""}
         </p>
       </div>
 

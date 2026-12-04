@@ -326,12 +326,12 @@ export default function Level378({ lang, solved, onSolved, onMistake, onProgress
               ? "اژدهای واقعی پیدا شد!"
               : "The true dragon is found!"
             : fa
-              ? "کدام اژدها واقعی است؟ با نقشهٔ روی دیوار مقایسه کن!"
-              : "Which dragon is the real one? Compare with the parchment!"}
+              ? ""
+              : ""}
         </p>
         {!done && (
           <p className="mt-0.5 text-center text-[10px] font-bold text-[#BFE3DA]" style={{ textShadow: "0 1px 3px rgba(0,0,0,.5)" }}>
-            {fa ? "مشعل را نزدیک اژدهاها ببر تا سایه‌شان را ببینی" : "Carry the torch near the dragons to see their shadows"}
+            {fa ? "" : ""}
           </p>
         )}
       </div>

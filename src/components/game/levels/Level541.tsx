@@ -281,8 +281,8 @@ export default function Level541({ lang, solved, onSolved, onMistake, onProgress
               ? "شکل L با سه مکعب، هر سه نما را هم‌زمان می‌سازد!"
               : "The L-block of three cubes matches every view!"
             : fa
-              ? "روی هر شکل بزن تا نماها استمپ بخورند."
-              : "Tap a shape to stamp it against the views."}
+              ? ""
+              : ""}
         </p>
       </div>
 

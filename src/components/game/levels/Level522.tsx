@@ -214,7 +214,7 @@ export default function Level522({ lang, solved, onSolved, onMistake, onProgress
               setWalking(null);
               setStepIdx(0);
               setCellCount(0);
-              wrong({ fa: "طولانی‌تر بود! جاده‌های دیگر را هم بشمار.", en: "That one is longer! Count the other roads too." });
+              wrong({ fa: "", en: "" });
             }, 650)
           );
         }
@@ -385,7 +385,7 @@ export default function Level522({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "15%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -401,8 +401,8 @@ export default function Level522({ lang, solved, onSolved, onMistake, onProgress
               ? "جاده‌ها را قدم‌به‌قدم شمردم؛ جادهٔ موج‌دار با ۶ خانه کوتاه‌ترین بود."
               : "I counted the roads step by step; the wavy road with 6 cells is the true shortest."
             : fa
-              ? "طول ظاهری فریب می‌دهد؛ پرچم هر جاده را بزن تا خانه‌هایش شمرده شود."
-              : "Looks deceive; tap a road's flag so its cells get counted."}
+              ? ""
+              : ""}
         </p>
       </div>
 

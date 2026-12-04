@@ -198,7 +198,7 @@ export default function Level291({ lang, solved, onSolved, onMistake, onProgress
                 )}
                 {!isFilled && isNext && (
                   <text x="60" y="26" textAnchor="middle" fontSize="15" fontWeight="900" fill="#B98A4E">
-                    {fa ? "اول اینجا" : "here first"}
+                    {fa ? "" : ""}
                   </text>
                 )}
               </svg>
@@ -231,7 +231,7 @@ export default function Level291({ lang, solved, onSolved, onMistake, onProgress
             ? fa
               ? "دیوار کامل شد!"
               : "The wall is complete!"
-            : `${fa ? "آجر را روی ردیف خالی بگذار؛" : "Drop a brick on the empty row;"} ${currentRow === 0 ? (fa ? "اول از پایین." : "bottom first.") : currentRow === 1 ? (fa ? "حالا وسط." : "now the middle.") : (fa ? "حالا ردیف بالا." : "now the top row.")}`}
+            : `${fa ? "" : ""} ${currentRow === 0 ? (fa ? "" : "") : currentRow === 1 ? (fa ? "" : "") : (fa ? "" : "")}`}
         </p>
       </div>
 

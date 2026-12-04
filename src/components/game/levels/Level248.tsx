@@ -202,8 +202,8 @@ export default function Level248({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#546E7A]">
           {moved
             ? fa
-              ? "حسگر آرام گرفت؛ حالا دکمهٔ تأیید را بزن."
-              : "The sensor is calm now; press confirm."
+              ? ""
+              : ""
             : fa
               ? "بخارِ کتری بی‌خطر است ولی حسگر نمی‌داند! آن را جابه‌جا کن."
               : "Kettle steam is harmless, but the sensor can't tell! Relocate it."}

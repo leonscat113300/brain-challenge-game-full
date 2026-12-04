@@ -180,11 +180,6 @@ export default function Level56({ lang, solved, onSolved, onMistake, onProgress,
       </svg>
 
       {/* caption chip */}
-      {picked === null && !done && (
-        <div className="absolute top-[3%] left-1/2 -translate-x-1/2 rounded-full border-[3px] border-[#3B2E5A] bg-[#FAFAFA] px-4 py-1 text-xs font-bold text-[#3B2E5A] shadow-[0_3px_0_rgba(59,46,90,0.25)]">
-          {lang === "fa" ? "یک مسیر را لمس کن" : "Tap a path"}
-        </div>
-      )}
     </Scene>
   );
 }

@@ -311,11 +311,6 @@ export default function Level567({ lang, solved, onSolved, onMistake, onProgress
       })}
 
       {/* task chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(44)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #C9A227", color: "#6d5c00" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "روی قطعه بزن تا بچرخد؛ بعد بکش و در شکاف رها کن." : "Tap a piece to rotate it; drag and drop it into the gap."}
-        </span>
-      </div>
 
       {/* toast bubble */}
       {toast && (
@@ -334,8 +329,8 @@ export default function Level567({ lang, solved, onSolved, onMistake, onProgress
               ? "قطعهٔ درست با چرخشِ درست، پل را کامل کرد؛ خرگوش هم رد شد!"
               : "The right piece, at the right rotation, completed the bridge — the rabbit crossed!"
             : fa
-              ? "قطعهٔ هم‌شکلِ شکاف را پیدا کن و با چرخش درست جا بده."
-              : "Find the piece shaped like the gap and fit it with the right rotation."}
+              ? ""
+              : ""}
         </p>
       </div>
 

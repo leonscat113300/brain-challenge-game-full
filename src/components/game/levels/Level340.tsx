@@ -175,20 +175,22 @@ export default function Level340({ lang, solved, onSolved, onMistake, onProgress
       ))}
 
       {/* answer hint chip */}
+      {!allProbed && (
       <div className="absolute z-30 flex justify-center" style={{ left: 0, right: 0, bottom: "4.5%" }}>
-        <span className="rounded-full px-4 py-1.5 text-xs font-black" style={{ background: allProbed ? "#7FCB8F" : "#2A3A55", color: allProbed ? "#1B2630" : "#E8DCCE", border: "2px solid #26343B" }} aria-hidden>
+        <span className="rounded-full px-4 py-1.5 text-xs font-black" style={{ background: "#2A3A55", color: "#E8DCCE", border: "2px solid #26343B" }} aria-hidden>
           {fa
-            ? allProbed ? "حالا سردترین سیاره را انتخاب کن!" : `کاوشگرها: ${Object.keys(probed).length}/3`
-            : allProbed ? "Now pick the coldest planet!" : `Probes: ${Object.keys(probed).length}/3`}
+            ? `کاوشگرها: ${Object.keys(probed).length}/3`
+            : `Probes: ${Object.keys(probed).length}/3`}
         </span>
       </div>
+      )}
 
       {/* caption */}
       <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
         <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
           {done
             ? fa ? "سیارهٔ صورتی با ۸۵− درجه سردترین بود!" : "The pink planet at −85° was the coldest!"
-            : fa ? "روی هر سیاره بزن تا کاوشگر دما را بفرستد." : "Tap each planet to send a temperature probe."}
+            : fa ? "" : ""}
         </p>
       </div>
 

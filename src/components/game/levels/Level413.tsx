@@ -372,11 +372,11 @@ export default function Level413({ lang, solved, onSolved, onMistake, onProgress
               : "The thief came in through the half-open window!"
             : curtainOpen
               ? fa
-                ? "پنجره نیمه‌باز است! روی پنجره ضربه بزن"
-                : "The window is half-open! Tap the window"
+                ? ""
+                : ""
               : fa
-                ? "هیچ ردپایی روی زمین نیست! پردهٔ پنجره را کنار بکش"
-                : "No footprints on the floor! Drag the window curtain aside"}
+                ? ""
+                : ""}
         </p>
       </div>
 

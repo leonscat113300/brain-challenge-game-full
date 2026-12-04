@@ -336,8 +336,8 @@ export default function Level529({ lang, solved, onSolved, onMistake, onProgress
               ? "۵ و ۸ را در ماشین جمع گذاشتم؛ ۱۳ در دنباله نشست!"
               : "I fed 5 and 8 into the sum machine; 13 completed the trail!"
             : fa
-              ? "کارت‌های ۵ و ۸ را روی سینی‌های ماشین بگذار."
-              : "Drag the 5 and 8 cards onto the machine's trays."}
+              ? ""
+              : ""}
         </p>
       </div>
 

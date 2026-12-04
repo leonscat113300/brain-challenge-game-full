@@ -389,7 +389,7 @@ export default function Level357({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "قورباغه با پل سنگی از رودخانه عبور کرد!" : "The frog crossed the river on its stone bridge!"
             : pathLit
               ? fa ? "پل سنگی نورانی شد؛ قورباغه در حال پریدن است..." : "The stone path is lit; the frog is hopping across..."
-              : fa ? "سنگ‌های نورانی را به ترتیب روی رودخانه بکش: اول جایگاه نزدیک‌تر، بعد دورتر." : "Drag the glowing stones onto the river in order: nearest spot first, then farther."}
+              : fa ? "" : ""}
         </p>
       </div>
 

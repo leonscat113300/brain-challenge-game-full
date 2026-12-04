@@ -235,8 +235,8 @@ export default function Level273({ lang, solved, onSolved, onMistake, onProgress
                   : "The cat is climbing down the ladder..."
                 : placed
                   ? fa
-                    ? "حالا روی گربه بزن تا پایین بیاید."
-                    : "Now tap the cat to bring it down."
+                    ? ""
+                    : ""
                   : fa
                     ? "نردبان را به دیوار زیر پشت‌بام تکیه بده."
                     : "Drag the ladder and lean it on the wall."}

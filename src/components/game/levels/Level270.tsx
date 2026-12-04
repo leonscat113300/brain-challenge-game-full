@@ -253,11 +253,11 @@ export default function Level270({ lang, solved, onSolved, onMistake, onProgress
                   : "The light turned green!"
                 : both
                   ? fa
-                    ? "حالا دکمهٔ عبور را فشار بده."
-                    : "Now press the crossing button."
+                    ? ""
+                    : ""
                   : fa
-                    ? "هر سر سیم را به ترمینال هم‌رنگش بکش."
-                    : "Drag each wire end onto its matching terminal."}
+                    ? ""
+                    : ""}
         </p>
       </div>
 

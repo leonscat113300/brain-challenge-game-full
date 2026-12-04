@@ -327,11 +327,11 @@ export default function Level387({ lang, solved, onSolved, onMistake, onProgress
               : "The spell is broken and the castle is free!"
             : blownCount === 0
               ? fa
-                ? "به ترتیب نشان‌های رنگی روی دیوار، شمع‌ها را خاموش کن!"
-                : "Blow out the candles in the wall badge order!"
+                ? ""
+                : ""
               : fa
-                ? "آفرین! ادامه بده، به ترتیب نشان‌ها."
-                : "Well done! Keep going in the badge order."}
+                ? ""
+                : ""}
         </p>
       </div>
 

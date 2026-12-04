@@ -156,7 +156,7 @@ export default function Level334({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DCCE]">
           {done
             ? fa ? "سیارهٔ بنفش ۶ حلقه داشت؛ قهرمان حلقه‌ها!" : "The purple planet had 6 rings; the ring champion!"
-            : fa ? "حلقه‌های هر سیاره را بشمار و بیشترین را انتخاب کن." : "Count each planet's rings and pick the most."}
+            : fa ? "" : ""}
         </p>
       </div>
 

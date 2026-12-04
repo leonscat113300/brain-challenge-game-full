@@ -243,7 +243,7 @@ export default function Level307({ lang, solved, onSolved, onMistake, onProgress
               ? ""
               : docked
                 ? fa ? "در حال باز شدن..." : "Opening..."
-                : fa ? "کارت را روی دستگاه در مناسب بگذار." : "Place the card on the matching door's reader."}
+                : fa ? "" : ""}
         </p>
       </div>
 

@@ -94,7 +94,7 @@ export default function Level447({ lang, solved, onSolved, onMistake, onProgress
       return;
     }
     if (d.everMoved && Math.abs(total) >= 14) {
-      guide({ fa: "نیم‌دور بچرخان!", en: "Give it a half turn!" });
+      guide({ fa: "", en: "" });
     }
   });
 
@@ -115,7 +115,7 @@ export default function Level447({ lang, solved, onSolved, onMistake, onProgress
     if (frozen) return;
     if (opened) return;
     wrong({
-      fa: "اول سر مجسمه را بچرخان!",
+      fa: "",
       en: "Turn the statue's head first!",
     });
   }
@@ -270,7 +270,7 @@ export default function Level447({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: 0, right: 0, top: "14%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E0A25C", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#8C5A10]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}
@@ -287,11 +287,11 @@ export default function Level447({ lang, solved, onSolved, onMistake, onProgress
               : "The key was inside the head compartment! 🗝️"
             : opened
               ? fa
-                ? "کلید بالا آمد؛ لمسش کن!"
-                : "The key popped up; tap it!"
+                ? ""
+                : ""
               : fa
-                ? "کلید مخفی داخل مجسمه است؛ سر مجسمه را بچرخان."
-                : "The hidden key is inside the statue; turn the statue's head."}
+                ? ""
+                : ""}
         </p>
       </div>
 

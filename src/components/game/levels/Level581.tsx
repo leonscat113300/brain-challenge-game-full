@@ -75,17 +75,17 @@ const NOT_CONCLUSIVE = {
 const WRONG_BULB = { fa: "این چراغ آن کلید نیست!", en: "That bulb isn't that switch's!" };
 
 const QUESTIONS = [
-  { fa: "چراغِ کلید ۱ کدام است؟ لمسش کن", en: "Which bulb is switch 1's? Tap it" },
-  { fa: "و چراغ کلید ۲؟", en: "And switch 2's bulb?" },
-  { fa: "و کلید ۳؟", en: "And switch 3?" },
+  { fa: "", en: "" },
+  { fa: "", en: "" },
+  { fa: "", en: "" },
 ];
 
 const PLAN_STEPS = [
-  { fa: "کلید ۱ را روشن کن", en: "Switch 1 on" },
-  { fa: "صبر کن تا گرم شود", en: "Wait for warmth" },
-  { fa: "خاموشش کن", en: "Switch it off" },
-  { fa: "کلید ۲ را روشن کن", en: "Switch 2 on" },
-  { fa: "وارد اتاق شو", en: "Enter the room" },
+  { fa: "", en: "" },
+  { fa: "", en: "" },
+  { fa: "", en: "" },
+  { fa: "", en: "" },
+  { fa: "", en: "" },
 ];
 
 type BulbState = "lit" | "warm" | "cold";
@@ -524,20 +524,8 @@ export default function Level581({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* riddle chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: "2.6%", margin: "0 auto", width: "fit-content", zIndex: 17, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #7FC8C0", color: "#1f4a46" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "فقط یک بار وارد شو؛ اول نقشهٔ استاد را اجرا کن" : "Enter only once; first replay the master's plan"}
-        </span>
-      </div>
 
       {/* sequential master question chip (identify phase) */}
-      {showQuestion && (
-        <div key={`q${qIndex}`} className="pointer-events-none absolute" style={{ left: 0, right: 0, top: "8.4%", margin: "0 auto", width: "fit-content", zIndex: 18, whiteSpace: "nowrap", animation: "pop-in .3s ease both" }} role="status">
-          <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #F2B27D", color: "#1f4a46" }} dir={fa ? "rtl" : "ltr"}>
-            {fa ? QUESTIONS[qIndex].fa : QUESTIONS[qIndex].en}
-          </span>
-        </div>
-      )}
 
       {/* the three lever buttons */}
       {LEVER_Y.map((ly, i) => (
@@ -665,8 +653,8 @@ export default function Level581({ lang, solved, onSolved, onMistake, onProgress
                 ? QUESTIONS[qIndex].fa
                 : QUESTIONS[qIndex].en
               : fa
-                ? "کلید ۱ را روشن کن، صبر کن، خاموش کن؛ بعد کلید ۲ و وارد شو."
-                : "Switch 1 on, wait, off; then switch 2 and enter."}
+                ? ""
+                : ""}
         </p>
       </div>
 
