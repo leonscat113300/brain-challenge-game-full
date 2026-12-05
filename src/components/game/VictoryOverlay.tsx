@@ -4,10 +4,9 @@ import React, { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Map, RotateCcw, ArrowLeft, ArrowRight } from "lucide-react";
 import { useGameStore, TOTAL_LEVELS } from "@/lib/game/store";
-import { getLevel } from "@/lib/game/levels";
 import { sfx } from "@/lib/game/audio";
 import { tr } from "@/lib/game/i18n";
-import { num, bi, vibrate } from "@/lib/game/utils";
+import { num, vibrate } from "@/lib/game/utils";
 
 const COLORS = ["#FFD154", "#1EC8CF", "#FF6B81", "#4CAF50", "#6C4AB6"];
 
@@ -84,7 +83,6 @@ function VictoryCard({
   const lang = useGameStore((s) => s.lang);
   const [count, setCount] = useState(0);
 
-  const level = getLevel(levelId);
   const isLast = levelId >= TOTAL_LEVELS;
   const nextLevelId = Math.min(TOTAL_LEVELS, levelId + 1);
 
@@ -125,10 +123,9 @@ function VictoryCard({
           <span className="text-2xl font-black text-white">{tr(lang, "victory")}</span>
         </div>
 
-        {/* scrollable body: raises the full-solution block higher inside the card and
-            keeps every line of it fully within the card on short screens (same
-            responsive pattern as the hints sheet). On normal screens the layout
-            is unchanged. */}
+        {/* scrollable body: keeps every element fully within the card on short
+            screens (same responsive pattern as the hints sheet). On normal
+            screens the layout is unchanged. */}
         <div className="min-h-0 overflow-y-auto game-scroll">
           <div className="mt-3 text-lg font-extrabold text-[#6C4AB6]">{isLast ? tr(lang, "lastLevelDone") : tr(lang, "brilliant")}</div>
 
@@ -137,13 +134,6 @@ function VictoryCard({
             <Star filled={stars >= 1} delay={0.35} />
             <Star filled={stars >= 2} delay={0.55} />
             <Star filled={stars >= 3} delay={0.75} />
-          </div>
-
-          {/* answer — full solution text: positioned higher inside the card; box,
-              padding, font and colors untouched */}
-          <div className="rounded-2xl bg-[#FFF3D6] border-[3px] border-[#E8A81C] px-4 py-2.5 text-[#3B2E5A]">
-            <span className="font-extrabold text-[#B97E0A]">{tr(lang, "showAnswer")} </span>
-            <span className="font-bold leading-7">{bi(level.solution, lang)}</span>
           </div>
 
           {/* coins */}
