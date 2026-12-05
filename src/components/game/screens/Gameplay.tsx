@@ -377,7 +377,7 @@ function GameplaySession({ levelId }: { levelId: number }) {
                       ? bi(level.hints[0], lang)
                       : tier === 2
                         ? bi(level.hints[1], lang)
-                        : ""; /* in-game solution hint text removed by request (victory screen still shows the answer) */
+                        : bi(level.hints[2], lang); /* tier 3 = full solution: the level's official verified solution text */
                   return (
                     <div key={tier} className={`rounded-2xl border-[3px] border-[#3B2E5A] px-4 py-3 ${isUsed ? "bg-[#DFF3E1]" : "bg-[#F3F0FA]"}`}>
                       <div className="flex items-center justify-between gap-2">
