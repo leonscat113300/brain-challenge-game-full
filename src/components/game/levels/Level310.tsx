@@ -139,17 +139,6 @@ export default function Level310({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </PlanetTap>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "زحل! حلقه‌هایش را ببین!" : "Saturn! Look at its rings!"
-            : picked
-              ? ""
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

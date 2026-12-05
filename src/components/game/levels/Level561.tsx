@@ -29,7 +29,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#4A2C6D", "#9575CD", "#FFD154", "#B39DDB"];
 
 /* letters in reading order; RTL rendering → index 0 is the RIGHTMOST box */
@@ -279,19 +278,6 @@ export default function Level561({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4A2C6D]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "حرف «ن» پایانِ «پایان» است و هرگز در «آغاز» نیست!"
-              : "Letter Nun ends 'payan' — and never appears in 'aghaaz'!"
-            : fa
-              ? `${num(2, fa ? "fa" : "en")} واژه روی دیوار است؛ حرفی را انتخاب کن که همیشه در پایان می‌آید.`
-              : `${num(2, fa ? "fa" : "en")} words hang on the wall — pick the letter always found at the end.`}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

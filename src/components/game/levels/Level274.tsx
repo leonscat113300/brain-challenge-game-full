@@ -169,19 +169,6 @@ export default function Level274({ lang, solved, onSolved, onMistake, onProgress
         ))}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A1F]">
-          {done
-            ? fa
-              ? "این مغازه هنوز باز است!"
-              : "This shop is still open!"
-            : fa
-              ? "به چراغ داخل و کرکرهٔ هر مغازه نگاه کن."
-              : "Check each shop's light and its shutter."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

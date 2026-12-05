@@ -274,19 +274,6 @@ export default function Level364({ lang, solved, onSolved, onMistake, onProgress
         );
       })}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa
-              ? "دروازه باز شد! 🗝️✨"
-              : "The gate is open! 🗝️✨"
-            : fa
-              ? "کدام کلید دروازهٔ قلعه را باز می‌کند؟ دندانه‌ها را با قفل مقایسه کن!"
-              : "Which key opens the castle gate? Compare the teeth with the lock!"}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

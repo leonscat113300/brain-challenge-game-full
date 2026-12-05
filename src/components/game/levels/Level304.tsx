@@ -139,19 +139,6 @@ export default function Level304({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "ستاره پشت سیاره پیدا شد!" : "The star was found behind the planet!"
-            : found
-              ? ""
-              : zoomed
-                ? fa ? "" : "" /* directive caption removed by request */
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

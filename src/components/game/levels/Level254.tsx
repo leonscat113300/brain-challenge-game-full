@@ -204,13 +204,6 @@ export default function Level254({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {fa ? "کارت هر تاکسی را با نشانی کتابخانه مطابق کن." : "Match each taxi's route card with the library address."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

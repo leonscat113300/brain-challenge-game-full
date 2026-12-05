@@ -50,7 +50,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#2A5C5A", "#E0A62B", "#FFD154", "#B0BEC5"];
 
 type Content = "gold" | "silver" | "empty";
@@ -529,23 +528,6 @@ export default function Level576({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F2E3C4]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "یک برداشت، سه نتیجه — استنتاج کامل شد!"
-              : "One draw, three truths — fully deduced!"
-            : reveal
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? "از یکی از جعبه‌ها برداشت کن."
-                : "Draw one object from one of the crates."}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

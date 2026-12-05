@@ -32,7 +32,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#8D6E63", "#7CB56B"];
 
 const INK = "#3E2723";
@@ -185,19 +184,6 @@ export default function Level440({ lang, solved, onSolved, onMistake, onProgress
           </div>
         </div>
       ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "امضای اصلی، کپی‌ها را رسوا کرد! 📜"
-              : "The real signature exposed the fakes! 📜"
-            : fa
-              ? "سند اصلی میان کپی‌ها گم شده؛ امضایش را با نمونه مقایسه کن."
-              : "The real document hides among copies; compare signatures with the sample."}
-        </p>
-      </div>
 
       {/* celebration */}
       {stamped && (

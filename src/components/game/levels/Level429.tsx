@@ -30,7 +30,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.6)" };
 const CONFETTI_COLORS = ["#FFD154", "#4DB6AC", "#F48FB1", "#7CB56B"];
 const CARS_POS = [
   { x: 250, y: 358 },
@@ -271,23 +270,6 @@ export default function Level429({ lang, solved, onSolved, onMistake, onProgress
           </svg>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E5B50]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "خودروی دوم فرار کرده بود؛ آج لاستیکش جور بود! 🚗💨"
-              : "Car 2 was the getaway car; its tread matched! 🚗💨"
-            : picked === 1
-              ? fa
-                ? "آفرین! آج خودروی دوم با رد پارکینگ جور بود."
-                : "Great! Car 2's tread matched the parking-lot track."
-              : fa
-                ? "رد لاستیک از جای خالی تا دروازه کشیده شده؛ آج کدام خودرو با آن جور است؟"
-                : "A tire track runs from the empty spot to the gate; which car's tread matches it?"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -465,19 +465,6 @@ export default function Level479({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#CBB8E8]" style={{ textShadow: "0 1px 3px rgba(10,5,30,.85)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "موتورهای کناری را هم‌زمان روشن کردم تا سفینه از مسیر کشش خارج شود."
-              : "I fired both side engines at once so the ship left the pull path."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

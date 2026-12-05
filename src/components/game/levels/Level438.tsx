@@ -34,7 +34,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.5)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#8D6E63", "#7CB56B"];
 
 type PhotoStage = "empty" | "dark" | "clear";
@@ -278,23 +277,6 @@ export default function Level438({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#C9D4F2]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {celebrate
-            ? fa
-              ? "از تاریکی، سرنخ بیرون آمد! 🔍"
-              : "The clue came out of the darkness! 🔍"
-            : flashOn
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

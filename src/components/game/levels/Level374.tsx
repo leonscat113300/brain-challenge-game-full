@@ -22,7 +22,6 @@ import { Scene, sfx, useDragMove, type DragState } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const LOCK_X = 70;
 const ASIDE_PX = 158;
@@ -308,23 +307,6 @@ export default function Level374({ lang, solved, onSolved, onProgress, hintPulse
         >
           <TreeArt flip />
         </button>
-      </div>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8F3E4]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "دروازهٔ جنگل پیدا شد!"
-              : "The forest gate is found!"
-            : revealed
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
       </div>
 
       {/* celebration */}

@@ -26,7 +26,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const AMBIENT = [
   { x: 200, y: 90 },
@@ -268,19 +267,6 @@ export default function Level369({ lang, solved, onSolved, onMistake, onProgress
         className="absolute rounded-full border-none bg-transparent p-0"
         style={{ left: `${pctX(620)}%`, top: `${pctY(246)}%`, width: "17%", aspectRatio: "1.15 / 1", transform: "translate(-50%, -50%)", zIndex: 18, pointerEvents: stage >= 2 ? "none" : "auto", cursor: "pointer" }}
       />
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={CAPTION_STYLE}>
-          {done
-            ? fa ? "روح ناپدید شد و در باز شد! 🏮✨" : "The ghost vanished and the door opened! 🏮✨"
-            : stage === 0
-              ? fa ? "" : ""
-              : stage === 1
-                ? fa ? "فتیله جرقه می‌زند..." : "The wick is sparking..."
-                : fa ? "نور گرم پخش می‌شود و روح محو می‌شود..." : "Warm light spreads and the ghost fades away..."}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -23,7 +23,6 @@ import { Scene, sfx, useDragMove } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const FRAME_HOME = { x: 330, y: 225 };
 const FRAME_HOOK = { x: 330, y: 88 };
@@ -295,23 +294,6 @@ export default function Level398({ lang, solved, onSolved, onProgress, hintPulse
           </button>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "پیدایش کردی!"
-              : "Found you!"
-            : lifted
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

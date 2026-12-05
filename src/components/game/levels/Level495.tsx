@@ -301,19 +301,6 @@ export default function Level495({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#AFC4B6]" style={{ textShadow: "0 1px 3px rgba(6,12,10,.85)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "ستاره را نزدیک بردم و سیاره با نور طلایی جان گرفت."
-              : "I carried the star close and the planet came alive with golden light."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

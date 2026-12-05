@@ -242,21 +242,6 @@ export default function Level315({ lang, solved, onSolved, onMistake, onProgress
         );
       })}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF3D6]">
-          {done
-            ? fa ? "نوش جان، موجود فضایی!" : "Yum, happy alien!"
-            : eating
-              ? fa ? "در حال خوردن..." : "Eating..."
-              : fed
-                ? ""
-                : snackOut
-                  ? fa ? "" : ""
-                  : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

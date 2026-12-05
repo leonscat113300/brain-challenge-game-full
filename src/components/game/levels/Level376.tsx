@@ -23,7 +23,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const FAIRY_BASE = { x: 330, y: 240 };
 const SLOTS = [
@@ -306,35 +305,6 @@ export default function Level376({ lang, solved, onSolved, onProgress, hintPulse
             <path d="M7 0 L8.6 4.4 L14 7 L8.6 9.6 L7 14 L5.4 9.6 L0 7 L5.4 4.4 Z" fill={["#FFE082", "#B3E5FC", "#F8BBD0", "#7FCB8F", "#FFE082", "#E8DFFB"][i]} />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#DCD2F5]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "پری ماه را لمس کرد!"
-              : "The fairy touched the moon!"
-            : moonAwake
-              ? fa
-                ? "ماه بیدار شد و لبخند می‌زند!"
-                : "The moon woke up and smiles!"
-              : stackedCount === 3
-                ? fa
-                  ? "برج ابر آماده است؛ پری به سوی ماه می‌پرد!"
-                  : "The cloud tower is ready; the fairy leaps moonward!"
-                : stackedCount === 2
-                  ? fa
-                    ? ""
-                    : ""
-                  : stackedCount === 1
-                    ? fa
-                      ? ""
-                      : ""
-                    : fa
-                      ? ""
-                      : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

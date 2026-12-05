@@ -33,7 +33,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#8D6E63", "#7CB56B"];
 
 const ANSWER = "C";
@@ -215,19 +214,6 @@ export default function Level528({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "24%", top: "94.5%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "فقط شیر سبز باز بود؛ ظرف C زودتر پر شد!"
-              : "Only the green valve was open; container C filled first!"
-            : fa
-              ? "بعضی شیرها بسته‌اند." /* directive clause removed by request */
-              : "Some valves are closed."}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

@@ -25,7 +25,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const BOARD = { x0: 452, y0: 46, w: 376, h: 378 };
 const STAR_C = { x: 622, y: 218 };
@@ -405,23 +404,6 @@ export default function Level383({ lang, solved, onSolved, onMistake, onProgress
           <WizardArt cheer={cheer} />
         </svg>
       </button>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p dir={fa ? "rtl" : "ltr"} className="text-center text-xs font-black text-[#5A4676]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "ستارهٔ پنج‌پر کامل شد!"
-              : "The five-point star is complete!"
-            : tracing
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

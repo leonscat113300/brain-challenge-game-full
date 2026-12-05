@@ -34,7 +34,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.55)" };
 
 const DROPS = [
   { x: 300, y: 380 },
@@ -408,27 +407,6 @@ export default function Level423({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 10 1 L 12 7 L 18 7.5 L 13.5 11.5 L 15 17.5 L 10 14 L 5 17.5 L 6.5 11.5 L 2 7.5 L 8 7 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="1.4" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "رد خون تا دریچهٔ کف می‌آمد! 🔦"
-              : "The blood trail led to the floor hatch! 🔦"
-            : allRevealed
-              ? fa
-                ? ""
-                : ""
-              : revealedCount > 0
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

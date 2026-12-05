@@ -151,15 +151,6 @@ export default function Level334({ lang, solved, onSolved, onMistake, onProgress
         />
       ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "سیارهٔ بنفش ۶ حلقه داشت؛ قهرمان حلقه‌ها!" : "The purple planet had 6 rings; the ring champion!"
-            : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

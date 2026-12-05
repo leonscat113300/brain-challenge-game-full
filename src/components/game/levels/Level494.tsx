@@ -289,19 +289,6 @@ export default function Level494({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#D8CFE6]" style={{ textShadow: "0 1px 3px rgba(16,10,22,.85)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "دروازه را روی سایه‌اش گذاشتم؛ دو بُعد یکی شدند و شخصیت گذشت."
-              : "I set the gate on its shadow; the dimensions merged and the hero passed through."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

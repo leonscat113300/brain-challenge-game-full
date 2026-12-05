@@ -186,19 +186,6 @@ export default function Level253({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {green
-            ? fa
-              ? "علامت عبور سبز شد؛ عابر در حال گذر است!"
-              : "Walk sign is green; the pedestrian is crossing!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

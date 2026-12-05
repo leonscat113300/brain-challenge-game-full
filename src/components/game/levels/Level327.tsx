@@ -233,15 +233,6 @@ export default function Level327({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "موجود فضایی صدای زمین را شنید!" : "The alien hears Earth now!"
-            : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -33,7 +33,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#8D6E63", "#7CB56B"];
 
 /* chocolate palette */
@@ -372,19 +371,6 @@ export default function Level517({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "27%", top: "94%", width: "52%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "شکلات ۰٫۹ با ۹۰ خانه از شکلات ۰٫۸۹ با ۸۹ خانه بزرگ‌تر بود؛ نُه‌صدم برنده شد!"
-              : "The 0.9 bar with 90 squares beat the 0.89 bar with 89; nine-tenths wins!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

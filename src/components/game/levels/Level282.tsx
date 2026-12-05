@@ -126,21 +126,6 @@ export default function Level282({ lang, solved, onSolved, onMistake, onProgress
         ))}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E5A32]">
-          {done
-            ? fa
-              ? "این ماشین بیشترین بنزین را دارد!"
-              : "This car has the most fuel!"
-            : pumped
-              ? ""
-              : fa
-                ? "عقربهٔ نمایشگر هر ماشین را با هم مقایسه کن."
-                : "Compare the needles on each car's gauge."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

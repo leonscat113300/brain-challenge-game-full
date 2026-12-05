@@ -27,7 +27,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const BEAM_Y = 200;
 const PRISM_HOME = { x: 450, y: 302 };
@@ -292,23 +291,6 @@ export default function Level392({ lang, solved, onSolved, onMistake, onProgress
           </button>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "رنگین‌کمان ساخته شد!"
-              : "The rainbow is made!"
-            : locked
-              ? fa
-                ? "رنگین‌کمان ساخته شد!"
-                : "The rainbow is made!"
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

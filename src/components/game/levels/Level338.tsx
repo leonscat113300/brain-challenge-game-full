@@ -300,21 +300,6 @@ export default function Level338({ lang, solved, onSolved, onMistake, onProgress
         </span>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "پرتاب موفق! موشک به آسمان رسید." : "Liftoff! The rocket reached the sky."
-            : lift > 0
-              ? fa ? "پرتاب!" : "Liftoff!"
-              : capDone
-                ? fa ? "دریچه سفت شد؛ آمادهٔ پرتاب!" : "Cap sealed; ready for launch!"
-                : allFins
-                  ? fa ? "" : ""
-                  : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

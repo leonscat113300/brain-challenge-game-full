@@ -281,17 +281,6 @@ export default function Level360({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "اژدها از غار بیرون آمد و خوشحال است!" : "The dragon came out and is so happy!"
-            : placed
-              ? fa ? "سنگ کنار رفت! اژدها دارد می‌آید بیرون..." : "The rock is aside! The dragon is coming out..."
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

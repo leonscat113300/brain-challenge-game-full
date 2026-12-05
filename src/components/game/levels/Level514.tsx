@@ -22,7 +22,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#B26A00", "#7CB56B"];
 
 const PEDS = [
@@ -440,19 +439,6 @@ export default function Level514({ lang, solved, onSolved, onMistake, onProgress
             </span>
           </div>
         )}
-
-        {/* caption */}
-        <div className="absolute" style={{ left: "20%", top: "92%", width: "60%" }} aria-hidden>
-          <p className="text-center text-xs font-black text-[#6B573D]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-            {frozen
-              ? fa
-                ? `${num(3, lang)}، ${num(4, lang)}، ${num(5, lang)}، ${num(6, lang)} ضلع — همه سر جایشان نشستند!`
-                : "3, 4, 5, 6 sides — everyone is in the right spot!"
-              : fa
-                ? ""
-                : ""}
-          </p>
-        </div>
 
         {/* celebration */}
         {celebrate && (

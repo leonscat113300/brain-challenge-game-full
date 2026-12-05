@@ -232,19 +232,6 @@ export default function Level288({ lang, solved, onSolved, onMistake, onProgress
       {/* counter */}
       <div className="absolute inset-x-0 bottom-0 h-[8%]" style={{ background: "#C9A06B", borderTop: "6px solid #9C7A4E" }} aria-hidden />
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A1F]">
-          {done
-            ? fa
-              ? "دقیق ۱۸! مغازه‌دار خوشحال شد."
-              : "Exactly 18! The shopkeeper is happy."
-            : fa
-              ? "سکه‌ها را طوری بینداز که دقیقاً ۱۸ شود."
-              : "Drop coins so they add up to exactly 18."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

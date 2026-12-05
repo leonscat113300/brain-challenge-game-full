@@ -28,7 +28,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#B87333", "#D89A5B", "#FFD154", "#8C5A2B"];
 
 const BOX_L = 320;
@@ -270,15 +269,6 @@ export default function Level571({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </button>
 
-      {/* hatch-open caption */}
-      {hatchMsg && (
-        <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(196)}%`, margin: "0 auto", width: "fit-content", zIndex: 30, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
-          <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #B87333", color: "#6B4A2B" }} dir={fa ? "rtl" : "ltr"}>
-            {fa ? "دریچه باز شد!" : "The hatch is open!"}
-          </span>
-        </div>
-      )}
-
       {/* the ball */}
       {ballOut && (
         <div
@@ -306,19 +296,6 @@ export default function Level571({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A2B]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "اهرم را کشیدی و جعبه را برگرداندی؛ توپ آزاد شد!"
-              : "You pulled the lever and flipped the box — the ball is free!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

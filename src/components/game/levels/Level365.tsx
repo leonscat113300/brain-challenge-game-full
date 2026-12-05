@@ -337,23 +337,6 @@ export default function Level365({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#2E5B39]" style={{ textShadow: "0 1px 3px rgba(255,255,255,.5)" }}>
-          {done
-            ? fa
-              ? "پری پرواز کرد! 🧚✨"
-              : "The fairy flies! 🧚✨"
-            : !boxOpen
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

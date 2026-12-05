@@ -32,7 +32,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#8D6E63", "#7CB56B"];
 const DAYS = Array.from({ length: 30 }, (_, i) => i + 1);
 const MARKED = [3, 7, 12];
@@ -292,19 +291,6 @@ export default function Level443({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "26%", top: "92%", width: "48%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? `روزهای ${num(3, lang)}، ${num(7, lang)} و ${num(12, lang)} رمز گاوصندوق بودند! 🔓`
-              : `Days ${num(3, lang)}, ${num(7, lang)} and ${num(12, lang)} were the safe code! 🔓`
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

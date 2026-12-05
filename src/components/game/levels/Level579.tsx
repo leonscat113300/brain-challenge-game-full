@@ -43,7 +43,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#2A5C5A", "#8C5A2B", "#FFD154", "#CFE0DC"];
 
 const NUDGE_MSG = { fa: "", en: "" };
@@ -373,19 +372,6 @@ export default function Level579({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E3D3AC]" dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "هر کلمه در آینه، با یک چرخش رازش باز می‌شود."
-              : "Every word in the mirror reveals its secret with one flip."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

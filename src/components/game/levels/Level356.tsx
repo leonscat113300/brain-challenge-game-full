@@ -277,17 +277,6 @@ export default function Level356({ lang, solved, onSolved, onMistake, onProgress
         </span>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33513C]">
-          {done
-            ? fa ? "پری کوچک آزاد شد و پرواز کرد!" : "The little fairy is free and flying!"
-            : allOpen
-              ? fa ? "" : ""
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

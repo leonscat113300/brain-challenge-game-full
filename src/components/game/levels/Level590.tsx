@@ -27,7 +27,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#8E3B46", "#7CB56B", "#FFD154", "#E8A8B8"];
 
 const OVER_TOAST = { fa: "مجموع از ۳۰ بیشتر شد!", en: "The sum went over 30!" };
@@ -332,19 +331,6 @@ export default function Level590({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#3E5530]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? `${num(10, "fa")} و ${num(5, "fa")} و ${num(15, "fa")} — معما با هر سه شرط جواب داد!`
-              : "10, 5 and 15 — the riddle answered all three conditions!"
-            : fa
-              ? "اندازهٔ هر عدد را با پله‌ها تنظیم کن؛ شخصیت کوچک پایهٔ نسبت‌هاست."
-              : "Tune each number with the steppers; the small character is the base of both ratios."}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

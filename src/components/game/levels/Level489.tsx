@@ -526,19 +526,6 @@ export default function Level489({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#D9C7F0]" style={{ textShadow: "0 1px 3px rgba(12,4,24,.85)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? ""
-              : ""
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

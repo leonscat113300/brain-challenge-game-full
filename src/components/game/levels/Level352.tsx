@@ -286,23 +286,6 @@ export default function Level352({ lang, solved, onSolved, onMistake, onProgress
         </button>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33513C]">
-          {done
-            ? fa
-              ? "درخت جادویی دوباره سبز شد!"
-              : "The magic tree is green again!"
-            : splash
-              ? fa
-                ? "آب به ریشه‌ها رسید؛ درخت جان می‌گیرد..."
-                : "Water reached the roots; the tree is waking up..."
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

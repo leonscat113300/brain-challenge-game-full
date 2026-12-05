@@ -26,7 +26,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#8E3B46", "#E0A62B", "#FFD154", "#7CB56B"];
 
 const CAKE_TOAST = { fa: "کیک با تقسیم کوچک‌تر می‌شود!", en: "Cake gets smaller when divided!" };
@@ -331,19 +330,6 @@ export default function Level588({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F3DFBC]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "دانش با بخش‌دادن بیشتر می‌شود؛ راز استاد حل شد!"
-              : "Knowledge grows when shared; the master's riddle is solved!"
-            : fa
-              ? `روی هر ${num(3, fa ? "fa" : "en")} کارت بزن و ببین تقسیم‌شدن چه اتفاقی برایش می‌اندازد.`
-              : `Tap each of the ${num(3, fa ? "fa" : "en")} cards and watch what dividing really does to it.`}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

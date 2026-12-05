@@ -140,13 +140,6 @@ export default function Level238({ lang, solved, onSolved, onMistake, onProgress
         })}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "12%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#3B2E5A]">
-          {fa ? "به ظاهر اعتماد نکن؛ عدد واحدها را مقایسه کن!" : "Don't trust the look — compare the unit counts!"}
-        </p>
-      </div>
-
       {/* bench */}
       <svg viewBox="0 0 400 30" preserveAspectRatio="none" className="absolute inset-x-0 bottom-0 w-full" style={{ height: "6%" }} aria-hidden>
         <rect width="400" height="30" fill="#C4B1D6" />

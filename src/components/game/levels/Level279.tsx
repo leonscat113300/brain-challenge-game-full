@@ -301,29 +301,6 @@ export default function Level279({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4A32]">
-          {done
-            ? fa
-              ? "عکس برج گرفته شد!"
-              : "Tower photo captured!"
-            : photo
-              ? ""
-              : aligned
-                ? fa
-                  ? "عکس گرفته شد!"
-                  : "Photo taken!"
-                : clearedBoth
-                  ? fa
-                    ? ""
-                    : ""
-                  : fa
-                    ? ""
-                    : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

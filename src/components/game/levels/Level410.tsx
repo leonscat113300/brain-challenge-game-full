@@ -29,7 +29,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#7FCB8F", "#7EA8D8"];
 const SUSPECTS = [
   { x: 180, y: 195, fa: "باغبان", en: "gardener" },
@@ -361,19 +360,6 @@ export default function Level410({ lang, solved, onSolved, onMistake, onProgress
           </button>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa ? "کیف مال نقاش بود؛ قلم‌مو و رنگش لو رفت! 🎨✨" : "The bag belongs to the painter; the brush and paint gave it away! 🎨✨"
-            : placed
-              ? fa ? "آفرین! کیف را به صاحبش رساندی." : "Great! You returned the bag to its owner."
-              : fa
-                ? "کیف مشکوک متعلق به چه کسی است؟ وسایلش را با نشانه‌ها مقایسه کن!"
-                : "Who owns the suspicious bag? Compare its items with the suspects' clues!"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

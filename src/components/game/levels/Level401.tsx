@@ -23,7 +23,6 @@ import { Scene, sfx, useDragMove } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const RUG = { x: 430, y: 318 };
 const PEELED_RUG = { x: 636, y: 392 };
@@ -303,23 +302,6 @@ export default function Level401({ lang, solved, onSolved, onMistake, onProgress
           </button>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "جواهر پیدا شد!"
-              : "The gem is found!"
-            : peeled
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? "اتاق را بگرد؛ جواهر کجاست؟"
-                : "Search the room; where is the gem?"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

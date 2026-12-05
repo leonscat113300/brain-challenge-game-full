@@ -30,7 +30,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#9C7BD8", "#FFD154", "#E0A62B", "#43AA8B"];
 
 const FRAMES: Array<{ x: number; body: string; dark: string; hybrid: boolean }> = [
@@ -278,19 +277,6 @@ export default function Level594({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F3DFBC]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "پرترهٔ دورگه گوش و سبیل گربه داشت!"
-              : "The hybrid portrait wore cat ears and whiskers!"
-            : fa
-              ? "به گوش‌ها، سبیل‌ها و دم نگاه کن؛ یک پرتره از دو موجود ساخته شده."
-              : "Check ears, whiskers and tails; one portrait is built from two creatures."}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

@@ -122,17 +122,6 @@ export default function Level314({ lang, solved, onSolved, onMistake, onProgress
         </div>
       ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "4%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "عطارد نزدیک‌ترین سیاره به خورشید است!" : "Mercury is the closest planet to the sun!"
-            : selected
-              ? ""
-              : fa ? "جای سیاره‌ها گول‌زننده است؛ اسم‌ها را بخوان!" : "The placement lies; read the name tags!"}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

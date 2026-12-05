@@ -29,7 +29,6 @@ import type { DragState } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 /** squared distance between two elements' centers (null-safe for a) */
 function distSq(a: HTMLElement | null, b: HTMLElement): number {
@@ -528,23 +527,6 @@ export default function Level400({ lang, solved, onSolved, onMistake, onProgress
           </div>
         );
       })}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "پادشاه جادوگران پیدا شد!"
-              : "The king of the wizards is found!"
-            : stageGiving
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

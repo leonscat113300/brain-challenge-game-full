@@ -641,23 +641,6 @@ export default function Level581({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#C9E4E8]" dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "گرما، حافظهٔ کلیدها بود."
-              : "Warmth was the switches' memory."
-            : entered && phase === "identify"
-              ? fa
-                ? QUESTIONS[qIndex].fa
-                : QUESTIONS[qIndex].en
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

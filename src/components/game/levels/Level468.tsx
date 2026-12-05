@@ -31,7 +31,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#CE93D8", "#7CB56B", "#90CAF9"];
 const RED = "#E53935";
 const BLUE = "#1E88E5";
@@ -376,19 +375,6 @@ export default function Level468({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "77%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5B4470]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? ""
-              : ""
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

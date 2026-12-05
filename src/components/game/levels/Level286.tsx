@@ -196,27 +196,6 @@ export default function Level286({ lang, solved, onSolved, onMistake, onProgress
         )}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E5A32]">
-          {done
-            ? fa
-              ? "راننده راهش را پیدا کرد!"
-              : "The driver found his way!"
-            : departed
-              ? fa
-                ? "تاکسی راه افتاد..."
-                : "The taxi is moving..."
-            : aligned
-              ? fa
-                ? "نقشه با جهت ماشین هماهنگ است؛ حرکت!"
-                : "The map matches the car's heading; go!"
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

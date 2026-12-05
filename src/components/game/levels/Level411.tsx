@@ -356,23 +356,6 @@ export default function Level411({ lang, solved, onSolved, onMistake, onProgress
         )
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done || allPlaced
-            ? fa
-              ? "پیام رمزگشایی شد؛ پیام «پدر» بود! ✨"
-              : "Message decoded: it reads 'father'! ✨"
-            : placedCount > 0
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

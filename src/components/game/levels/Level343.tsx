@@ -187,15 +187,6 @@ export default function Level343({ lang, solved, onSolved, onMistake, onProgress
         </span>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "کپسول بنفش خالی بود؛ نشانگرش روی صفر بود!" : "The purple capsule was empty; its gauge read zero!"
-            : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

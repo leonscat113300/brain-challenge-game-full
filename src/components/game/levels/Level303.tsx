@@ -147,21 +147,6 @@ export default function Level303({ lang, solved, onSolved, onMistake, onProgress
         </div>
       ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "4%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "این بزرگ‌ترین سیاره است!" : "That's the biggest planet!"
-            : selected >= 0
-              ? ""
-              : scanning >= 0
-                ? fa ? "در حال اندازه‌گیری..." : "Measuring..."
-                : allMeasured
-                  ? fa ? "" : ""
-                  : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

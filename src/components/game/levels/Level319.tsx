@@ -133,17 +133,6 @@ export default function Level319({ lang, solved, onSolved, onMistake, onProgress
         );
       })}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "4%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF3D6]">
-          {done
-            ? fa ? "سایه‌اش با نور هماهنگ بود؛ فضانورد واقعی!" : "The shadow matched the light; the real astronaut!"
-            : picked >= 0
-              ? ""
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

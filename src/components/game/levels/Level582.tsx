@@ -41,7 +41,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(0,0,0,.35)" };
 const CONFETTI_COLORS = ["#2A5C5A", "#E0A62B", "#FFD154", "#E2EFED"];
 
 const CX = 450;
@@ -392,19 +391,6 @@ export default function Level582({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E2EFED]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "۱۲ با ۱، ۱۱ با ۲… روبه‌روی هم نشستند و ۱۳ شدند."
-              : "12 with 1, 11 with 2… opposite pairs that make 13."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

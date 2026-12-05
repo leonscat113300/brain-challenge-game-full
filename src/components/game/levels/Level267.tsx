@@ -276,31 +276,6 @@ export default function Level267({ lang, solved, onSolved, onMistake, onProgress
         </div>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#37474F]">
-          {done
-            ? fa
-              ? "کامیون از تونل گذشت!"
-              : "The truck made it through!"
-            : through
-              ? fa
-                ? "خسته نباشی؛ رد شد!"
-                : "It fits — through it goes!"
-              : driving
-                ? fa
-                  ? "کامیون راه افتاد..."
-                  : "The truck is rolling..."
-                : allOff
-                  ? fa
-                    ? "کامیون کوتاه شد؛ حالا عبور کن!"
-                    : "The truck is short now — off it goes!"
-                  : fa
-                    ? ""
-                    : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -163,27 +163,6 @@ export default function Level275({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A1F]">
-          {done
-            ? fa
-              ? "اتوبوس راه افتاد!"
-              : "The bus is on its way!"
-            : departing
-              ? fa
-                ? "اتوبوس دارد می‌رود..."
-                : "The bus is departing..."
-              : parked
-                ? fa
-                  ? "جاده آزاد شد؛ اتوبوس حرکت می‌کند!"
-                  : "The road is clear — the bus is moving!"
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

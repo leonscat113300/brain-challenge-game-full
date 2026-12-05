@@ -28,7 +28,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#E0A62B", "#9A2C69", "#7FD8CF"];
 
 const WIN_X = [260, 420, 580, 740];
@@ -287,19 +286,6 @@ export default function Level597({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E7CFB2]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "پرتوها از پنجرهٔ راست وارد شدند؛ سایه‌ها راست می‌گفتند!"
-              : "The rays pour from the right window — the shadows told the truth!"
-            : fa
-              ? "سایهٔ گلدان، کتاب‌ها و توپ را ببین؛ نور از کدام پنجره می‌تابد؟"
-              : "Study the shadows of the plant, books and ball; which window casts the light?"}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

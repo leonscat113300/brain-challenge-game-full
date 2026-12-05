@@ -24,7 +24,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#1B5E20", "#FFD154", "#F48FB1", "#7CB56B"];
 
 const SAMPLE = ["A", "B", "C", "D", "E"];
@@ -176,13 +175,6 @@ export default function Level542({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* rule caption */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(155)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-3 py-1 text-[10px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #C9A227", color: "#7a5c00" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "قانون نمونه: هر مهره، حرفِ بعدی الفباست" : "Sample rule: each bead is the NEXT letter"}
-        </span>
-      </div>
-
       {/* sample chain */}
       {SAMPLE.map((ch, i) => (
         <div key={`sm${i}`} className="pointer-events-none absolute rounded-xl" style={{ left: `${pctX(SAMPLE_X[i])}%`, top: `${pctY(100)}%`, width: 34, height: 26, transform: "translate(-50%, -50%)", background: "#FFFDF5", border: "2.5px solid #B5CFB8", zIndex: 15 }} aria-hidden>
@@ -302,19 +294,6 @@ export default function Level542({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "94.5%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#2E5B33]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? ""
-              : ""
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

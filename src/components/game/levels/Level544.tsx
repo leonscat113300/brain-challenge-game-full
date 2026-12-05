@@ -22,7 +22,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#827717", "#FFD154", "#C9A227", "#AFA02C"];
 
 const KEYS: Array<{ k: string; x: number; y: number }> = [
@@ -235,19 +234,6 @@ export default function Level544({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "20%", top: "94.5%", width: "60%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6d5c00]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "کد ۶۲۴ درست بود؛ گاوصندوق باز شد!"
-              : "The code 624 was right; the vault is open!"
-            : fa
-              ? "" /* interaction-tutorial caption removed by request */
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

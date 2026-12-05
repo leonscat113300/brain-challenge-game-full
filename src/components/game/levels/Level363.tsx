@@ -393,19 +393,6 @@ export default function Level363({ lang, solved, onSolved, onProgress, hintPulse
         </div>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F2E8D5]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa
-              ? "درخت نجات پیدا کرد!"
-              : "The tree is saved!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

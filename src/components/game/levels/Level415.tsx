@@ -36,7 +36,6 @@ import { Scene, sfx, useDragMove, Pulse } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.45)" };
 
 const BOUQUET_START = { x: 350, y: 264 };
 const BOUQUET_SNAP = { x: 210, y: 264 };
@@ -444,31 +443,6 @@ export default function Level415({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "قفل باز شد! اتاق مخفی گشوده شد"
-              : "Unlocked! The secret room is open"
-            : doorOpen
-              ? fa
-                ? "در با نورِ گرم باز می‌شود…"
-                : "The door swings open with warm light…"
-            : fly
-              ? fa
-                ? "کلید به سمت قفل می‌رود…"
-                : "The key flies to the lock…"
-              : revealed
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? "کلید اتاق مخفی گم شده! شاید زیر دسته‌گل روی میز باشد…"
-                  : "The secret room's key is missing! Maybe under the bouquet on the table…"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

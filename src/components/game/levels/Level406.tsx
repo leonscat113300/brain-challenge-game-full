@@ -33,7 +33,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const WINDOWS = [
   { x: 150, fa: "پنجرهٔ پرده‌دار", en: "the curtained window" },
@@ -266,19 +265,6 @@ export default function Level406({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 10 1 L 12 7 L 18 7.5 L 13.5 11.5 L 15 17.5 L 10 14 L 5 17.5 L 6.5 11.5 L 2 7.5 L 8 7 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="1.4" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "دزد از داخل بوده؛ شیشه‌ها داخل اتاق ریخته‌اند!"
-              : "The thief was inside; the shards fell into the room!"
-            : fa
-              ? "کدام پنجره شکسته شده است؟ جای ریختنِ تکه‌های شیشه را خوب ببین!"
-              : "Which window is broken? Look closely at where the glass shards fell!"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

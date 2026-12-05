@@ -411,19 +411,6 @@ export default function Level500({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#C8D6C0]" style={{ textShadow: "0 1px 3px rgba(8,16,10,.85)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "چهار نشان زمان را سر جایشان گذاشتم و دروازهٔ نهایی با شکوه باز شد."
-              : "I set the four emblems of time in place and the final gate swung open."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

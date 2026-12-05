@@ -32,7 +32,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#2A5C5A", "#FFD154", "#B39DDB", "#7CB56B"];
 
 const TILE_Y = 235;
@@ -288,19 +287,6 @@ export default function Level577({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#C9D6F2]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? `سه عدد اول: ${num(2, "fa")}، ${num(3, "fa")}، ${num(5, "fa")} — و یک عدد ناهم‌خانواده: ${num(9, "fa")}.`
-              : "Three primes: 2, 3, 5 — and one outcast: 9."
-            : fa
-              ? "به ضرب‌پذیری عدد‌ها فکر کن."
-              : "Think about which numbers can be split into equal groups."}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

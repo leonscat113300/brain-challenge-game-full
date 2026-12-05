@@ -29,7 +29,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.6)" };
 const CONFETTI_COLORS = ["#FFD154", "#C9A227", "#8D6E63", "#7CB56B"];
 const BADGE = { x: 630, y: 312 };
 const KEY = { x: 450, y: 168 };
@@ -249,27 +248,6 @@ export default function Level431({ lang, solved, onSolved, onMistake, onProgress
           </svg>
         </div>
       </button>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "کلید پنهان پیدا شد! 🗝️✨"
-              : "The hidden key is found! 🗝️✨"
-            : picked
-              ? fa
-                ? "آفرین! شکل کلید میان کوه‌ها بود."
-                : "Great! The key shape was among the mountains."
-              : flipped
-                ? fa
-                  ? "وارونه شد! به شکل میان کوه‌ها نگاه کن."
-                  : "Flipped! Look at the shape among the mountains."
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

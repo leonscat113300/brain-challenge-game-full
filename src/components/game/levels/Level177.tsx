@@ -187,13 +187,6 @@ export default function Level177({ lang, solved, onSolved, onMistake, onProgress
         </span>
       </button>
 
-      {/* helper caption while dark */}
-      {dark && !done && (
-        <p className="absolute w-full text-center text-xs font-bold" style={{ bottom: "2.5%", color: "#C9C3D8" }} aria-hidden>
-          {lang === "fa" ? "چراغ‌ها خاموش‌اند…" : "The lamps are off…"}
-        </p>
-      )}
-
       {/* celebration */}
       {done && (
         <>

@@ -235,19 +235,6 @@ export default function Level251({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {exiting || done
-            ? fa
-              ? "راه باز شد؛ آمبولانس می‌رسد!"
-              : "Path clear — the ambulance gets through!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

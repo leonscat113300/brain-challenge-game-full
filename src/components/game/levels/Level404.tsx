@@ -31,7 +31,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const FRAME_POS = [
   { x: 165, y: 125, p: 0 },
@@ -335,23 +334,6 @@ export default function Level404({ lang, solved, onSolved, onMistake, onProgress
             )}
           </div>
         </div>
-      </div>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "رمز درست بود! مدال طلایی داخل گاوصندوق بود."
-              : "Correct code! A golden medal was inside the safe."
-            : doorOpen
-              ? fa
-                ? "گاوصندوق باز شد!"
-                : "The safe is open!"
-              : fa
-                ? ""
-                : ""}
-        </p>
       </div>
 
       {/* celebration */}

@@ -381,19 +381,6 @@ export default function Level361({ lang, solved, onSolved, onMistake, onProgress
         aria-label={fa ? "ستارهٔ جادویی" : "magic star"}
       />
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "ستارهٔ جادویی روشن شد!" : "The magic star shines again!"
-            : ready
-              ? fa ? "" : ""
-              : collected > 0
-                ? fa ? `${collected} قطعه از سه قطعه پیدا شد.` : `${collected} of 3 shards found.` /* directive clause removed by request */
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

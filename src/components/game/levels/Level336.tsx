@@ -250,19 +250,6 @@ export default function Level336({ lang, solved, onSolved, onMistake, onProgress
         />
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "چراغ‌ها روشن شدند! سفینه جان گرفت." : "The lights are on! The ship is alive again."
-            : allIn
-              ? fa ? "در حال روشن شدن…" : "Powering up…"
-              : open
-                ? fa ? "" : ""
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

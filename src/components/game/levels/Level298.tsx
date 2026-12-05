@@ -177,19 +177,6 @@ export default function Level298({ lang, solved, onSolved, onMistake, onProgress
 
       {/* rotation badge on the piece */}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B5B3E]">
-          {done
-            ? fa ? "خیابان گمشده پیدا شد!" : "The missing street is found!"
-            : driving
-              ? fa ? "خیابان کامل شد؛ ماشین می‌گذرد!" : "Street completed; the car drives through!"
-              : snapped
-                ? fa ? "قطعه در جایش نشست..." : "The piece snapped in..."
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

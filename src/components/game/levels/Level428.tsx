@@ -30,7 +30,6 @@ import { Scene, sfx, useDragMove } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.6)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#C9A227", "#4DB6AC"];
 const FA_DIGITS = ["۰", "۱", "۲", "۳", "۴", "۵", "۶", "۷", "۸", "۹"];
 const KNOB = { x: 400, y: 392 };
@@ -284,27 +283,6 @@ export default function Level428({ lang, solved, onSolved, onMistake, onProgress
           </svg>
         </div>
       </button>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "پیام آشکار شد: ساعت ۹، پشت دروازه! 🪞✨"
-              : "The message reads: 9:00, behind the gate! 🪞✨"
-            : picked
-              ? fa
-                ? "آفرین! نوشتهٔ آینه خوانا شد."
-                : "Great! The mirror message is readable now."
-              : readable
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -405,23 +405,6 @@ export default function Level366({ lang, solved, onSolved, onMistake, onProgress
         );
       })}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#1E4B2C]" style={{ textShadow: "0 1px 3px rgba(255,255,255,.5)" }}>
-          {done
-            ? fa
-              ? "پل ساخته شد و اژدها رد شد! 🐉🌉"
-              : "Bridge built — the dragon crossed! 🐉🌉"
-            : placedCount === 0
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

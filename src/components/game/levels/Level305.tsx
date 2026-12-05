@@ -186,17 +186,6 @@ export default function Level305({ lang, solved, onSolved, onMistake, onProgress
         </button>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "ربات شارژ شد!" : "The robot is fully charged!"
-            : aimed
-              ? fa ? "در حال شارژ شدن..." : "Charging..."
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

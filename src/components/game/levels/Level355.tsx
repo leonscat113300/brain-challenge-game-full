@@ -315,15 +315,6 @@ export default function Level355({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "معجون نامرئی‌کننده پیدا شد و جادوگر محو شد!" : "The invisibility potion worked — the wizard vanished!"
-            : fa ? "برچسب‌ها را بخوان؛ بطریِ شفاف با علامت روح، معجون نامرئی‌کننده است." : "Read the labels; the see-through bottle with the ghost mark is the invisibility potion."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

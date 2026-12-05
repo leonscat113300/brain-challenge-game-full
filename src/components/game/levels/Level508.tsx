@@ -393,19 +393,6 @@ export default function Level508({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D1A36]" style={{ textShadow: "0 1px 0 rgba(255,255,255,.8)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "بازه را نصف‌نصف کردم؛ عدد مخفی ۶۴ بود و گاوصندوق باز شد!"
-              : "I kept halving the range; the hidden number was 64 and the safe swung open."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

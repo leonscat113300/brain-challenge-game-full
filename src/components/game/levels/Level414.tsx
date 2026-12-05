@@ -38,7 +38,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.45)" };
 
 const CAM = { x: 790, y: 80 };
 const POLAROID = { x: 778, y: 178 };
@@ -393,23 +392,6 @@ export default function Level414({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 10 1 L 12 7 L 18 7.5 L 13.5 11.5 L 15 17.5 L 10 14 L 5 17.5 L 6.5 11.5 L 2 7.5 L 8 7 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="1.4" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? ""
-              : ""
-            : photoSeen
-              ? fa
-                ? "حالا ادعاها را با عکس بسنج؛ چه کسی در راهرو بود؟"
-                : "Now match the claims with the photo; who was in the hallway?"
-              : fa
-                ? "روی دوربین ضربه بزن تا عکس ساعت ۵ را ببینی"
-                : "Tap the camera to see the 5 o'clock photo"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

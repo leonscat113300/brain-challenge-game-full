@@ -175,19 +175,6 @@ export default function Level260({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {delivered || done
-            ? fa
-              ? "نامه به خانهٔ ۱۲ رسید!"
-              : "The letter reached house 12!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

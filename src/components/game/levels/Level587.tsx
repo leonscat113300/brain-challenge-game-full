@@ -24,9 +24,7 @@ import { num } from "@/lib/game/utils";
 /* DIFFERS from L526/L529 fragment-fit drags and L528 shadow trio:     */
 /* no dragging — spot the 180° rotation and tap to flip it back.       */
 /* ------------------------------------------------------------------ */
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#8E3B46", "#7CB56B", "#FFD154", "#E8A8B8"];
-
 
 const PLACE_TOAST = { fa: "این قطعه سر جایش است!", en: "This piece is in its right place!" };
 
@@ -268,19 +266,6 @@ export default function Level587({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F3DFBC]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "قطعهٔ برعکس چرخید و تابلو دوباره کامل شد!"
-              : "The flipped piece turned around — the picture is complete!"
-            : fa
-              ? `از ${num(4, fa ? "fa" : "en")} قطعه، یکی ۱۸۰ درجه برعکس کوبیده شده؛ آسمان و چمن و جوی را دنبال کن تا پیدایش کنی.`
-              : `One of the ${num(4, fa ? "fa" : "en")} pieces is rotated 180 degrees; follow the sky, grass and stream to spot it.`}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

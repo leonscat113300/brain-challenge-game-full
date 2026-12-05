@@ -29,7 +29,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const WAYPOINTS: Array<[number, number]> = [
   [110, 305],
@@ -466,27 +465,6 @@ export default function Level396({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 12 21 C 5 15 1 10.5 1 6.5 C 1 3 3.6 1 6.4 1 C 8.6 1 10.8 2.4 12 4.6 C 13.2 2.4 15.4 1 17.6 1 C 20.4 1 23 3 23 6.5 C 23 10.5 19 15 12 21 Z" fill="#F06292" stroke="#C2185B" strokeWidth="1.6" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F5EBDC]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "پری به خانه رسید!"
-              : "The fairy reached home!"
-            : walking
-              ? fa
-                ? "پری از مسیر روشن عبور می‌کند!"
-                : "The fairy is crossing the lit path!"
-              : filledCount > 0
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

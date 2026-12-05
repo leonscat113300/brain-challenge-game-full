@@ -35,7 +35,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.55)" };
 
 const CRACK_POS = [
   { x: 180, y: 150 },
@@ -375,31 +374,6 @@ export default function Level421({ lang, solved, onSolved, onProgress, hintPulse
           <RadioArt />
         </div>
       </button>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "جعبهٔ پنهان باز شد!"
-              : "The hidden box is open!"
-            : boxOpen
-              ? fa
-                ? "مدال طلایی پشت دیوار پیدا شد!"
-                : "The golden medal was hidden behind the wall!"
-            : stage === 2
-              ? fa
-                ? "جعبه را باز کن!"
-                : "Open the box!"
-            : stage === 1
-              ? fa
-                ? "همین جا را دوباره ضربه بزن تا دیوار باز شود!"
-                : "Tap this spot again to break the wall open!"
-            : fa
-              ? "روی ترک‌ها ضربه بزن و به صداها گوش کن؛ جای توخالی را پیدا کن"
-              : "Tap the cracks and listen to the sounds; find the hollow spot!"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

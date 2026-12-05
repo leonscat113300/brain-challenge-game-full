@@ -134,11 +134,6 @@ export default function Level97({ lang, solved, onSolved, onMistake, onProgress,
         </div>
       </div>
 
-      {/* caption */}
-      <div className="pointer-events-none absolute left-1/2 top-[52%] w-[86%] -translate-x-1/2 text-center text-sm font-bold text-[#3B2E5A] opacity-75">
-        {lang === "fa" ? "پایین‌ترین: بزرگ ← متوسط ← بالای همه: کوچک" : "Bottom: big ← medium ← top: small"}
-      </div>
-
       {/* plates on the floor */}
       {(["big", "mid", "small"] as Size[]).map((s) => {
         if (stack.includes(s)) return null;

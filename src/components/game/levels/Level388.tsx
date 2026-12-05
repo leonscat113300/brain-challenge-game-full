@@ -25,7 +25,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const CORRECT = 1;
 
@@ -250,13 +249,6 @@ export default function Level388({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 8 1 L 9.8 6.2 L 15 8 L 9.8 9.8 L 8 15 L 6.2 9.8 L 1 8 L 6.2 6.2 Z" fill="#FFE082" stroke="#C9A227" strokeWidth="1.4" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done ? (fa ? "جادوگر باران درست می‌گفت!" : "The rain wizard was right!") : fa ? "" : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

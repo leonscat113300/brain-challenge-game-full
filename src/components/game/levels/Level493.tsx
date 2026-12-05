@@ -271,19 +271,6 @@ export default function Level493({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#CFE3D6]" style={{ textShadow: "0 1px 3px rgba(8,16,12,.85)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "تاریخ فردا را پیدا کردم؛ دروازهٔ آینده باز شد."
-              : "I found tomorrow's date; the gate to the future opened."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

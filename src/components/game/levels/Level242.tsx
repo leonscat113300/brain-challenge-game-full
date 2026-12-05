@@ -161,13 +161,6 @@ export default function Level242({ lang, solved, onSolved, onMistake, onProgress
         })}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "16%", bottom: "3%", width: "68%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#3B2E5A]">
-          {fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

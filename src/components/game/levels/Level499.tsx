@@ -391,19 +391,6 @@ export default function Level499({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#DDB9AE]" style={{ textShadow: "0 1px 3px rgba(16,8,8,.85)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "اشیا را به‌ترتیب معکوس سر جایشان گذاشتم و زمان به عقب چرخید."
-              : "I restored everything in reverse order and time spun backward."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

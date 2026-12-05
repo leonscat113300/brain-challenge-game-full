@@ -399,19 +399,6 @@ export default function Level573({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#C9E4E8]" dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "دو شکل ساده به یک شکل مرکب تبدیل شدند!"
-              : "Two simple shapes became one composite shape!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

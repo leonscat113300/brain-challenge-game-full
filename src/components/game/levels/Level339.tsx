@@ -212,17 +212,6 @@ export default function Level339({ lang, solved, onSolved, onMistake, onProgress
         </div>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "12%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "دنباله‌دار به سیاره رسید!" : "The comet reached the planet!"
-            : prog > 0.01
-              ? fa ? "" : ""
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

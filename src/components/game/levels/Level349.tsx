@@ -349,27 +349,6 @@ export default function Level349({ lang, solved, onSolved, onMistake, onProgress
         </span>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa
-              ? "سفینه به خانه رسید!"
-              : "The ship is home!"
-            : traveling
-              ? fa
-                ? "سفینه در راه خانه است..."
-                : "The ship is heading home..."
-              : cellFound
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : 'The destination is "C-2": letter C, number 2. Tap that cell on the map.'}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -210,23 +210,6 @@ export default function Level301({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4E2E]">
-          {done
-            ? fa ? "سفینه به آسمان پر کشید!" : "The rocket soared into the sky!"
-            : lift
-              ? fa ? "پرتاب!" : "Liftoff!"
-              : count !== null
-                ? fa ? "آماده باش..." : "Get ready..."
-                : fueled
-                  ? fa ? "" : ""
-                  : connected
-                    ? fa ? "سوخت جاری است..." : "Fuel is flowing..."
-                    : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <div className="pointer-events-none absolute z-40 w-fit px-4 py-1.5" style={{ left: "50%", top: "2.5%", transform: "translateX(-50%)", background: "#D84315", color: "#fff", border: "3px solid #8E1B1B", borderRadius: 999, animation: "pop-in .4s ease both", whiteSpace: "nowrap" }} role="status">

@@ -269,19 +269,6 @@ export default function Level342({ lang, solved, onSolved, onMistake, onProgress
         </span>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "ربات از شکاف عبور کرد!" : "The robot squeezed through the gap!"
-            : passed
-              ? fa ? "رسید به آن‌طرف!" : "Made it across!"
-              : slim
-                ? fa ? "" : ""
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

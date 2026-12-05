@@ -363,17 +363,6 @@ export default function Level354({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33513C]">
-          {done
-            ? fa ? "اژدهای کوچک شعله‌اش را پیدا کرد!" : "The little dragon found its flame!"
-            : fed
-              ? fa ? "" : ""
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

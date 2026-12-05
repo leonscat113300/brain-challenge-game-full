@@ -186,21 +186,6 @@ export default function Level299({ lang, solved, onSolved, onMistake, onProgress
         </button>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", bottom: "2%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F3E4D0]">
-          {done
-            ? fa ? "میدان روشن شد!" : "The square is lit!"
-            : !power
-              ? fa ? "" : ""
-              : nextIdx === 0
-                ? fa ? "" : ""
-                : nextIdx < 3
-                  ? fa ? `${3 - nextIdx} چراغ دیگر مانده است!` : `${3 - nextIdx} lamp${3 - nextIdx > 1 ? "s" : ""} to go!`
-                  : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

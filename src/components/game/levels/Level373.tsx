@@ -22,7 +22,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 type MushId = "a" | "b" | "c";
 
@@ -255,23 +254,6 @@ export default function Level373({ lang, solved, onSolved, onMistake, onProgress
           ))}
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8F3E4]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "قارچ بی‌خطر پیدا شد!"
-              : "The safe mushroom is found!"
-            : safeFound
-              ? fa
-                ? "این قارچ با تصویر کتاب راهنما مطابقت دارد!"
-                : "It matches the guidebook picture!"
-              : fa
-                ? "" /* directive clause removed by request */
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

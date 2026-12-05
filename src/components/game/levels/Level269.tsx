@@ -161,23 +161,6 @@ export default function Level269({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33691E]">
-          {done
-            ? fa
-              ? "مسیر امن انتخاب شد!"
-              : "The safe lane chosen!"
-            : riding
-              ? fa
-                ? "دوچرخه‌سوار در مسیر امن می‌راند!"
-                : "The cyclist rides the safe lane!"
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

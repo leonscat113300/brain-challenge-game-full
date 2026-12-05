@@ -167,23 +167,6 @@ export default function Level257({ lang, solved, onSolved, onMistake, onProgress
         )}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {raised || done
-            ? fa
-              ? "مغازه باز شد؛ فروشنده خوشحال است!"
-              : "The shop is open — the shopkeeper is happy!"
-            : unlocked
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

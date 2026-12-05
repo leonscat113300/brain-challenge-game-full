@@ -262,35 +262,6 @@ export default function Level272({ lang, solved, onSolved, onMistake, onProgress
         />
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#455A64]">
-          {done
-            ? fa
-              ? "سرنشین نجات پیدا کرد!"
-              : "The passenger is safe!"
-            : out
-              ? fa
-                ? "سرنشین بیرون آمد!"
-                : "The passenger steps out!"
-              : doorsOpen
-                ? fa
-                  ? "درها باز شدند!"
-                  : "The doors opened!"
-                : arrived
-                  ? fa
-                    ? ""
-                    : ""
-                  : holding
-                    ? fa
-                      ? ""
-                      : ""
-                    : fa
-                      ? ""
-                      : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

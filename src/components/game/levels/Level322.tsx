@@ -251,17 +251,6 @@ export default function Level322({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "به پایگاه رسیدی!" : "Reached the base!"
-            : tracing
-              ? fa ? "ادامه بده؛ روی مسیر نورانی بمان." : "Keep going; stay on the glowing path."
-              : fa ? "از سکوی شروع، مسیر نورانی را با انگشت دنبال کن." : "Trace the glowing path from the start pad."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

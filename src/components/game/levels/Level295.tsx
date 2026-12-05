@@ -135,19 +135,6 @@ export default function Level295({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5B6B5B]">
-          {done
-            ? fa ? "دوچرخه‌سوار با خوشحالی راه افتاد!" : "The cyclist happily rides off!"
-            : riding
-              ? fa ? "چرخ‌ها می‌چرخند!" : "The wheels are spinning!"
-              : threaded
-                ? fa ? "زنجیر جا افتاد..." : "The chain is on..."
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

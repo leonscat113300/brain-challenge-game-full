@@ -178,23 +178,6 @@ export default function Level265({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]">
-          {done
-            ? fa
-              ? "خانهٔ پیرمرد پیدا شد!"
-              : "The old man's home is found!"
-            : win
-              ? fa
-                ? "همین پنجره است!"
-                : "That's his window!"
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

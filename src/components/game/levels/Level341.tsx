@@ -199,17 +199,6 @@ export default function Level341({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "فضانورد به سفینه چسبید؛ مأموریت کامل شد!" : "The astronaut docked; mission complete!"
-            : nearEnd
-              ? fa ? "" : ""
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

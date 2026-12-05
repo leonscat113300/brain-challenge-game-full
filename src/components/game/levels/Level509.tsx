@@ -330,19 +330,6 @@ export default function Level509({ lang, solved, onSolved, onMistake, onProgress
           </div>
         )}
 
-        {/* caption */}
-        <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-          <p className="text-center text-xs font-black text-[#F1EBDD]" style={{ textShadow: "0 1px 2px rgba(0,0,0,.6)" }} dir={fa ? "rtl" : "ltr"}>
-            {frozen
-              ? fa
-                ? "علامت‌ها را جابه‌جا کردم؛ حالا همهٔ معادله‌ها درست‌اند!"
-                : "I swapped the signs; now every equation is right!"
-            : fa
-              ? "کدام معادله اشتباه است؟"
-              : "Which equation is wrong?"}
-          </p>
-        </div>
-
         {/* celebration */}
         {celebrate && (
           <>

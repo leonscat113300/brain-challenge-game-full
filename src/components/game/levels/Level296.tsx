@@ -112,17 +112,6 @@ export default function Level296({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D5342]">
-          {done
-            ? fa ? "نامه‌ها پیدا شدند؛ صندوق پر بود!" : "The letters are found; the box was full!"
-            : open
-              ? fa ? "در صندوق باز شد..." : "The box door opened..."
-              : fa ? "کدام دهانه نامه‌های بیرون‌زده دارد؟" : "Which slot has letters poking out?"}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

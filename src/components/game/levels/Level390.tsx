@@ -26,7 +26,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 type Glyph = "leaf" | "flame" | "crown";
 const MURAL_ORDER: Glyph[] = ["leaf", "flame", "crown"];
@@ -295,23 +294,6 @@ export default function Level390({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 9 1 L 16 7 L 9 17 L 2 7 Z" fill={["#4DB6AC", "#F48FB1", "#AB47BC", "#FFD54F"][i]} stroke="#C9A227" strokeWidth="1.5" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "گنج باز شد!"
-              : "The treasure is open!"
-            : step > 0 && !lidOpen
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

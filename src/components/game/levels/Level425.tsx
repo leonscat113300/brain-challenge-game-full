@@ -42,7 +42,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 
 const SLOTS = [
   { x: 368, y: 157 },
@@ -308,27 +307,6 @@ export default function Level425({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 10 1 L 12 7 L 18 7.5 L 13.5 11.5 L 15 17.5 L 10 14 L 5 17.5 L 6.5 11.5 L 2 7.5 L 8 7 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="1.4" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "خانهٔ مجرم روی نقشه پیدا شد! 🏠"
-              : "The culprit's house is found on the map! 🏠"
-            : mapSolved
-              ? fa
-                ? ""
-                : ""
-              : swaps > 0
-                ? fa
-                  ? "جابه‌جایی خوب بود! ادامه بده تا همهٔ خیابان‌ها از لبه به لبه بپيوندند."
-                  : "Nice swap! Keep going until every street reaches the edges."
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

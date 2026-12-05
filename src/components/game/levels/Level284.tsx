@@ -260,29 +260,6 @@ export default function Level284({ lang, solved, onSolved, onMistake, onProgress
       {/* ground */}
       <div className="absolute inset-x-0 bottom-0 h-[10%]" style={{ background: "#8BC34A", borderTop: "6px solid #689F38" }} aria-hidden />
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#3E5A32]">
-          {done
-            ? fa
-              ? "همهٔ گل‌ها آب خوردند!"
-              : "Every flower got its water!"
-            : spraying >= 0
-              ? fa
-                ? "داریم آب می‌دهیم..."
-                : "Watering..."
-            : !connected
-              ? fa
-                ? ""
-                : ""
-            : bloomCount < 3
-              ? fa
-                ? `نازل را روی گلدان‌ها بکش؛ ${toFa(3 - bloomCount)} گلدان مانده.`
-                : `Carry the nozzle to the planters; ${3 - bloomCount} to go.`
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

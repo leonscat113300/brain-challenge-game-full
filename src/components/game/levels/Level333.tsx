@@ -180,17 +180,6 @@ export default function Level333({ lang, solved, onSolved, onMistake, onProgress
         })}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "پیام کامل شد و به کهکشان فرستاده شد!" : "The message is complete and beamed across the galaxy!"
-            : filled
-              ? fa ? "در حال ارسال…" : "Transmitting…"
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

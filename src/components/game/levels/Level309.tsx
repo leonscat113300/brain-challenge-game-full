@@ -188,17 +188,6 @@ export default function Level309({ lang, solved, onSolved, onMistake, onProgress
         </p>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "24%", bottom: "3%", width: "52%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "به ماه رسیدی!" : "Reached the moon!"
-            : fly !== "none"
-              ? ""
-              : fa ? "شعلهٔ موتور را مخالف جهت حرکت تنظیم کن." : "Set the flame opposite to the desired motion."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -290,23 +290,6 @@ export default function Level250({ lang, solved, onSolved, onMistake, onProgress
           </div>
         ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "2.5%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#456]">
-          {allIn && !running && !done
-            ? fa
-              ? ""
-              : ""
-            : running || done
-              ? fa
-                ? "ماشین روشن شد!"
-                : "The machine is alive!"
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

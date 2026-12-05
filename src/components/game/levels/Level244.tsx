@@ -203,23 +203,6 @@ export default function Level244({ lang, solved, onSolved, onMistake, onProgress
         )}
       </div>
 
-      {/* status caption */}
-      <div className="absolute" style={{ left: "14%", bottom: "3%", width: "72%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4A3B52]">
-          {!drawerOpen
-            ? fa
-              ? "قطعه گم شده است؛ زیر میز کار را جستجو کن!"
-              : "The piece is missing; search under the work table!"
-            : !seated
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? "ماشین زمان روشن شد!"
-                : "The time machine is alive!"}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

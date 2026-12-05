@@ -26,7 +26,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 type FruitId = "apple" | "orange" | "gold";
 
@@ -319,21 +318,6 @@ export default function Level368({ lang, solved, onSolved, onMistake, onProgress
             <path d="M8 0 L10 6 L16 6 L11 10 L13 16 L8 12 L3 16 L5 10 L0 6 L6 6 Z" fill="#FFE082" stroke="#C9A227" strokeWidth="1" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#EAF2DF]" style={CAPTION_STYLE}>
-          {done
-            ? fa ? "میوهٔ طلایی پیدا شد! ✨🍎" : "The golden fruit is found! ✨🍎"
-            : revealed === 0
-              ? fa ? "" : ""
-              : revealed === 1
-                ? fa ? "" : ""
-                : revealed === 2
-                  ? fa ? "فقط یک خوشهٔ برگ مانده است!" : "Only one leaf cluster is left!"
-                  : fa ? "" : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

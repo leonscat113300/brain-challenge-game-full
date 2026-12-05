@@ -166,21 +166,6 @@ export default function Level306({ lang, solved, onSolved, onMistake, onProgress
         </div>
       ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "سفینه گذشت!" : "The ship made it through!"
-            : launching
-              ? fa ? "سفینه در حال عبور..." : "The ship is passing..."
-              : cleared.every(Boolean)
-                ? ""
-                : cleared.some(Boolean)
-                  ? fa ? "" : ""
-                  : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

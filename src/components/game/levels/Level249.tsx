@@ -168,13 +168,6 @@ export default function Level249({ lang, solved, onSolved, onMistake, onProgress
         <div className="pointer-events-none absolute" style={{ left: "58%", top: "14%", width: "30%", height: "18%", filter: "drop-shadow(0 0 12px #FFD154)" }} aria-hidden />
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#3B2E5A]">
-          {fa ? "سه عدد روی نمایشگرها را جمع کن و حاصل را وارد کن." : "Add the three numbers on the screens and type the sum."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

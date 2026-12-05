@@ -162,19 +162,6 @@ export default function Level294({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className={`text-center text-xs font-black ${lit ? "text-[#5D4037]" : "text-[#E8DCCE]"}`}>
-          {done
-            ? fa ? "مغازه دوباره روشن شد!" : "The shop is bright again!"
-            : lit
-              ? fa ? "نور پخش شد..." : "Light is spreading..."
-              : placed
-                ? fa ? "حباب در جایش نشست..." : "The bulb is in place..."
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -217,17 +217,6 @@ export default function Level346({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "4.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "آنتن به سیارهٔ صورتی قفل شد؛ کمک در راه است!" : "The dish locked onto the pink planet; help is coming!"
-            : locked
-              ? fa ? "سیگنال در حال دریافت است..." : "Receiving the signal..."
-              : fa ? "سیگنال کمک از کدام سیاره می‌آید؟ به موج‌ها گوش کن!" : "Which planet is the help signal coming from? Watch the waves!"}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -157,17 +157,6 @@ export default function Level293({ lang, solved, onSolved, onMistake, onProgress
         </button>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E5B4E]">
-          {done
-            ? fa ? "اتوبوس سبز زودتر رسید!" : "The green bus arrived first!"
-            : riding
-              ? fa ? "اتوبوس سبز در راه است..." : "The green bus is on its way..."
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

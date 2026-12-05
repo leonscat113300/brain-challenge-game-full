@@ -24,7 +24,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const TRAIL: Array<{ x: number; y: number; flip: boolean }> = [
   { x: 150, y: 386, flip: false },
@@ -312,17 +311,6 @@ export default function Level402({ lang, solved, onSolved, onMistake, onProgress
           </button>
         </div>
       ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa ? "پیدا شد! او با کفش‌های بارانی آمده بود." : "Found it! The one in the rain boots came in last."
-            : fa
-              ? "ردپاها را دنبال کن و با کفش‌ها مقایسه کن؛ چه کسی آخرین نفر بود؟"
-              : "Follow the footprints and compare the shoes; who came in last?"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

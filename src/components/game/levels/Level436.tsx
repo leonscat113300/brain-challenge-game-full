@@ -32,7 +32,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.6)" };
 const CONFETTI_COLORS = ["#7EC3E8", "#FFD154", "#F48FB1", "#7CB56B"];
 const DROP_D = "M 5 0 C 6.6 3 10 5.6 10 9 A 5 5 0 1 1 0 9 C 0 5.6 3.4 3 5 0 Z";
 const SUSPECT_X = [500, 655, 810];
@@ -270,23 +269,6 @@ export default function Level436({ lang, solved, onSolved, onMistake, onProgress
           )}
         </div>
       ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "36%", top: "1.5%", width: "60%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "قطره‌های دستگیره دست‌های خیس را لو دادند! 💧"
-              : "The drops on the handle exposed the wet hands! 💧"
-            : caught
-              ? fa
-                ? "دروغگو پیدا شد!"
-                : "The liar is caught!"
-              : fa
-                ? "مظنون می‌گوید دست‌هایش خیس نشده؛ ببین دستِ کدام مظنون خیس است."
-                : "The suspect claims his hands stayed dry; find whose hands are wet."}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

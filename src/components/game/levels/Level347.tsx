@@ -325,19 +325,6 @@ export default function Level347({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "ربات بیدار شد؛ باتری پر شد!" : "The robot woke up; battery full!"
-            : charging
-              ? fa ? `باتری در حال شارژ… ${battery}%` : `Charging… ${battery}%`
-              : placed && !inBeam
-                ? fa ? "" : ""
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

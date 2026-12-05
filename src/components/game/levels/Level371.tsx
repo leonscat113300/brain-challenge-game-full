@@ -26,7 +26,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const TRAIL = [
   { x: 150, y: 340 },
@@ -308,19 +307,6 @@ export default function Level371({ lang, solved, onSolved, onMistake, onProgress
           ))}
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={CAPTION_STYLE}>
-          {done
-            ? fa ? "اژدهای کوچک به خانه رسید! 🐉✨" : "The baby dragon made it home! 🐉✨"
-            : dragonOut
-              ? fa ? "اژدهای کوچک دنبال رد می‌آید..." : "The baby dragon is following the trail home..."
-              : step === 0
-                ? fa ? "" : ""
-                : fa ? "" : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

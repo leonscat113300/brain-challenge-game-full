@@ -189,23 +189,6 @@ export default function Level261({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black" style={{ color: lit || done ? "#FFE082" : "#B0A8C0" }}>
-          {lit || done
-            ? fa
-              ? "پارک روشن شد؛ شب‌ها هم زیبا هستند!"
-              : "The park is glowing — nights are lovely too!"
-            : connected
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

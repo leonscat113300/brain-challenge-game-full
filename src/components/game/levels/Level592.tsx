@@ -25,7 +25,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#8E3B46", "#E0A62B", "#FFD154", "#2FA898"];
 
 type Sym = "star" | "moon" | "leaf";
@@ -275,19 +274,6 @@ export default function Level592({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F3DFBC]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "در درست با رمز پوستی هماهنگ بود و باز شد!"
-              : "The right door matched the parchment code and opened!"
-            : fa
-              ? "" /* directive caption removed by request */
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

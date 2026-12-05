@@ -25,7 +25,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const ORB = { x: 450, y: 262 };
 const TARGET = [1, 2, 3];
@@ -266,23 +265,6 @@ export default function Level377({ lang, solved, onSolved, onProgress, hintPulse
           </button>
         </div>
       ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#DFF2EC]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "نور کریستال‌ها کامل شد!"
-              : "The crystal light is complete!"
-            : alignedCount === 2
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

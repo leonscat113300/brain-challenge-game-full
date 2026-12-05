@@ -23,7 +23,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#B26A00", "#7CB56B"];
 
 const SHEEP_XY: [number, number][] = [
@@ -372,19 +371,6 @@ export default function Level515({ lang, solved, onSolved, onMistake, onProgress
             </span>
           </div>
         )}
-
-        {/* caption */}
-        <div className="absolute" style={{ left: "18%", top: "92%", width: "56%" }} aria-hidden>
-          <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-            {frozen
-              ? fa
-                ? `«همه به‌جز ${num(9, lang)}» یعنی خودِ ${num(9, lang)} گوسفند ماند!`
-                : "\u201cAll but 9\u201d means exactly 9 sheep remain!"
-              : fa
-                ? `یک کشاورز ${num(17, lang)} گوسفند دارد؛ همه به‌جز ${num(9, lang)} گوسفند فرار می‌کنند. چند گوسفند باقی مانده؟`
-                : "A farmer has 17 sheep; all but 9 run away. How many remain?"}
-          </p>
-        </div>
 
         {/* celebration */}
         {celebrate && (

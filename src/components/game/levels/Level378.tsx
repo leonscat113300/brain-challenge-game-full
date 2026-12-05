@@ -23,7 +23,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 type DragonVariant = 0 | 1 | 2;
 
@@ -316,24 +315,6 @@ export default function Level378({ lang, solved, onSolved, onMistake, onProgress
             </g>
           </svg>
         </button>
-      </div>
-
-      {/* caption + hint line */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F2E8D5]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "اژدهای واقعی پیدا شد!"
-              : "The true dragon is found!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-        {!done && (
-          <p className="mt-0.5 text-center text-[10px] font-bold text-[#BFE3DA]" style={{ textShadow: "0 1px 3px rgba(0,0,0,.5)" }}>
-            {fa ? "" : ""}
-          </p>
-        )}
       </div>
 
       {/* celebration */}

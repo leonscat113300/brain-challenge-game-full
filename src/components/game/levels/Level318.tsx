@@ -230,19 +230,6 @@ export default function Level318({ lang, solved, onSolved, onMistake, onProgress
         </div>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "در باز شد!" : "Door opened!"
-            : open
-              ? ""
-              : checked === "wrong"
-                ? ""
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

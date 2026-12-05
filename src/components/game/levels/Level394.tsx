@@ -28,7 +28,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const GATE_X = [215, 450, 685];
 const GATE_Y = 222;
@@ -271,19 +270,6 @@ export default function Level394({ lang, solved, onSolved, onMistake, onProgress
           </button>
         </div>
       ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F2E8D5]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "دروازهٔ واقعی باز شد!"
-              : "The real gate is open!"
-            : fa
-              ? "" /* directive clause removed by request */
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

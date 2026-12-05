@@ -382,17 +382,6 @@ export default function Level357({ lang, solved, onSolved, onMistake, onProgress
         </span>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33513C]">
-          {done
-            ? fa ? "قورباغه با پل سنگی از رودخانه عبور کرد!" : "The frog crossed the river on its stone bridge!"
-            : pathLit
-              ? fa ? "پل سنگی نورانی شد؛ قورباغه در حال پریدن است..." : "The stone path is lit; the frog is hopping across..."
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

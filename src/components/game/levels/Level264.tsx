@@ -189,27 +189,6 @@ export default function Level264({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#00695C]">
-          {done
-            ? fa
-              ? "فواره جوشید؛ میدان خوشحال شد!"
-              : "The fountain sparkles — the square is joyful!"
-            : flowing
-              ? fa
-                ? "آب جاری شد!"
-                : "The water is flowing!"
-              : connected
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -187,15 +187,6 @@ export default function Level337({ lang, solved, onSolved, onMistake, onProgress
         />
       ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "موجود بنفش دروغ می‌گفت؛ داده‌ها او را لو دادند!" : "The purple alien lied; the data gave it away!"
-            : fa ? "" : "" /* directive caption removed by request */}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

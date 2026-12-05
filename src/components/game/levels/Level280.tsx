@@ -205,25 +205,6 @@ export default function Level280({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A1F]">
-          {done
-            ? fa
-              ? "کودک خوشحال شد!"
-              : "The child is happy!"
-            : happy
-              ? ""
-              : gotCone
-                ? fa
-                  ? "بستنی تازه را به کودک بده."
-                  : "Give the fresh cone to the child."
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

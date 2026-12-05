@@ -22,7 +22,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const GAPX = [365, 420, 475]; // gap 0 circle, gap 1 triangle, gap 2 square
 const DECK_Y = 220;
@@ -326,23 +325,6 @@ export default function Level380({ lang, solved, onSolved, onMistake, onProgress
           </div>
         )
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F2E8D5]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "پل جادویی کامل شد!"
-              : "The magic bridge is complete!"
-            : placedCount === 0
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? "آفرین! بقیهٔ تکه‌ها را هم جور کن."
-                : "Well done! Match the remaining planks."}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -294,17 +294,6 @@ export default function Level311({ lang, solved, onSolved, onMistake, onProgress
         </div>
       ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", bottom: "2.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "پیام رمزگشایی شد!" : "The message is decoded!"
-            : decoded
-              ? ""
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

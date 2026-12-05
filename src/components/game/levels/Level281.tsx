@@ -226,25 +226,6 @@ export default function Level281({ lang, solved, onSolved, onMistake, onProgress
         </div>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4A32]">
-          {done
-            ? fa
-              ? "خیابان صاف شد!"
-              : "The street is smooth!"
-            : rolling
-              ? ""
-              : allFilled
-                ? fa
-                  ? "غلتک می‌آید تا خیابان را صاف کند!"
-                  : "The roller is coming to smooth the street!"
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

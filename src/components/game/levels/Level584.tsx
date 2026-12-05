@@ -28,7 +28,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#8E3B46", "#E57373", "#FFD154", "#2FA898"];
 
 type Pos = "U" | "D" | "F" | "R" | "B" | "L";
@@ -362,19 +361,6 @@ export default function Level584({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F3DFBC]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "وجه قرمز ستاره‌دار، پادشاه بالای مکعب شد!"
-              : "The red star face now rules the top of the cube!"
-            : fa
-              ? `با ${num(4, fa ? "fa" : "en")} دکمهٔ چرخش، وجه قرمز را به حلقهٔ طلایی بالای مکعب برسان.`
-              : `Use the ${num(4, fa ? "fa" : "en")} rotation buttons to bring the red face to the golden ring above the cube.`}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

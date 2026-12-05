@@ -27,7 +27,6 @@ import type { DragState } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 type Kind = "star" | "moon" | "heart";
 
@@ -362,27 +361,6 @@ export default function Level399({ lang, solved, onSolved, onMistake, onProgress
             </div>
           </div>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "هر سه در باز شد!"
-              : "All three doors are open!"
-            : allOpen
-              ? fa
-                ? "هر سه در باز شد!"
-                : "All three doors are open!"
-              : opened[0] || opened[1] || opened[2]
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

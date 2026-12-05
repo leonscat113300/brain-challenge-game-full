@@ -247,19 +247,6 @@ export default function Level246({ lang, solved, onSolved, onMistake, onProgress
         <div ref={glassRef} className="absolute" style={{ left: "8%", top: "14%", width: "80%", height: "84%" }} aria-hidden />
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {phase === "sugar-in"
-            ? fa
-              ? ""
-              : ""
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

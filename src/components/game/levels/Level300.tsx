@@ -199,17 +199,6 @@ export default function Level300({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4E38]">
-          {done
-            ? fa ? "دروازه باز شد؛ سفر آغاز می‌شود!" : "The gate is open; the journey begins!"
-            : open
-              ? fa ? "دروازه باز می‌شود..." : "The gate is opening..."
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

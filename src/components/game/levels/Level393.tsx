@@ -29,7 +29,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const CREATURES = [
   { x: 715, y: 136, fa: "پری کوچولو", en: "little fairy" },
@@ -356,23 +355,6 @@ export default function Level393({ lang, solved, onSolved, onMistake, onProgress
           </div>
         )
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5A3A2A]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done || allPlaced
-            ? fa
-              ? "همه به خانه رسیدند!"
-              : "Everyone is home!"
-            : placedCount > 0
-              ? fa
-                ? "آفرین! بقیه را هم به خانه برسان."
-                : "Great! Bring the rest home too."
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

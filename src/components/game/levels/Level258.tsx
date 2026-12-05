@@ -141,13 +141,6 @@ export default function Level258({ lang, solved, onSolved, onMistake, onProgress
         ))}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {fa ? "پشت‌بامِ کدام ساختمان از خط خیابان بالاتر است؟" : "Which rooftop rises highest above the street line?"}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

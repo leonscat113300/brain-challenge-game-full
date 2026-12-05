@@ -23,7 +23,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#B26A00", "#7CB56B"];
 
 function CharacterArt({ stage, laughing }: { stage: number; laughing: boolean }) {
@@ -359,19 +358,6 @@ export default function Level516({ lang, solved, onSolved, onMistake, onProgress
             </span>
           </div>
         )}
-
-        {/* caption */}
-        <div className="absolute" style={{ left: "24%", top: "92%", width: "52%" }} aria-hidden>
-          <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-            {frozen
-              ? fa
-                ? "دسته را تند تند چپ و راست کشیدم؛ خنده‌سنج پر شد و شخصیت بدون لمس خندید!"
-                : "I wiggled the handle fast; the meter filled and the character laughed — no touching!"
-              : fa
-                ? ""
-                : ""}
-          </p>
-        </div>
 
         {/* celebration: laugh bubbles + confetti */}
         {celebrate && (

@@ -185,15 +185,6 @@ export default function Level340({ lang, solved, onSolved, onMistake, onProgress
       </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "سیارهٔ صورتی با ۸۵− درجه سردترین بود!" : "The pink planet at −85° was the coldest!"
-            : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

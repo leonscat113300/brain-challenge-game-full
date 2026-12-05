@@ -159,21 +159,6 @@ export default function Level297({ lang, solved, onSolved, onMistake, onProgress
         <CarSvg body="#AB47BC" dark="#7B1FA2" highlighted={hlCars && !parked[1]} label={fa ? "خودرو بنفش" : "purple car"} />
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F3EADD]">
-          {done
-            ? fa ? "آتش خاموش شد؛ ساختمان نجات پیدا کرد!" : "The fire is out; the building is saved!"
-            : spraying
-              ? fa ? "آب پاشیده می‌شود..." : "Water is spraying..."
-              : rolling
-                ? fa ? "ماشین آتش‌نشانی در راه است!" : "The fire truck is coming!"
-                : allParked
-                  ? fa ? "مسیر باز شد!" : "The lane is clear!"
-                  : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

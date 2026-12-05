@@ -282,35 +282,6 @@ export default function Level268({ lang, solved, onSolved, onMistake, onProgress
         ))}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#37474F]">
-          {done
-            ? fa
-              ? "مغازه امن شد؛ باران بی‌خطر است!"
-              : "The shop is safe — the rain can't touch it!"
-            : raining
-              ? fa
-                ? "باران شروع شد؛ همه‌چیز امن است!"
-                : "Rain starts — everything is safe!"
-              : doorClosed
-                ? fa
-                  ? "در بسته شد!"
-                  : "The door is closed!"
-                : allIn
-                  ? fa
-                    ? ""
-                    : ""
-                  : awnFolded
-                    ? fa
-                      ? ""
-                      : ""
-                    : fa
-                      ? ""
-                      : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

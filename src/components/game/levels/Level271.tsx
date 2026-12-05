@@ -208,27 +208,6 @@ export default function Level271({ lang, solved, onSolved, onMistake, onProgress
         ))}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33691E]">
-          {done
-            ? fa
-              ? "همهٔ نامه‌ها به خانهٔ خودشان رسید!"
-              : "Every letter reached its own house!"
-            : waving
-              ? fa
-                ? "پستچی خوشحال است!"
-                : "The postman is happy!"
-              : all
-                ? fa
-                  ? "توزیع کامل شد!"
-                  : "All delivered!"
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

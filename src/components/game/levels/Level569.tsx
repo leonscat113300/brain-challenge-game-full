@@ -26,7 +26,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#B87333", "#D89A5B", "#FFD154", "#8C5A2B"];
 
 const CARD_W = "24%";
@@ -323,19 +322,6 @@ export default function Level569({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A2B]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "پژواک! صدای تو به کوه می‌خورد و برمی‌گردد."
-              : "An echo! Your voice bounces off the mountain and comes back."
-            : fa
-              ? "کدام‌یک بی‌دهان حرف می‌زند و بی‌گوش می‌شنود؟"
-              : "Which one speaks with no mouth and hears with no ears?"}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

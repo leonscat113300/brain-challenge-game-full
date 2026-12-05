@@ -121,19 +121,6 @@ export default function Level278({ lang, solved, onSolved, onMistake, onProgress
         ))}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A1F]">
-          {done
-            ? fa
-              ? "این ساختمان آسانسور ندارد!"
-              : "This building has no elevator!"
-            : fa
-              ? "به درهای فلزی دوقلو و فلش‌های بالای آن‌ها نگاه کن."
-              : "Look for the twin metal doors and the arrow panels."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

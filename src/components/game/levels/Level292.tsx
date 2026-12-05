@@ -209,31 +209,6 @@ export default function Level292({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#3E3830]">
-          {done
-            ? fa
-              ? "آب تخلیه شد؛ خیابان نجات پیدا کرد!"
-              : "The water drained; the street is saved!"
-            : drained
-              ? fa
-                ? "آب دارد فرو می‌رود..."
-                : "The water is sinking..."
-            : open
-              ? fa
-                ? "دریچه باز شد!"
-                : "The grate is open!"
-              : taps === 0
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

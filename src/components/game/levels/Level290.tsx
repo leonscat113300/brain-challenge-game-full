@@ -185,23 +185,6 @@ export default function Level290({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A1F]">
-          {done
-            ? fa
-              ? "آمبولانس راه افتاد!"
-              : "The ambulance is on its way!"
-            : ambulance
-              ? fa
-                ? "مسیر درست بود؛ آمبولانس در حرکت است..."
-                : "Right road; the ambulance is moving..."
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

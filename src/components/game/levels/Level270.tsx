@@ -236,31 +236,6 @@ export default function Level270({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]">
-          {done
-            ? fa
-              ? "چراغ سبز شد؛ عابر پیاده گذشت!"
-              : "Green light — the pedestrian crossed!"
-            : walking
-              ? fa
-                ? "عابر خیابان را می‌گذرد..."
-                : "The pedestrian is crossing..."
-              : green
-                ? fa
-                  ? "چراغ سبز شد!"
-                  : "The light turned green!"
-                : both
-                  ? fa
-                    ? ""
-                    : ""
-                  : fa
-                    ? ""
-                    : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -247,17 +247,6 @@ export default function Level344({ lang, solved, onSolved, onMistake, onProgress
         );
       })}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "موجود فضایی رنگارنگ شد!" : "The alien is colorful again!"
-            : paintedCount > 0
-              ? fa ? `${paintedCount} لکه رنگ شد؛ قوطی‌های دیگر را هم بکش!` : `${paintedCount} spot painted; keep dragging the jars!`
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

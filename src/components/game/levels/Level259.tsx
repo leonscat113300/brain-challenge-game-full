@@ -241,23 +241,6 @@ export default function Level259({ lang, solved, onSolved, onMistake, onProgress
         ))}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33691E]">
-          {riding || done
-            ? fa
-              ? "لاستیک باد شد؛ دوچرخه‌سوار راه افتاد!"
-              : "Tire inflated — the cyclist rides on!"
-            : attached
-              ? fa
-                ? `دستگیره را نگه دار؛ پمپ ${STROKES_NEEDED} بار!`
-                : `Hold the handle — pump ${STROKES_NEEDED} strokes!`
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

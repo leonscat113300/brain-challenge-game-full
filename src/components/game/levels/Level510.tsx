@@ -410,19 +410,6 @@ export default function Level510({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B573D]" style={{ textShadow: "0 1px 0 rgba(255,255,255,.8)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "توپ خال‌خالی شده بود! حافظهٔ تصویری‌ات عالی است."
-              : "The ball went polka-dot! Your visual memory is great."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

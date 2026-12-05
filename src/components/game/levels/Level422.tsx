@@ -38,7 +38,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.55)" };
 
 const HOURS = ["۷", "۸", "۹", "۱۰", "۱۱", "۱۲"];
 const HOURS_EN = ["7", "8", "9", "10", "11", "12"];
@@ -269,23 +268,6 @@ export default function Level422({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 10 1 L 12 7 L 18 7.5 L 13.5 11.5 L 15 17.5 L 10 14 L 5 17.5 L 6.5 11.5 L 2 7.5 L 8 7 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="1.4" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "مظنون سوم موقع سرقت نبود!"
-              : "Suspect 3 was absent during the theft!"
-            : picked === 2
-              ? fa
-                ? "آفرین! نوار او به خط ساعت ۹ نمی‌رسید."
-                : "Great! His band never reached the 9:00 line."
-              : fa
-                ? "نوار زمانی پایین را ببین؛ نوار کدام مظنون به خط قرمز ساعت ۹ نمی‌رسد؟"
-                : "Check the timeline below; whose band does not reach the red 9:00 line?"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

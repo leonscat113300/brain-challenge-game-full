@@ -31,7 +31,6 @@ import { Scene, sfx } from "./shared";
 /* headlines + a two-phase tap (collect letters, then open the lock).  */
 /* ------------------------------------------------------------------ */
 
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.6)" };
 const CONFETTI_COLORS = ["#FFD154", "#B39DDB", "#8D6E63", "#7CB56B"];
 
 /* module-scope bilingual data: stable identities so effect deps never churn */
@@ -297,31 +296,6 @@ export default function Level434({ lang, solved, onSolved, onMistake, onProgress
           </p>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? ""
-              : ""
-            : open
-              ? fa
-                ? "قفل باز شد!"
-                : "The lock is open!"
-              : allRevealed
-                ? fa
-                  ? ""
-                  : ""
-                : revealed.length > 0
-                  ? fa
-                    ? ""
-                    : ""
-                  : fa
-                    ? ""
-                    : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

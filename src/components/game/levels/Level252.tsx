@@ -202,23 +202,6 @@ export default function Level252({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "2.5%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#37474F]">
-          {allSeated && !done
-            ? fa
-              ? "ترتیب درست بود؛ چراغ‌ها یکی‌یکی روشن می‌شوند!"
-              : "Right order — the lamps light up one by one!"
-            : done
-              ? fa
-                ? "چراغ راهنمایی دوباره کار می‌کند!"
-                : "The traffic light works again!"
-              : fa
-                ? "قرمز بالا، زرد وسط، سبز پایین."
-                : "Red on top, yellow in the middle, green at the bottom."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

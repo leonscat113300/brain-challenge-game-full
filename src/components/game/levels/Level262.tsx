@@ -171,19 +171,6 @@ export default function Level262({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4A3B52]">
-          {arrived || done
-            ? fa
-              ? "مسیر درست به ورودی ۲ رسید؛ مترو ایستاد!"
-              : "The clean route reached entrance 2 — metro arrived!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

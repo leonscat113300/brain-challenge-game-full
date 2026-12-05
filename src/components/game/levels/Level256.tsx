@@ -204,19 +204,6 @@ export default function Level256({ lang, solved, onSolved, onMistake, onProgress
         })}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33691E]">
-          {allOff
-            ? fa
-              ? "همه پیاده شدند؛ اتوبوس سبک شد!"
-              : "Everyone off — the bus is light again!"
-            : fa
-              ? `اول مسافرِ ایستگاه «${STOP_FA[nextStop]}» را لمس کن.`
-              : `Tap the ${STOP_EN[nextStop]} passenger first.`}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

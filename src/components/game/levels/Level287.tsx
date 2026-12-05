@@ -251,31 +251,6 @@ export default function Level287({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </button>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#3E4238]">
-          {done
-            ? fa
-              ? "قطار راه افتاد!"
-              : "The train is rolling!"
-            : departed
-              ? fa
-                ? "قطار در حال حرکت است..."
-                : "The train is moving..."
-            : !cleared
-              ? fa
-                ? ""
-                : ""
-            : !closed
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

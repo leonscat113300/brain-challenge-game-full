@@ -224,17 +224,6 @@ export default function Level291({ lang, solved, onSolved, onMistake, onProgress
         <Brick key={i} idx={i} />
       ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5E4A2E]">
-          {done
-            ? fa
-              ? "دیوار کامل شد!"
-              : "The wall is complete!"
-            : `${fa ? "" : ""} ${currentRow === 0 ? (fa ? "" : "") : currentRow === 1 ? (fa ? "" : "") : (fa ? "" : "")}`}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

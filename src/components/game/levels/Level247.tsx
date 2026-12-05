@@ -145,19 +145,6 @@ export default function Level247({ lang, solved, onSolved, onMistake, onProgress
         )}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#456]">
-          {allCorrect || done
-            ? fa
-              ? "مربع کامل شد؛ بازوها به هم رسیدند!"
-              : "Square complete — the arms connect!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

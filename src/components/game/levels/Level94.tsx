@@ -163,11 +163,6 @@ export default function Level94({ lang, solved, onSolved, onMistake, onProgress,
         </div>
       </div>
 
-      {/* helper caption */}
-      <div className="pointer-events-none absolute left-1/2 top-[58%] w-[80%] -translate-x-1/2 text-center text-sm font-bold text-[#3B2E5A] opacity-70">
-        {lang === "fa" ? "" : ""}
-      </div>
-
       {/* books on the floor */}
       {ORDER.map((size, i) => {
         const placed = slots.includes(size);

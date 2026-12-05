@@ -292,19 +292,6 @@ export default function Level362({ lang, solved, onSolved, onMistake, onProgress
         );
       })}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "معجون جدید ساخته شد!" : "The new potion is brewed!"
-            : step === 0
-              ? fa ? "" : ""
-              : step === 1
-                ? fa ? "" : ""
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

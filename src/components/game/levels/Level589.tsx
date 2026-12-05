@@ -27,7 +27,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#8E3B46", "#E0A62B", "#FFD154", "#2FA898"];
 
 const CX = 450;
@@ -384,19 +383,6 @@ export default function Level589({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5E3A1C]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "حلزون کوچک بی‌آنکه خطی را رد کند به قلب مارپیچ رسید!"
-              : "The little snail reached the spiral's heart without crossing a line!"
-            : fa
-              ? `در هر تقاطع، پیکانِ سبزِ درونی راه درست است؛ پیکان قرمز فقط بن‌بست دارد.`
-              : `At every junction the green inward arrow is the way; the red arrow only leads to a dead end.`}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

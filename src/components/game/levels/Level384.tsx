@@ -25,7 +25,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const RAY_R0 = 22;
 const RAY_LONG = 38;
@@ -198,19 +197,6 @@ export default function Level384({ lang, solved, onSolved, onMistake, onProgress
           <CatArt happy={picked === 1} />
         </svg>
       </button>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p dir={fa ? "rtl" : "ltr"} className="text-center text-xs font-black text-[#5A4676]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "سنگ درست! جادو به کارگاه بازگشت."
-              : "The right stone! Magic is back in the workshop."
-            : fa
-              ? "کدام سنگ با الگوی درخشان کتاب جور است؟"
-              : "Which stone's glow matches the book's pattern?"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -321,19 +321,6 @@ export default function Level501({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#35604B]" style={{ textShadow: "0 1px 0 rgba(255,255,255,.8)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "الگو را پیدا کردم: هر عدد دو برابر قبلی است؛ ۳۲!"
-              : "I found the pattern: every number doubles the last — 32!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

@@ -23,7 +23,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#B26A00", "#7CB56B"];
 
 const POD_SEQ = [3, 6, 12, 24, 48];
@@ -366,19 +365,6 @@ export default function Level513({ lang, solved, onSolved, onMistake, onProgress
             </span>
           </div>
         )}
-
-        {/* caption */}
-        <div className="absolute" style={{ left: "20%", top: "92%", width: "60%" }} aria-hidden>
-          <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-            {frozen
-              ? fa
-                ? `آفرین! هر عدد دو برابرِ عدد قبلی است؛ جواب ${num(48, lang)} شد.`
-                : "Great! Each number doubles the one before; the answer is 48."
-              : fa
-                ? ""
-                : ""}
-          </p>
-        </div>
 
         {/* celebration */}
         {celebrate && flash >= 4 && (

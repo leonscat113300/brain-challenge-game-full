@@ -203,21 +203,6 @@ export default function Level302({ lang, solved, onSolved, onMistake, onProgress
         </button>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "فضانورد به سفینه برگشت!" : "The astronaut is back aboard!"
-            : reeling
-              ? fa ? "در حال بازگشت..." : "Reeling in..."
-              : tethered
-                ? fa ? "طناب وصل شد!" : "Rope attached!"
-                : o2
-                  ? fa ? "" : ""
-                  : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

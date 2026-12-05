@@ -33,7 +33,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#CE93D8", "#7CB56B", "#90CAF9"];
 
 const FRAMES: { x: number; w: string; o: number }[] = [
@@ -443,19 +442,6 @@ export default function Level475({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "25%", top: "92%", width: "50%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5B4B7A]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "آینهٔ روبه‌رو را لمس کردم؛ در واقعی پشت بازتاب‌ها آشکار شد و شخصیت عبور کرد."
-              : "I touched the facing mirror; the real door appeared behind the reflections and the character walked through."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

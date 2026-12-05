@@ -193,23 +193,6 @@ export default function Level276({ lang, solved, onSolved, onMistake, onProgress
         </div>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4A32]">
-          {done
-            ? fa
-              ? "شهر تمیز شد!"
-              : "The city is clean!"
-            : allIn
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? "زباله‌ها را یکی‌یکی داخل سطل بینداز."
-                : "Drag the litter into the bin one by one."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

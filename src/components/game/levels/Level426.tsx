@@ -31,7 +31,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.55)" };
 
 const SHIRTS = ["#F48FB1", "#FFB74D", "#AED581"];
 const SHIRT_DARK = ["#D77A9E", "#E8960C", "#7CB342"];
@@ -387,23 +386,6 @@ export default function Level426({ lang, solved, onSolved, onMistake, onProgress
           </div>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "مظنون دوم کلاهش را در دست داشت! 🎩"
-              : "Suspect 2 was holding his hat! 🎩"
-            : photoSeen
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? "شاهد می‌گوید: «او کلاه نداشت!» عکس دوربین ورودی را ببین."
-                : "The witness says: \"He had no hat!\" Check the entrance camera photo."}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -234,19 +234,6 @@ export default function Level307({ lang, solved, onSolved, onMistake, onProgress
         </button>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "دروازهٔ فضانورد باز شد!" : "The astronaut door is open!"
-            : opened
-              ? ""
-              : docked
-                ? fa ? "در حال باز شدن..." : "Opening..."
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

@@ -218,31 +218,6 @@ export default function Level273({ lang, solved, onSolved, onMistake, onProgress
         }}
       />
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6B4A1F]">
-          {done
-            ? fa
-              ? "گربه نجات پیدا کرد!"
-              : "The cat is rescued!"
-            : down
-              ? fa
-                ? "گربه روی زمین امن است!"
-                : "The cat is safely on the ground!"
-              : descending
-                ? fa
-                  ? "گربه دارد از نردبان پایین می‌آید..."
-                  : "The cat is climbing down the ladder..."
-                : placed
-                  ? fa
-                    ? ""
-                    : ""
-                  : fa
-                    ? "نردبان را به دیوار زیر پشت‌بام تکیه بده."
-                    : "Drag the ladder and lean it on the wall."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

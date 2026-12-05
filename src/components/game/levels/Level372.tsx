@@ -390,17 +390,6 @@ export default function Level372({ lang, solved, onSolved, onMistake, onProgress
         </div>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa ? "همهٔ ستاره‌ها جمع شد!" : "All stars gathered!"
-            : collected === 0
-              ? fa ? "" : ""
-              : fa ? "عالی! بقیهٔ ستاره‌ها را هم به صندوق برسان." : "Great! Bring the rest of the stars to the chest."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

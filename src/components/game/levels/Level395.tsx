@@ -27,7 +27,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const HANDS = [
   { angle: 128, len: 72, w: 11, color: "#EF5350", dark: "#C62828", tip: { x: 507, y: 272 }, fa: "عقربهٔ ساعت", en: "hour hand" },
@@ -240,27 +239,6 @@ export default function Level395({ lang, solved, onSolved, onMistake, onProgress
           />
         </button>
       ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F2E4D8]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done || awake
-            ? fa
-              ? "زمان دوباره جاری شد!"
-              : "Time flows again!"
-            : stage === 1
-              ? fa
-                ? ""
-                : ""
-              : stage === 2
-                ? fa
-                  ? "عالی! آخرین عقربه: ثانیه."
-                  : "Nice! Last one: the second hand."
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -275,19 +275,6 @@ export default function Level476({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#EFE4FA]" style={{ textShadow: "0 1px 3px rgba(10,5,30,.85)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "دروازهٔ وارونه را پیدا کردم؛ انعکاس پرچم برعکس بود و به جهان موازی رسیدم."
-              : "I found the reversed gate; the flag's reflection was mirrored and I reached the parallel world."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

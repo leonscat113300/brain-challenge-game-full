@@ -380,19 +380,6 @@ export default function Level574({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%", zIndex: 32 }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#D9D2F0]" dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? ""
-              : ""
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

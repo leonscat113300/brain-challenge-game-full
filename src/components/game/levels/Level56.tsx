@@ -179,7 +179,6 @@ export default function Level56({ lang, solved, onSolved, onMistake, onProgress,
           ))}
       </svg>
 
-      {/* caption chip */}
     </Scene>
   );
 }

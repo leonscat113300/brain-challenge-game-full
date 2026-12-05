@@ -266,19 +266,6 @@ export default function Level367({ lang, solved, onSolved, onMistake, onProgress
         );
       })}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFE9C8]" style={{ textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>
-          {done
-            ? fa
-              ? "جادوگر پرواز کرد! 🧙✨"
-              : "The wizard flies! 🧙✨"
-            : fa
-              ? "" /* directive clause removed by request */
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

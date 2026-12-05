@@ -216,27 +216,6 @@ export default function Level263({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {done
-            ? fa
-              ? "بسته تحویل شد؛ پیک خوشحال است!"
-              : "Package delivered — the courier is happy!"
-            : delivering
-              ? fa
-                ? "بسته به در ورودی رسید!"
-                : "The package reached the door!"
-              : cleared
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

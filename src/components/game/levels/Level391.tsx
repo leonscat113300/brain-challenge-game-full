@@ -27,7 +27,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const HALF_Y = 295;
 const SPLIT_DX = 95;
@@ -411,27 +410,6 @@ export default function Level391({ lang, solved, onSolved, onMistake, onProgress
           ))}
         </>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "موجود کوچک آزاد شد!"
-              : "The tiny creature is free!"
-            : split && !freed
-              ? fa
-                ? ""
-                : ""
-              : !split
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? "موجود کوچک آزاد شد!"
-                  : "The tiny creature is free!"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

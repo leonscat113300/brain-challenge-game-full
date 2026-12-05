@@ -431,19 +431,6 @@ export default function Level473({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "24%", top: "92%", width: "52%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5B4B7A]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "شهاب‌سنگ‌ها را با کشیدن به مسیرهای خالی هدایت کردم و راه برای سفینه باز شد."
-              : "I guided the meteors into the empty lanes and the path opened for the ship."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

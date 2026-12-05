@@ -38,7 +38,6 @@ import { Scene, sfx, useDragMove, overElement, Pulse } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.45)" };
 
 const LADDER_START = { x: 430, y: 418 };
 const WINDOW_TARGET = { x: 250, y: 140 };
@@ -361,31 +360,6 @@ export default function Level416({ lang, solved, onSolved, onMistake, onProgress
             <path d="M 10 1 L 12 7 L 18 7.5 L 13.5 11.5 L 15 17.5 L 10 14 L 5 17.5 L 6.5 11.5 L 2 7.5 L 8 7 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="1.4" />
           </svg>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? ""
-              : ""
-            : hatchOpen
-              ? fa
-                ? "دریچهٔ سقف باز شد و نور بیرون می‌زند!"
-                : "The hatch is open and light pours out!"
-            : placed && printCount >= PRINTS.length
-              ? fa
-                ? ""
-                : ""
-            : placed
-              ? fa
-                ? "نردبان وصل شد! رد کفش‌ها پیدا می‌شوند…"
-                : "The ladder is set! Footprints are appearing…"
-              : fa
-                ? "دزد از روی سقف فرار کرده! نردبان را به پنجرهٔ طبقهٔ بالا برسان"
-                : "The thief escaped over the roof! Drag the ladder to the upstairs window"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -131,19 +131,6 @@ export default function Level255({ lang, solved, onSolved, onMistake, onProgress
         <div ref={handsRef} className="absolute" style={{ left: "-30%", top: "-32%", width: "160%", height: "55%" }} aria-hidden />
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#6D4C41]">
-          {seated
-            ? fa
-              ? "کودک بادکنکش را گرفت!"
-              : "The child caught his balloon!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

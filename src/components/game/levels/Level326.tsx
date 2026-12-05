@@ -221,17 +221,6 @@ export default function Level326({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "سفینه با موفقیت عبور کرد!" : "The ship passed through!"
-            : attract
-              ? fa ? "قطب‌ها جذب شدند؛ دروازه باز است!" : "Poles attract; the gate is open!"
-              : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

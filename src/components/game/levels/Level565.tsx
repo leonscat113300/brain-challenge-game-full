@@ -306,19 +306,6 @@ export default function Level565({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#8C5A2B]" style={{ textShadow: "0 1px 2px rgba(255,255,255,.65)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "همین! شمعِ وسط که خاموش شود، دو شمع کناری روشن می‌مانند."
-              : "Exactly! Blow out the middle one and the two sides stay lit."
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

@@ -264,31 +264,6 @@ export default function Level289({ lang, solved, onSolved, onMistake, onProgress
         ))}
       </svg>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#3E5A32]">
-          {done
-            ? fa
-              ? "سگ دوباره کنار صاحبش است!"
-              : "The dog is back with its owner!"
-            : dogArrived
-              ? fa
-                ? "سگ دارد می‌دود..."
-                : "The dog is running over..."
-            : leashGiven
-              ? fa
-                ? "صاحب سگ را صدا می‌زند!"
-                : "The owner is calling!"
-            : bushAside
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

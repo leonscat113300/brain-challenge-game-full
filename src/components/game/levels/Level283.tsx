@@ -147,23 +147,6 @@ export default function Level283({ lang, solved, onSolved, onMistake, onProgress
       {/* ground */}
       <div className="absolute inset-x-0 bottom-0 h-[13%]" style={{ background: "#9CCC65", borderTop: "6px solid #7CB342" }} aria-hidden />
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E5A32]">
-          {done
-            ? fa
-              ? "حسگر روز را دید و چراغ خاموش شد!"
-              : "The sensor saw daylight and the lamp switched off!"
-            : uncovered
-              ? fa
-                ? "حسگر آزاد شد؛ چراغ دارد خاموش می‌شود..."
-                : "The sensor is free; the lamp is switching off..."
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

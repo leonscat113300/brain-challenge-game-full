@@ -28,7 +28,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const BADGE_X = [358, 450, 542];
 const BADGE_COLORS = ["#EF5350", "#FFD54F", "#66BB6A"];
@@ -317,23 +316,6 @@ export default function Level387({ lang, solved, onSolved, onMistake, onProgress
           }}
         />
       ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p dir={fa ? "rtl" : "ltr"} className="text-center text-xs font-black text-[#4A3660]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "طلسم شکست و قلعه آزاد شد!"
-              : "The spell is broken and the castle is free!"
-            : blownCount === 0
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

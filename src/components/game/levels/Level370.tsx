@@ -29,7 +29,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 type SymId = "eye" | "key" | "heart";
 const ORDER: SymId[] = ["eye", "key", "heart"];
@@ -355,21 +354,6 @@ export default function Level370({ lang, solved, onSolved, onMistake, onProgress
           </div>
         );
       })}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={CAPTION_STYLE}>
-          {done
-            ? fa ? "کتاب جادو باز شد! 📖✨" : "The spellbook unlocked! 📖✨"
-            : !pageOpen
-              ? fa ? "" : ""
-              : placed === 0
-                ? fa ? "" : ""
-                : placed === 1
-                  ? fa ? "" : ""
-                  : fa ? "" : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

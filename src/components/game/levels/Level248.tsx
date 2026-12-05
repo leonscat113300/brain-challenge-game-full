@@ -197,19 +197,6 @@ export default function Level248({ lang, solved, onSolved, onMistake, onProgress
         </button>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#546E7A]">
-          {moved
-            ? fa
-              ? ""
-              : ""
-            : fa
-              ? "بخارِ کتری بی‌خطر است ولی حسگر نمی‌داند! آن را جابه‌جا کن."
-              : "Kettle steam is harmless, but the sensor can't tell! Relocate it."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

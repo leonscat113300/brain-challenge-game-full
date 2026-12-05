@@ -21,7 +21,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const LAMP_BASE = { x: 135, y: 352 };
 const LAMP_LOCK = { x: 612, y: 340 };
@@ -295,23 +294,6 @@ export default function Level375({ lang, solved, onSolved, onProgress, hintPulse
         >
           <LanternArt />
         </button>
-      </div>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "سایهٔ جادوگر برگشت!"
-              : "The wizard found his shadow!"
-            : locked
-              ? fa
-                ? "سایه روی دیوار برگشت!"
-                : "The shadow is back on the wall!"
-              : fa
-                ? ""
-                : ""}
-        </p>
       </div>
 
       {/* celebration */}

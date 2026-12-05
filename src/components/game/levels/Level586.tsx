@@ -27,7 +27,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#8E3B46", "#2FA898", "#FFD154", "#E8A8B8"];
 
 const SUM_TOAST = { fa: "مجموع رقم‌ها ۹ نیست! دوباره فکر کن.", en: "The digit sum is not 9! Think again." };
@@ -281,19 +280,6 @@ export default function Level586({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "4%", top: "94.5%", width: "92%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#CDEBDD]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "عدد جادویی هر دو شرط را با هم درست کرد!"
-              : "The magic number satisfied both conditions at once!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (

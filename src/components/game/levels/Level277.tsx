@@ -235,23 +235,6 @@ export default function Level277({ lang, solved, onSolved, onMistake, onProgress
         </div>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D2717]">
-          {done
-            ? fa
-              ? "ساعت میدان درست شد!"
-              : "The square clock is fixed!"
-            : cuckoo
-              ? fa
-                ? "کو کو! زمان درست است."
-                : "Cuckoo! The time is right."
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

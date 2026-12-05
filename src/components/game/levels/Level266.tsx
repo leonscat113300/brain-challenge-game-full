@@ -201,31 +201,6 @@ export default function Level266({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "12%", bottom: "3%", width: "76%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#33691E]">
-          {done
-            ? fa
-              ? "بادبادک برگشت؛ بچه شاد است!"
-              : "The kite is back — the child is happy!"
-            : kiteDown
-              ? fa
-                ? "بادبادک پایین آمد!"
-                : "The kite sailed down!"
-              : delivering
-                ? fa
-                  ? "نخ به دست کودک رسید..."
-                  : "The string reached the child..."
-                : found
-                  ? fa
-                    ? "قرقرهٔ نخ را به دست کودک برسان."
-                    : "Bring the spool to the child's hand."
-                  : fa
-                    ? "به پشت درخت نگاه کن؛ چیزی بیرون زده!"
-                    : "Look behind the tree — something peeks out!"}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

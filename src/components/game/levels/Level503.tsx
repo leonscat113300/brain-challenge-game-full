@@ -509,19 +509,6 @@ export default function Level503({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "22%", top: "92%", width: "56%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F4E6EB]" style={{ textShadow: "0 1px 0 rgba(0,0,0,.7)" }} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "همه با یک چراغ و ۱۵ دقیقه از پل گذشتند!"
-              : "Everyone crossed with one lantern in just 15 minutes!"
-            : fa
-              ? ""
-              : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

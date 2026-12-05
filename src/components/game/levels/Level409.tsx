@@ -239,19 +239,6 @@ export default function Level409({ lang, solved, onSolved, onMistake, onProgress
         </>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "ساعت ۵:۰۰، همان زمان حادثه بود! ⏰✨"
-              : "The 5:00 clock was the incident time! ⏰✨"
-            : fa
-              ? "کدام ساعت زمان حادثه را نشان می‌دهد؟ با گزارش ۵:۰۰ مقایسه کن!"
-              : "Which clock shows the incident time? Compare with the 5:00 report!"}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

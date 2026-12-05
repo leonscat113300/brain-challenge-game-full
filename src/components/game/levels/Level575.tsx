@@ -432,19 +432,6 @@ export default function Level575({ lang, solved, onSolved, onMistake, onProgress
         </div>
       )}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#CFE8D6]" dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "مسیرت هوشمندانه و بی‌بازگشت بود!"
-              : "Your path was clever — it never doubled back!"
-            : fa
-              ? "از یک فانوس شروع کن و مسیر را ادامه بده."
-              : "Start from one lantern and keep the path going."}
-        </p>
-      </div>
-
       {/* celebration */}
       {celebrate && (
         <>

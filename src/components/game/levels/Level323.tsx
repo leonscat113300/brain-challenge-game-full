@@ -223,19 +223,6 @@ export default function Level323({ lang, solved, onSolved, onMistake, onProgress
         </button>
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "14%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#E8DCCE]">
-          {done
-            ? fa ? "سیگنال به زمین رسید!" : "The signal reached Earth!"
-            : locked
-              ? fa ? "" : ""
-              : dragging
-                ? fa ? "" : ""
-                : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

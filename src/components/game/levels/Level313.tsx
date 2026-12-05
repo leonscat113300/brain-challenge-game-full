@@ -213,21 +213,6 @@ export default function Level313({ lang, solved, onSolved, onMistake, onProgress
         </div>
       ))}
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "3%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF3D6]">
-          {done
-            ? fa ? "حالا فضانورد می‌تواند راه برود!" : "Now the astronaut can walk!"
-            : walking
-              ? fa ? "در حال راه رفتن..." : "Walking..."
-              : attached.every(Boolean)
-                ? ""
-                : attached.some(Boolean)
-                  ? fa ? "" : "" /* step-tutorial captions removed by request */
-                  : fa ? "" : ""}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

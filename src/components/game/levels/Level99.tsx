@@ -240,17 +240,6 @@ export default function Level99({ lang, solved, onSolved, onMistake, onProgress,
         </div>
       </div>
 
-      {/* caption */}
-      <div className="pointer-events-none absolute left-1/2 top-[4%] w-[86%] -translate-x-1/2 text-center text-sm font-bold text-[#3B2E5A] opacity-75">
-        {lang === "fa"
-          ? filled.every(Boolean)
-            ? ""
-            : ""
-          : filled.every(Boolean)
-            ? "Watch the levels; which one goes down?"
-            : "Pour water into all three containers!"}
-      </div>
-
       {/* found! badge */}
       {found && (
         <div className="pointer-events-none absolute left-1/2 top-[16%] w-[46%] -translate-x-1/2" style={{ animation: "star-pop 0.6s ease-out both" }} aria-hidden>

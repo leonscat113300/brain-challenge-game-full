@@ -153,19 +153,6 @@ export default function Level285({ lang, solved, onSolved, onMistake, onProgress
         })}
       </div>
 
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", bottom: "2.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E5A32]">
-          {done
-            ? fa
-              ? "ساختمان بلندتر، سایهٔ بلندتری می‌اندازد!"
-              : "The taller building casts the longer shadow!"
-            : fa
-              ? "خورشید از چپ می‌تابد؛ سایه‌ها روی زمین را مقایسه کن."
-              : "The sun shines from the left; compare the shadows on the ground."}
-        </p>
-      </div>
-
       {/* celebration */}
       {done && (
         <>

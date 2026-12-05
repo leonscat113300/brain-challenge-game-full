@@ -31,7 +31,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.6)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#8D6E63", "#7CB56B"];
 
 const START: [number, number] = [92, 232];
@@ -323,23 +322,6 @@ export default function Level435({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "مسیر درست به اتاق فرار می‌رسید! 🚪✨"
-              : "The right corridor reached the escape room! 🚪✨"
-            : toast
-              ? fa
-                ? "بن‌بست! مأمور برمی‌گردد و دوباره امتحان می‌کند."
-                : "Dead end! The agent walks back and tries again."
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

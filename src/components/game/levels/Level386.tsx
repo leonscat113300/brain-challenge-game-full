@@ -26,7 +26,6 @@ import type { DragState } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 const EGG_START = { x: 292, y: 330 };
 const NEST = { x: 452, y: 336 };
@@ -352,23 +351,6 @@ export default function Level386({ lang, solved, onSolved, onMistake, onProgress
           <DragonArt mood={mood} />
         </svg>
       </button>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p dir={fa ? "rtl" : "ltr"} className="text-center text-xs font-black text-[#5A4676]" style={CAPTION_STYLE}>
-          {done
-            ? fa
-              ? "تخم گرم شد و اژدهای کوچک سرک کشید!"
-              : "The egg is warm and the baby dragon peeks out!"
-            : phase === 0
-              ? fa
-                ? ""
-                : ""
-              : fa
-                ? ""
-                : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

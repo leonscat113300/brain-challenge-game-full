@@ -32,7 +32,6 @@ import { Scene, sfx, useDragMove } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(0,0,0,.55)" };
 const CONFETTI_COLORS = ["#FFD154", "#4DB6AC", "#F48FB1", "#7CB56B"];
 const BAR_H = [18, 34, 26, 44, 30, 52, 38, 24, 46, 58, 34, 28, 50, 40, 22, 36, 54, 30, 20, 26, 14, 18, 10, 8];
 const STEP = (770 - 130) / (BAR_H.length - 1);
@@ -282,27 +281,6 @@ export default function Level430({ lang, solved, onSolved, onMistake, onProgress
             </button>
           </div>
         ))}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "ملاقات ساعت ۹، پشت دروازه! 🔊✨"
-              : "Meeting at 9:00, behind the gate! 🔊✨"
-            : picked === 0
-              ? fa
-                ? "آفرین! جمله کامل شد: ملاقات ساعت ۹، پشت دروازه."
-                : "Great! The sentence is complete: meeting at 9:00, behind the gate."
-              : endReached
-                ? fa
-                  ? ""
-                  : ""
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -32,7 +32,6 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 
 const PAPER_START = { x: 220, y: 348 };
 const LAMP = { x: 480, y: 220 };
@@ -302,27 +301,6 @@ export default function Level405({ lang, solved, onSolved, onMistake, onProgress
           </button>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "نامهٔ مخفی خوانده شد!"
-              : "The secret note is read!"
-            : revealed
-              ? fa
-                ? ""
-                : ""
-              : snapped
-                ? fa
-                  ? "گرما دارد کارش را می‌کند…"
-                  : "The warmth is working…"
-                : fa
-                  ? ""
-                  : ""}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

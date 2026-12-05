@@ -28,7 +28,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#7FCB8F", "#C9A227"];
 const SUSPECTS = [
   { x: 180, fa: "مظنون با کلاه گرد و کیف دستی", en: "suspect with round hat and handbag" },
@@ -325,23 +324,6 @@ export default function Level412({ lang, solved, onSolved, onMistake, onProgress
           </svg>
         </>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done
-            ? fa
-              ? "دزد پیدا شد! کلاه گرد و کیف دستی داشت 🕵️✨"
-              : "Found the thief! The round hat and handbag gave it away 🕵️✨"
-            : picked
-              ? fa
-                ? "آفرین! سایه رنگ گرفت و دزد را لو داد."
-                : "Great! The shadow lit up and revealed the thief."
-              : fa
-                ? "کدام سایه متعلق به دزد است؟ کلاه و کیف را مقایسه کن!"
-                : "Which shadow belongs to the thief? Compare the hat and the bag!"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

@@ -22,7 +22,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 4px rgba(0,0,0,.5)" };
 
 export default function Level382({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const [rings, setRings] = useState(0);
@@ -229,13 +228,6 @@ export default function Level382({ lang, solved, onSolved, onMistake, onProgress
           )}
         </svg>
       </button>
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F2E8D5]" style={CAPTION_STYLE}>
-          {done ? (fa ? "نگهبان بیدار شد!" : "The guard is awake!") : fa ? "نگهبان خوابیده؛ او را بیدار کن!" : "The guard fell asleep; wake him up!"}
-        </p>
-      </div>
 
       {/* celebration */}
       {done && (

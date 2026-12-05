@@ -32,7 +32,6 @@ import { num } from "@/lib/game/utils";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 2px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#2A5C5A", "#7CB56B", "#FFD154", "#E8A8B8"];
 
 /** Fixed left→right visual order — do NOT reverse for RTL. */
@@ -382,19 +381,6 @@ export default function Level580({ lang, solved, onSolved, onMistake, onProgress
           </span>
         </div>
       )}
-
-      {/* caption */}
-      <div className="absolute" style={{ left: "18%", top: "94.5%", width: "64%" }} aria-hidden>
-        <p className="text-center text-xs font-black text-[#F3DFBC]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {frozen
-            ? fa
-              ? "شمارش از راست، قورباغه را نشان داد."
-              : "Counting from the right pointed to the frog!"
-            : fa
-              ? `به ${num(4, fa ? "fa" : "en")} دوست روی صحنه نگاه کن و با دقت از لبهٔ راست بشمار.`
-              : `Watch the ${num(4, fa ? "fa" : "en")} friends on stage and count carefully from the right edge.`}
-        </p>
-      </div>
 
       {/* celebration */}
       {celebrate && (
