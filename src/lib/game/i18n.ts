@@ -23,7 +23,6 @@ export const STR = {
   to: { fa: "تا", en: "to" },
   victory: { fa: "پیروزی!", en: "Victory!" },
   brilliant: { fa: "آفرین! عالی بود", en: "Brilliant!" },
-  showAnswer: { fa: "پاسخ:", en: "Answer:" },
   nextLevel: { fa: "مرحله بعد", en: "Next Level" },
   replay: { fa: "دوباره", en: "Replay" },
   map: { fa: "نقشه مراحل", en: "Level Map" },
