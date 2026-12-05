@@ -13,9 +13,10 @@ import { Scene, sfx } from "./shared";
 /* with wainscot + a picture lamp; a framed landscape painting (44%    */
 /* wide, aspect 2:1 at (450,228), wooden frame #8D6E63, canvas         */
 /* #FFE0B2: sun, two mountains, 3 pines, little house). A round white  */
-/* ROTATION BADGE (↻) sits at the frame's bottom-right corner (630,    */
-/* 312). Tap badge → the whole painting rotates 180° with a springy    */
-/* keyframe (sfx.tick, tiny sparkle), flipped toggles (tapping again   */
+/* ROTATION BADGE ("180°" mark over a dashed flip axis — no arrow icon) */
+/* sits at the frame's bottom-right corner (630, 312). Tap badge → the  */
+/* whole painting rotates 180° with a springy keyframe (sfx.tick, tiny  */
+/* sparkle), flipped toggles (tapping again                             */
 /* flips it back — allowed, no penalty); onProgress(0.5) on first      */
 /* flip. When flipped, a dashed golden KEY silhouette fades in over    */
 /* the flipped-mountains area (450,168) with a gentle pulse — tap it   */
@@ -242,9 +243,11 @@ export default function Level431({ lang, solved, onSolved, onMistake, onProgress
           className="flex h-full w-full items-center justify-center rounded-full"
           style={{ background: "#FFFDF5", border: "3.5px solid #8D6E63", boxShadow: "0 3px 5px rgba(0,0,0,.18)", animation: hlBadge ? `l431-hint 1.1s ease-in-out ${hintPulse}` : undefined }}
         >
-          <svg viewBox="0 0 28 28" className="block w-[62%]" aria-hidden>
-            <path d="M 20.5 7.5 A 8.5 8.5 0 1 0 22.5 14" fill="none" stroke="#5D4037" strokeWidth="3.2" strokeLinecap="round" />
-            <path d="M 16 2.5 L 24.5 5.5 L 19.5 12 Z" fill="#5D4037" />
+          <svg viewBox="0 0 40 28" className="block w-[74%]" aria-hidden>
+            <text x="20" y="15" textAnchor="middle" fontSize="12.5" fontWeight={900} fill="#5D4037">
+              {fa ? "۱۸۰°" : "180°"}
+            </text>
+            <line x1="7" y1="23" x2="33" y2="23" stroke="#A1887F" strokeWidth="2.6" strokeDasharray="4 3" strokeLinecap="round" />
           </svg>
         </div>
       </button>

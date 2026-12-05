@@ -122,7 +122,7 @@ export default function Level305({ lang, solved, onSolved, onMistake, onProgress
 
       {/* solar panel on stand (center) */}
       <div className="absolute" style={{ left: "34%", top: "26%", width: "30%" }}>
-        <div style={{ transform: `rotate(${angle}deg)`, transformOrigin: "50% 82%", transition: "transform .45s cubic-bezier(.34,1.3,.64,1)", filter: hintPulse > 0 && aimed && !solved ? "drop-shadow(0 0 14px #FFD154)" : undefined }}>
+        <div style={{ transform: `rotate(${angle}deg)`, transformOrigin: "50% 82%", transition: "transform .45s cubic-bezier(.34,1.3,.64,1)", pointerEvents: "none", filter: hintPulse > 0 && aimed && !solved ? "drop-shadow(0 0 14px #FFD154)" : undefined }}>
           <svg viewBox="0 0 120 100" className="block w-full">
             {/* panel body */}
             <rect x="12" y="6" width="96" height="58" rx="8" fill="#4A3660" stroke="#2B2150" strokeWidth="4" />
@@ -136,8 +136,9 @@ export default function Level305({ lang, solved, onSolved, onMistake, onProgress
             <rect x="42" y="92" width="36" height="6" rx="3" fill="#78909C" />
           </svg>
         </div>
-        {/* rotate button */}
-        <div style={{ marginTop: "4%", textAlign: "center" }}>
+        {/* rotate button — kept above the transformed panel (transform creates a stacking
+            context that would otherwise paint above + swallow the button's taps) */}
+        <div style={{ marginTop: "4%", textAlign: "center", position: "relative", zIndex: 2 }}>
           <button
             onClick={rotate}
             disabled={solved || done}

@@ -35,8 +35,18 @@ const REL_TOAST = { fa: "جمع درست است، اما نسبت‌ها نه!",
 function CatArt({ jump }: { jump: boolean }) {
   return (
     <svg viewBox="0 0 120 140" width="100%" height="100%" style={{ display: "block", animation: jump ? "l590-jump .8s ease" : "l590-bob 3s ease-in-out infinite" }} aria-hidden>
+      {/* tail */}
+      <path d="M92,118 Q112,114 110,96 Q108,84 96,88" fill="none" stroke="#B06A7E" strokeWidth="10" strokeLinecap="round" />
+      <path d="M92,118 Q112,114 110,96 Q108,84 96,88" fill="none" stroke="#E8A8B8" strokeWidth="5" strokeLinecap="round" />
+      {/* body + chest patch */}
+      <ellipse cx="60" cy="110" rx="38" ry="26" fill="#E8A8B8" stroke="#B06A7E" strokeWidth="3.5" />
+      <ellipse cx="60" cy="118" rx="17" ry="12" fill="#F7D4DC" />
+      {/* ears with inner detail */}
       <path d="M32,44 L26,16 L48,32 Z" fill="#E8A8B8" stroke="#B06A7E" strokeWidth="3.5" strokeLinejoin="round" />
+      <path d="M33,38 L29,23 L43,31 Z" fill="#F2A9C4" />
       <path d="M88,44 L94,16 L72,32 Z" fill="#E8A8B8" stroke="#B06A7E" strokeWidth="3.5" strokeLinejoin="round" />
+      <path d="M87,38 L91,23 L77,31 Z" fill="#F2A9C4" />
+      {/* head */}
       <circle cx="60" cy="62" r="36" fill="#E8A8B8" stroke="#B06A7E" strokeWidth="4" />
       <ellipse cx="60" cy="76" rx="24" ry="18" fill="#F7D4DC" />
       <circle cx="47" cy="54" r="5.5" fill="#3E2A1E" />
@@ -47,6 +57,10 @@ function CatArt({ jump }: { jump: boolean }) {
       <path d="M48,76 Q54,82 60,76 Q66,82 72,76" fill="none" stroke="#B06A7E" strokeWidth="2.5" strokeLinecap="round" />
       <circle cx="34" cy="68" r="4.5" fill="#F2B8C6" opacity="0.9" />
       <circle cx="86" cy="68" r="4.5" fill="#F2B8C6" opacity="0.9" />
+      {/* whiskers */}
+      <path d="M26,62 L12,58 M26,68 L12,71" stroke="#B06A7E" strokeWidth="2" strokeLinecap="round" />
+      <path d="M94,62 L108,58 M94,68 L108,71" stroke="#B06A7E" strokeWidth="2" strokeLinecap="round" />
+      {/* paws */}
       <ellipse cx="40" cy="132" rx="12" ry="6" fill="#E8A8B8" stroke="#B06A7E" strokeWidth="3" />
       <ellipse cx="80" cy="132" rx="12" ry="6" fill="#E8A8B8" stroke="#B06A7E" strokeWidth="3" />
     </svg>
@@ -56,16 +70,32 @@ function CatArt({ jump }: { jump: boolean }) {
 function MouseArt({ jump }: { jump: boolean }) {
   return (
     <svg viewBox="0 0 120 140" width="100%" height="100%" style={{ display: "block", animation: jump ? "l590-jump .8s ease" : "l590-bob 3.2s ease-in-out infinite" }} aria-hidden>
-      <circle cx="52" cy="30" r="14" fill="#B8A88C" stroke="#7A6A52" strokeWidth="3.5" />
-      <circle cx="52" cy="30" r="6" fill="#F7E8D0" />
-      <circle cx="66" cy="112" r="20" fill="#B8A88C" stroke="#7A6A52" strokeWidth="4" />
-      <circle cx="40" cy="70" r="24" fill="#B8A88C" stroke="#7A6A52" strokeWidth="4" />
-      <ellipse cx="40" cy="80" rx="15" ry="11" fill="#E2D5BC" />
-      <circle cx="32" cy="64" r="4" fill="#3E2A1E" />
-      <circle cx="48" cy="64" r="4" fill="#3E2A1E" />
-      <circle cx="26" cy="72" r="3.5" fill="#E8A8B8" opacity="0.9" />
-      <path d="M40,74 Q44,79 48,74" fill="none" stroke="#7A6A52" strokeWidth="2.5" strokeLinecap="round" />
-      <path d="M64,112 q18,4 22,-8 M64,112 q18,10 24,2" fill="none" stroke="#7A6A52" strokeWidth="3" strokeLinecap="round" />
+      {/* tail */}
+      <path d="M56,104 Q88,102 90,82 Q91,66 78,70" fill="none" stroke="#7A6A52" strokeWidth="6" strokeLinecap="round" />
+      <path d="M56,104 Q88,102 90,82 Q91,66 78,70" fill="none" stroke="#B8A88C" strokeWidth="2.5" strokeLinecap="round" />
+      {/* round ears with inner detail */}
+      <circle cx="26" cy="37" r="13" fill="#B8A88C" stroke="#7A6A52" strokeWidth="3.5" />
+      <circle cx="26" cy="35" r="6" fill="#F7E8D0" />
+      <circle cx="54" cy="37" r="13" fill="#B8A88C" stroke="#7A6A52" strokeWidth="3.5" />
+      <circle cx="54" cy="35" r="6" fill="#F7E8D0" />
+      {/* head + body blob */}
+      <ellipse cx="40" cy="78" rx="27" ry="34" fill="#B8A88C" stroke="#7A6A52" strokeWidth="4" />
+      <ellipse cx="40" cy="92" rx="16" ry="16" fill="#E2D5BC" />
+      {/* face */}
+      <circle cx="31" cy="63" r="4.5" fill="#3E2A1E" />
+      <circle cx="49" cy="63" r="4.5" fill="#3E2A1E" />
+      <circle cx="32.5" cy="61.5" r="1.5" fill="#FFF" />
+      <circle cx="50.5" cy="61.5" r="1.5" fill="#FFF" />
+      <circle cx="40" cy="72" r="3.5" fill="#E8A8B8" stroke="#7A6A52" strokeWidth="1.5" />
+      <path d="M36,78 Q40,82 44,78" fill="none" stroke="#7A6A52" strokeWidth="2" strokeLinecap="round" />
+      <circle cx="23" cy="70" r="3.5" fill="#E8A8B8" opacity="0.9" />
+      <circle cx="57" cy="70" r="3.5" fill="#E8A8B8" opacity="0.9" />
+      {/* whiskers */}
+      <path d="M28,72 L13,68 M28,76 L13,79" stroke="#7A6A52" strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M52,72 L67,68 M52,76 L67,79" stroke="#7A6A52" strokeWidth="1.8" strokeLinecap="round" />
+      {/* feet */}
+      <ellipse cx="30" cy="116" rx="9" ry="6" fill="#B8A88C" stroke="#7A6A52" strokeWidth="3" />
+      <ellipse cx="50" cy="116" rx="9" ry="6" fill="#B8A88C" stroke="#7A6A52" strokeWidth="3" />
     </svg>
   );
 }
@@ -73,19 +103,24 @@ function MouseArt({ jump }: { jump: boolean }) {
 function ElephantArt({ jump }: { jump: boolean }) {
   return (
     <svg viewBox="0 0 120 140" width="100%" height="100%" style={{ display: "block", animation: jump ? "l590-jump .8s ease" : "l590-bob 2.8s ease-in-out infinite" }} aria-hidden>
-      <ellipse cx="62" cy="88" rx="48" ry="38" fill="#9575CD" stroke="#4A2C6D" strokeWidth="4" />
-      <circle cx="44" cy="48" r="30" fill="#9575CD" stroke="#4A2C6D" strokeWidth="4" />
-      <path d="M22,34 L14,10 L36,26 Z" fill="#B39DDB" stroke="#4A2C6D" strokeWidth="3" strokeLinejoin="round" />
-      <path d="M58,30 L64,6 L72,32 Z" fill="#B39DDB" stroke="#4A2C6D" strokeWidth="3" strokeLinejoin="round" />
-      <circle cx="34" cy="44" r="6" fill="#2E1A47" />
-      <circle cx="52" cy="44" r="6" fill="#2E1A47" />
-      <circle cx="36" cy="42" r="2" fill="#FFF" />
-      <circle cx="54" cy="42" r="2" fill="#FFF" />
-      <path d="M56,58 Q64,60 62,72 Q60,86 46,88" fill="none" stroke="#4A2C6D" strokeWidth="9" strokeLinecap="round" />
-      <circle cx="30" cy="58" r="5" fill="#B39DDB" opacity="0.9" />
-      <path d="M30,58 Q26,66 32,72" fill="none" stroke="#7E57C2" strokeWidth="4" strokeLinecap="round" />
-      <ellipse cx="40" cy="126" rx="13" ry="7" fill="#7E57C2" stroke="#4A2C6D" strokeWidth="3" />
-      <ellipse cx="84" cy="126" rx="13" ry="7" fill="#7E57C2" stroke="#4A2C6D" strokeWidth="3" />
+      {/* tail */}
+      <path d="M106,80 Q122,88 114,102" fill="none" stroke="#4A2C6D" strokeWidth="4" strokeLinecap="round" />
+      {/* legs */}
+      <rect x="46" y="106" width="17" height="28" rx="7" fill="#9575CD" stroke="#4A2C6D" strokeWidth="3.5" />
+      <rect x="80" y="106" width="17" height="28" rx="7" fill="#9575CD" stroke="#4A2C6D" strokeWidth="3.5" />
+      {/* body */}
+      <ellipse cx="68" cy="88" rx="44" ry="34" fill="#9575CD" stroke="#4A2C6D" strokeWidth="4" />
+      {/* head */}
+      <circle cx="36" cy="50" r="28" fill="#9575CD" stroke="#4A2C6D" strokeWidth="4" />
+      {/* big floppy ear */}
+      <ellipse cx="22" cy="52" rx="14" ry="18" fill="#B39DDB" stroke="#4A2C6D" strokeWidth="3.5" />
+      {/* face */}
+      <circle cx="44" cy="44" r="5.5" fill="#2E1A47" />
+      <circle cx="46" cy="42" r="1.8" fill="#FFF" />
+      <circle cx="48" cy="56" r="4" fill="#B39DDB" opacity="0.9" />
+      {/* trunk — purple tube with dark outline */}
+      <path d="M58,66 Q66,72 63,83 Q60,96 44,98" fill="none" stroke="#4A2C6D" strokeWidth="13" strokeLinecap="round" />
+      <path d="M58,66 Q66,72 63,83 Q60,96 44,98" fill="none" stroke="#9575CD" strokeWidth="7" strokeLinecap="round" />
     </svg>
   );
 }

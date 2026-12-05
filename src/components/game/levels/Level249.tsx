@@ -84,12 +84,53 @@ export default function Level249({ lang, solved, onSolved, onMistake, onProgress
         <svg viewBox="0 0 340 250" className="block w-full">
           {/* door frame */}
           <rect x="8" y="8" width="324" height="234" rx="22" fill="#9FA8DA" stroke="#3B2E5A" strokeWidth="5" />
-          {/* door slab (slides when open) */}
+          {/* safe door slab (slides when open) — redesigned: shading, panel, hinges, dial, spoked handle */}
           <g style={{ transform: open ? "translateX(120px)" : "translateX(0)", transition: "transform .9s ease-in-out", opacity: open ? 0.55 : 1 }}>
+            {/* slab base with subtle top-light / bottom-shade */}
             <rect x="34" y="30" width="180" height="204" rx="16" fill="#7986CB" stroke="#3B2E5A" strokeWidth="5" />
-            <rect x="58" y="58" width="60" height="44" rx="8" fill="#A5B2F3" stroke="#3B2E5A" strokeWidth="3.5" />
-            <rect x="58" y="118" width="60" height="44" rx="8" fill="#A5B2F3" stroke="#3B2E5A" strokeWidth="3.5" />
-            <circle cx="186" cy="132" r="9" fill="#FFD54F" stroke="#3B2E5A" strokeWidth="4" />
+            <rect x="42" y="38" width="164" height="11" rx="5.5" fill="#A5B2F3" opacity="0.8" />
+            <rect x="42" y="211" width="164" height="14" rx="7" fill="#5C6BC0" opacity="0.55" />
+            {/* recessed inner panel */}
+            <rect x="52" y="58" width="140" height="160" rx="14" fill="#6C78C7" stroke="#3B2E5A" strokeWidth="3.5" />
+            <rect x="60" y="66" width="124" height="144" rx="10" fill="none" stroke="#4A55A4" strokeWidth="3" opacity="0.7" />
+            {/* corner rivets */}
+            <g fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="2">
+              <circle cx="64" cy="70" r="3.4" />
+              <circle cx="180" cy="70" r="3.4" />
+              <circle cx="64" cy="206" r="3.4" />
+              <circle cx="180" cy="206" r="3.4" />
+            </g>
+            {/* hinges on the door's left edge */}
+            <g>
+              <rect x="26" y="64" width="16" height="36" rx="6" fill="#5C6BC0" stroke="#3B2E5A" strokeWidth="3.5" />
+              <circle cx="34" cy="73" r="2.6" fill="#DCDCE6" />
+              <circle cx="34" cy="91" r="2.6" fill="#DCDCE6" />
+              <rect x="26" y="162" width="16" height="36" rx="6" fill="#5C6BC0" stroke="#3B2E5A" strokeWidth="3.5" />
+              <circle cx="34" cy="171" r="2.6" fill="#DCDCE6" />
+              <circle cx="34" cy="189" r="2.6" fill="#DCDCE6" />
+            </g>
+            {/* combination dial */}
+            <g>
+              <circle cx="100" cy="104" r="27" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="4" />
+              <circle cx="100" cy="104" r="17" fill="#A5B2F3" stroke="#3B2E5A" strokeWidth="3" />
+              {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+                <line key={a} x1="100" y1="79" x2="100" y2="85" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" transform={`rotate(${a} 100 104)`} />
+              ))}
+              <circle cx="100" cy="104" r="5.5" fill="#FFD154" stroke="#3B2E5A" strokeWidth="2.6" />
+              <path d="M95 68 h10 l-5 9 Z" fill="#FF6B81" stroke="#3B2E5A" strokeWidth="2.4" />
+            </g>
+            {/* spoked safe handle */}
+            <g>
+              <circle cx="100" cy="176" r="20" fill="none" stroke="#3B2E5A" strokeWidth="10" />
+              <circle cx="100" cy="176" r="20" fill="none" stroke="#DCDCE6" strokeWidth="5" />
+              {[0, 120, 240].map((a) => (
+                <g key={a} transform={`rotate(${a} 100 176)`}>
+                  <rect x="97" y="156" width="6" height="22" rx="3" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="2.6" />
+                  <circle cx="100" cy="155" r="4.5" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="2.6" />
+                </g>
+              ))}
+              <circle cx="100" cy="176" r="8" fill="#FFD154" stroke="#3B2E5A" strokeWidth="3" />
+            </g>
           </g>
           {/* bolt */}
           <rect
@@ -112,9 +153,13 @@ export default function Level249({ lang, solved, onSolved, onMistake, onProgress
               </text>
             </g>
           ))}
-          <text x="290" y="112" textAnchor="middle" fontSize="12" fontWeight="900" fill="#4A5064">
-            {fa ? "+ + ؟" : "+ + ?"}
-          </text>
+          {/* addition guide pill — centered in the middle of the scene so it is clearly visible */}
+          <g>
+            <rect x="132" y="96" width="76" height="30" rx="15" fill="#FFF3DC" stroke="#3B2E5A" strokeWidth="3.5" />
+            <text x="170" y="117" textAnchor="middle" fontSize="16" fontWeight="900" fill="#3B2E5A">
+              {fa ? "+ + ؟" : "+ + ?"}
+            </text>
+          </g>
           {/* lock display */}
           <rect x="234" y="132" width="92" height="34" rx="9" fill="#0B1E24" stroke="#263238" strokeWidth="3.5" />
           <text x="280" y="157" textAnchor="middle" fontSize="20" fontWeight="900" fill={open ? "#7CFFB2" : "#FFD54F"} style={{ fontFamily: "monospace" }}>

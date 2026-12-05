@@ -14,7 +14,7 @@ import { Scene, sfx } from "./shared";
 /* SCENE: dark cosmos (#1A1A2E); smiling sun at (450,225) w11%; dashed  */
 /* orbit rings r=105 (green, slow) and r=170 (pink, fast) drawn in an   */
 /* overlay SVG whose mapping matches pctX/pctY exactly; SYNC gauge      */
-/* «هماهنگی» at (760,110); control bar at (450,398) w32% with a round   */
+/* «هماهنگی» at (760,110); control bar at (450,416) w32% with a round   */
 /* pink knob labelled «سرعت سیارهٔ صورتی».                               */
 /* INTERACTION: knob drag (pointer events, constrained to the track)    */
 /* maps linearly to the pink planet's speed multiplier 2.2× → 0.2×      */
@@ -28,7 +28,7 @@ import { Scene, sfx } from "./shared";
 /* «سیاره‌ها را نمی‌شود گرفت؛ از نوار کنترل استفاده کن!».                */
 /* hintPulse: 1→glow both planets; 2→glow slider knob + track;          */
 /* 3→glow slider + gauge.                                               */
-/* KEY LAYOUT: sun (450,225); gauge (760,110) w17%; slider (450,398)    */
+/* KEY LAYOUT: sun (450,225); gauge (760,110) w17%; slider (450,416)    */
 /* w32%; rings overlay 2%/2% 96%/82% viewBox 0 0 900 460.               */
 /* ------------------------------------------------------------------ */
 
@@ -391,7 +391,7 @@ export default function Level482({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* control bar (bottom): draggable pink knob */}
-      <div className="absolute" style={{ left: `${pctX(450)}%`, top: `${pctY(398)}%`, width: "32%", minWidth: 208, transform: "translate(-50%, -50%)", zIndex: 30 }}>
+      <div className="absolute" style={{ left: `${pctX(450)}%`, top: `${pctY(416)}%`, width: "32%", minWidth: 208, transform: "translate(-50%, -50%)", zIndex: 30 }}>
         <p className="mb-1 text-center text-[11px] font-black text-[#FFE9B8]" dir={fa ? "rtl" : "ltr"} style={{ textShadow: "0 1px 3px rgba(10,5,30,.85)", margin: 0 }}>
           {fa ? "سرعت سیارهٔ صورتی" : "Pink planet speed"}
         </p>

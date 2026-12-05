@@ -123,6 +123,8 @@ export default function Level246({ lang, solved, onSolved, onMistake, onProgress
 
   return (
     <Scene bg="linear-gradient(180deg,#FFF8E1 0%,#F1EAD3 100%)">
+      {/* local keyframes: smooth stirring arc pivoting on the spoon-bowl center (0deg at rest → no snap) */}
+      <style>{`@keyframes stir-spoon { 0%,50%,100% { transform: rotate(0deg); } 25% { transform: rotate(-24deg); } 75% { transform: rotate(16deg); } }`}</style>
       {/* shelf + jars */}
       <div className="absolute" style={{ left: "8%", top: "10%", width: "46%" }} aria-hidden>
         <svg viewBox="0 0 240 120" className="block w-full">
@@ -200,6 +202,13 @@ export default function Level246({ lang, solved, onSolved, onMistake, onProgress
             <path d="M40 40 L50 190 a10 8 0 0 0 20 0 h30 a10 8 0 0 0 20 0 L130 40 Z" fill={phase === "dissolved" || phase === "stirring" ? "#B2EBF2" : "#B3E5FC"} opacity="0.85" stroke="#546E7A" strokeWidth="5" />
             {/* water surface */}
             <ellipse cx="85" cy="70" rx="44" ry="9" fill={phase === "dissolved" ? "#80DEEA" : "#E1F5FE"} opacity="0.9" />
+            {/* stirring ripples on the surface */}
+            {phase === "stirring" && (
+              <>
+                <ellipse cx="85" cy="70" rx="28" ry="6" fill="none" stroke="#E1F5FE" strokeWidth="3" style={{ animation: "pulse-ring .6s ease-in-out infinite", transformOrigin: "85px 70px" }} />
+                <ellipse cx="85" cy="70" rx="38" ry="7.5" fill="none" stroke="#E1F5FE" strokeWidth="2.2" opacity="0.7" style={{ animation: "pulse-ring .6s .3s ease-in-out infinite", transformOrigin: "85px 70px" }} />
+              </>
+            )}
             {/* sugar grains falling during pour */}
             {phase === "pouring" &&
               [0, 1, 2, 3, 4].map((i) => (
@@ -226,8 +235,8 @@ export default function Level246({ lang, solved, onSolved, onMistake, onProgress
                 <path d="M108 120 l2.6 7 7 2.6 -7 2.6 -2.6 7 -2.6 -7 -7 -2.6 7 -2.6 Z" style={{ animation: "breathe 1.3s .2s ease-in-out infinite", transformOrigin: "110px 129px" }} />
               </g>
             )}
-            {/* spoon */}
-            <g style={{ transformOrigin: "85px 90px", animation: phase === "stirring" ? "spin .65s ease-in-out 2" : undefined }}>
+            {/* spoon — stirs with a smooth eased arc around the bowl center (94,132) */}
+            <g style={{ transformOrigin: "94px 132px", animation: phase === "stirring" ? "stir-spoon .6s ease-in-out 2" : undefined }}>
               <line x1="128" y1="18" x2="98" y2="120" stroke="#90A4AE" strokeWidth="7" strokeLinecap="round" />
               <ellipse cx="94" cy="132" rx="14" ry="19" fill="#CFD8DC" stroke="#546E7A" strokeWidth="4" />
             </g>

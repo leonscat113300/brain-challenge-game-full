@@ -139,10 +139,10 @@ export default function Level179({ lang, solved, onSolved, onMistake, onProgress
           {[92, 118, 144, 170, 196].map((y) => (
             <path key={y} d={`M40 ${y} h220`} stroke="#E4E1EE" strokeWidth="2.4" />
           ))}
-          <text x="52" y="110" fontSize="14" fontWeight="800" fill="#3B2E5A">
+          <text x="150" y="110" textAnchor="middle" fontSize="14" fontWeight="800" fill="#3B2E5A">
             {fa ? "۲ + ۳ = ۵" : "2 + 3 = 5"}
           </text>
-          <text x="52" y="140" fontSize="14" fontWeight="800" fill="#3B2E5A">
+          <text x="150" y="140" textAnchor="middle" fontSize="14" fontWeight="800" fill="#3B2E5A">
             {fa ? "۱۰ − ۴ = ۶" : "10 − 4 = 6"}
           </text>
         </svg>

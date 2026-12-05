@@ -7,33 +7,54 @@ import { Scene, sfx } from "./shared";
 /* ------------------------------------------------------------------ */
 /* Level 243 — The Winding Path. DOCX: ربات باید از یک مسیر پیچ‌درپیچ   */
 /* عبور کند / مسیر را با کشیدن انگشت از نقطه شروع تا خروجی مشخص کن.    */
-/* (رسم مسیر) A 5x4 maze of solid wall blocks. The player presses the  */
-/* start pad and draws with one continuous stroke; sampling checks     */
-/* every point against wall rects — touching a wall flashes red, clears */
-/* the line and counts as a mistake. Releasing inside the exit cell    */
-/* makes the robot walk the drawn polyline, then win.                   */
+/* (رسم مسیر) A 6x4 maze of solid wall blocks with a winding snake     */
+/* corridor and dead-end pockets. The player presses the start pad and */
+/* draws with one continuous stroke; sampling checks every point       */
+/* against wall rects — touching a wall flashes red, clears the line   */
+/* and counts as a mistake. TWO glowing energy stars sit in side       */
+/* pockets: the stroke must pass through both (live pop feedback)      */
+/* before releasing inside the exit cell (stricter radius), otherwise  */
+/* it is a teaching fail. Then the robot walks the drawn polyline.     */
 /* Differs from Level 35 (free-form obstacle doodle): grid maze with   */
 /* wall collision + the robot physically follows the drawn stroke.     */
 /* ------------------------------------------------------------------ */
 
 const VW = 920;
 const VH = 620;
-const COLS = 5;
+const COLS = 6;
 const ROWS = 4;
 const CW = VW / COLS;
 const CH = VH / ROWS;
 
-/** solid wall cells (col,row) */
+/** solid wall cells (col,row) — winding snake corridor with dead-end pockets */
 const WALLS: Array<[number, number]> = [
+  [1, 0],
+  [2, 0],
   [2, 1],
-  [2, 2],
+  [4, 1],
+  [0, 2],
+  [4, 2],
   [2, 3],
-  [3, 2],
-  [3, 3],
-  [4, 3],
 ];
 const START = { c: 0, r: 3 };
-const EXIT = { c: 4, r: 0 };
+const EXIT = { c: 5, r: 0 };
+
+/** energy-star cells the stroke must pass through (inside side pockets) */
+const STARS: Array<[number, number]> = [
+  [0, 0],
+  [4, 3],
+];
+const STAR_COLLECT_R = 64;
+
+const starPath = (cx: number, cy: number, R: number, rin: number) => {
+  const pts: string[] = [];
+  for (let i = 0; i < 10; i++) {
+    const ang = -Math.PI / 2 + (i * Math.PI) / 5;
+    const rad = i % 2 === 0 ? R : rin;
+    pts.push(`${(cx + rad * Math.cos(ang)).toFixed(1)},${(cy + rad * Math.sin(ang)).toFixed(1)}`);
+  }
+  return `M${pts.join(" L")} Z`;
+};
 
 const cellRect = (c: number, r: number, inset: number) => ({
   x: c * CW + inset,
@@ -55,9 +76,11 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
   const [badFlash, setBadFlash] = useState(false);
   const [walking, setWalking] = useState(false);
   const [robot, setRobot] = useState<Pt | null>(null);
+  const [collected, setCollected] = useState<boolean[]>([false, false]);
   const [done, setDone] = useState(false);
   const fieldRef = useRef<HTMLDivElement | null>(null);
   const ptsRef = useRef<Pt[]>([]);
+  const collectedRef = useRef<boolean[]>([false, false]);
   const walkTimer = useRef<ReturnType<typeof setInterval> | null>(null);
   const timers = useRef<Array<ReturnType<typeof setTimeout>>>([]);
   const doneRef = useRef(false);
@@ -109,6 +132,8 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
         setPts([]);
         setDrawing(false);
         ptsRef.current = [];
+        collectedRef.current = [false, false];
+        setCollected([false, false]);
       }, 480)
     );
   };
@@ -130,6 +155,8 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
     }
     (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
     ptsRef.current = [s];
+    collectedRef.current = [false, false];
+    setCollected([false, false]);
     setPts([s]);
     setDrawing(true);
     sfx.tick();
@@ -148,6 +175,17 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
       });
       return;
     }
+    // collect the energy stars the stroke passes through (live feedback)
+    STARS.forEach(([c, r], si) => {
+      if (collectedRef.current[si]) return;
+      const sp = center(c, r);
+      if (Math.hypot(p.x - sp.x, p.y - sp.y) < STAR_COLLECT_R) {
+        collectedRef.current[si] = true;
+        setCollected([...collectedRef.current]);
+        sfx.pop();
+        onProgress(Math.min(0.6, 0.3 + collectedRef.current.filter(Boolean).length * 0.15));
+      }
+    });
     ptsRef.current = [...ptsRef.current, p];
     setPts(ptsRef.current);
   };
@@ -163,9 +201,16 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
       });
       return;
     }
+    if (collectedRef.current.some((v) => !v)) {
+      failDraw({
+        fa: "ربات هنوز انرژی ندارد! هر دو ستارهٔ انرژی را در مسیر بردار.",
+        en: "The robot has no power yet! Pick up both energy stars along the way.",
+      });
+      return;
+    }
     const ex = center(EXIT.c, EXIT.r);
     const last = line[line.length - 1];
-    if (Math.hypot(last.x - ex.x, last.y - ex.y) > 85) {
+    if (Math.hypot(last.x - ex.x, last.y - ex.y) > 72) {
       failDraw({
         fa: "",
         en: "Release your finger inside the exit cell (the flag)!",
@@ -206,7 +251,7 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
         onPointerUp={onUp}
         onPointerCancel={onUp}
         role="img"
-        aria-label={fa ? "ماز ربات؛ مسیر را از نقطهٔ شروع تا خروجی بکش" : "Robot maze; draw the path from start to exit"}
+        aria-label={fa ? "ماز ربات؛ مسیر را از نقطهٔ شروع تا خروجی بکش و ستاره‌های انرژی را بردار" : "Robot maze; draw the path from start to exit while collecting the energy stars"}
       >
         <svg viewBox={`0 0 ${VW} ${VH}`} className="block h-full w-full">
           {/* floor tiles */}
@@ -236,6 +281,21 @@ export default function Level243({ lang, solved, onSolved, onMistake, onProgress
               </g>
             );
           })}
+          {/* energy stars — the stroke must pass through both */}
+          {STARS.map(([c, r], si) =>
+            collected[si] ? null : (
+              <g
+                key={`star-${si}`}
+                style={{
+                  transformOrigin: `${center(c, r).x}px ${center(c, r).y}px`,
+                  animation: "breathe 1.3s ease-in-out infinite",
+                  filter: highlight ? "drop-shadow(0 0 12px #FFD154)" : undefined,
+                }}
+              >
+                <path d={starPath(center(c, r).x, center(c, r).y, 30, 13.5)} fill="#FFD154" stroke="#3B2E5A" strokeWidth="4.5" strokeLinejoin="round" />
+              </g>
+            )
+          )}
           {/* start pad */}
           <g>
             <circle cx={startP.x} cy={startP.y} r={40} fill="#FFD54F" stroke="#3B2E5A" strokeWidth="5" opacity={pts.length === 0 ? 1 : 0.45} />

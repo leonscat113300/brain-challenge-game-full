@@ -139,32 +139,31 @@ export default function Level204({ lang, solved, onSolved, onMistake, onProgress
         <path d="M0 6 h400" stroke="#3B2E5A" strokeWidth="3" opacity="0.3" />
       </svg>
 
-      {/* robot (decoy tap / rides away when rolling) */}
-      <button
-        onClick={tapRobot}
-        disabled={solved || attached}
-        aria-label={fa ? "ربات" : "robot"}
-        className="absolute block cursor-pointer"
-        style={{
-          left: "14%",
-          top: "12%",
-          width: "30%",
-          animation: robotShake ? "shake-hard .5s ease" : "wobble 2.4s ease-in-out infinite",
-          transform: rolling ? "translateX(115%) rotate(4deg)" : undefined,
-          transition: "transform 1.6s ease-in-out",
-          zIndex: 20,
-        }}
-      >
-        <RobotSvg rolling={rolling} hint={hintPulse > 0 && !solved} />
-        {!attached && (
-          <span className="absolute top-0 right-0 rounded-full bg-white px-2 py-0.5 text-[10px] font-black text-[#3B2E5A]" style={{ border: "2.5px solid #3B2E5A", whiteSpace: "nowrap" }} aria-hidden>
-            {fa ? "چرخم کجاست؟" : "where is my wheel?"}
-          </span>
-        )}
-      </button>
-
-      {/* axle drop zone */}
-      <div ref={axleRef} className="absolute" style={{ left: "24%", bottom: "4%", width: "24%", height: "14%" }} aria-hidden />
+      {/* robot (decoy tap / rides away when rolling) — wrapper keeps the axle
+          drop zone locked to the robot's empty wheel hub */}
+      <div className="absolute" style={{ left: "14%", top: "12%", width: "30%" }}>
+        <button
+          onClick={tapRobot}
+          disabled={solved || attached}
+          aria-label={fa ? "ربات" : "robot"}
+          className="relative block w-full cursor-pointer"
+          style={{
+            animation: robotShake ? "shake-hard .5s ease" : rolling ? undefined : "wobble 2.4s ease-in-out infinite",
+            transform: rolling ? "translateX(115%) rotate(4deg)" : undefined,
+            transition: "transform 1.6s ease-in-out",
+            zIndex: 20,
+          }}
+        >
+          <RobotSvg rolling={rolling} hint={hintPulse > 0 && !solved} />
+          {!attached && (
+            <span className="absolute top-0 right-0 rounded-full bg-white px-2 py-0.5 text-[10px] font-black text-[#3B2E5A]" style={{ border: "2.5px solid #3B2E5A", whiteSpace: "nowrap" }} aria-hidden>
+              {fa ? "چرخم کجاست؟" : "where is my wheel?"}
+            </span>
+          )}
+        </button>
+        {/* axle drop zone — centered on the empty hub (cx 60.8%, cy 89.3% of the robot) */}
+        <div ref={axleRef} className="absolute" style={{ left: "45%", top: "80%", width: "32%", height: "19%", pointerEvents: "none" }} aria-hidden />
+      </div>
 
       {/* detached wheel — drag to the axle */}
       {!attached && (

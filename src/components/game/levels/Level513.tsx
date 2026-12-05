@@ -26,7 +26,7 @@ const pctY = (y: number) => (y / 460) * 82 + 2;
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#B26A00", "#7CB56B"];
 
 const POD_SEQ = [3, 6, 12, 24, 48];
-const POD_X = [140, 260, 380, 500, 620];
+const POD_X = [110, 235, 360, 485, 610];
 const POD_Y = 224;
 const TILES = [
   { v: 2, x: 180 },
@@ -85,9 +85,9 @@ function DigitTile({
       style={{
         touchAction: "none",
         left: `${pctX(x)}%`,
-        top: `${pctY(392)}%`,
+        top: "84.3%", /* centered inside the tile tray */
         width: "6.6%",
-        minWidth: 56,
+        minWidth: 40,
         aspectRatio: "1 / 1",
         transform: `translate(calc(-50% + ${drag.x}px), calc(-50% + ${drag.y}px))`,
         zIndex: 30,
@@ -231,9 +231,6 @@ export default function Level513({ lang, solved, onSolved, onMistake, onProgress
             {/* tile tray */}
             <rect x="118" y="354" width="524" height="80" rx="16" fill="#B26A00" stroke="#8C5A2B" strokeWidth="5" />
             <rect x="130" y="364" width="500" height="60" rx="10" fill="#F3D9A4" stroke="#8C5A2B" strokeWidth="3" strokeDasharray="9 6" />
-            <text x="380" y="347" textAnchor="middle" fill="#8C5A2B" fontSize="14" fontWeight={800}>
-              {fa ? "کاشی‌های عدد" : "number tiles"}
-            </text>
           </svg>
         </div>
 
@@ -247,8 +244,8 @@ export default function Level513({ lang, solved, onSolved, onMistake, onProgress
               style={{
                 left: `${pctX(POD_X[i])}%`,
                 top: `${pctY(POD_Y)}%`,
-                width: "12.5%",
-                minWidth: 98,
+                width: "11.5%",
+                minWidth: 46,
                 aspectRatio: "110 / 92",
                 transform: "translate(-50%, -50%)",
                 zIndex: 12,
@@ -315,6 +312,13 @@ export default function Level513({ lang, solved, onSolved, onMistake, onProgress
             </div>
           );
         })}
+
+        {/* «کاشی‌های عدد» tray label (bigger, HTML for crisp text) */}
+        <div className="absolute" style={{ left: `${pctX(380)}%`, top: "72.5%", transform: "translate(-50%, -50%)", zIndex: 21 }} aria-hidden>
+          <span className="block rounded-full px-3 py-1 text-[12px] font-black" style={{ background: "#FFFDF6", border: "3px solid #8C5A2B", color: "#5D3A21", whiteSpace: "nowrap" }} dir={fa ? "rtl" : "ltr"}>
+            {fa ? "کاشی‌های عدد" : "number tiles"}
+          </span>
+        </div>
 
         {/* draggable digit tiles */}
         {TILES.map((t) => {

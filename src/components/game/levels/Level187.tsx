@@ -141,8 +141,8 @@ export default function Level187({ lang, solved, onSolved, onMistake, onProgress
             <path d="M10 78 Q55 60 100 74 Q145 60 190 78 L190 30 Q145 14 100 30 Q55 14 10 30 Z" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" strokeLinejoin="round" />
             <path d="M100 30 v44" stroke="#3B2E5A" strokeWidth="2.4" />
           </svg>
-          {/* four page cards */}
-          <div className="absolute inset-x-0 top-0 grid grid-cols-4 gap-1.5">
+          {/* four page cards — centered as a group, set slightly lower */}
+          <div className="absolute grid grid-cols-4 gap-1.5" style={{ left: "50%", top: "12%", width: "72%", transform: "translateX(-50%)" }}>
             {PAGES.map((p) => {
               const dim = done && picked !== p.kind;
               return (

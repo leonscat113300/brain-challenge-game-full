@@ -13,7 +13,7 @@ import { Scene, sfx, useDragMove } from "./shared";
 /* slate #3E4F59 walls + wood floor + cream/pink accents. LEFT: locked */
 /* wooden door (HTML tap target at (105,246); cobweb, spider + rusty   */
 /* keyhole). Center: clean floor with rug (NO footprints anywhere!),   */
-/* bed (175-345, y 288-364), wall sconce (250,150), small side table   */
+/* bed (222-400, y 270-388), wall sconce (300,150), small side table   */
 /* with cute cup (450,318), picture frame (350,150). RIGHT WALL: big   */
 /* window (frame x656-796, y 92-328) showing dark night sky, crescent  */
 /* moon + one star and an AJAR tilted inner pane — fully hidden behind */
@@ -30,7 +30,7 @@ import { Scene, sfx, useDragMove } from "./shared";
 /* hintPulse → gold radial pulse on curtain before open, on window     */
 /* after.                                                              */
 /* KEY SVG COORDS: curtain (725,206), window (725,210), door (105,246),*/
-/* table+cup (450,318), bed (175,300), rod y≈82, sparkles around       */
+/* table+cup (450,318), bed (230,316), rod y≈82, sparkles around       */
 /* (725,190).                                                          */
 /* DIFFERS from L405 (drag paper ONTO lamp): here a covering is slid   */
 /* sideways to reveal a fixed hidden target, then a tap step.          */
@@ -196,22 +196,22 @@ export default function Level413({ lang, solved, onSolved, onMistake, onProgress
           <ellipse cx="460" cy="408" rx="125" ry="20" fill="#F48FB1" opacity="0.45" />
           <ellipse cx="460" cy="408" rx="100" ry="13" fill="none" stroke="#FFF8E1" strokeWidth="3" opacity="0.5" />
           {/* wall sconce above the bed */}
-          <circle cx="248" cy="150" r="30" fill="#FFD154" opacity="0.16" />
-          <rect x="244" y="128" width="12" height="34" rx="5" fill="#5D4037" />
-          <path d="M 226 138 L 262 138 L 254 162 L 234 162 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="3.5" strokeLinejoin="round" />
-          <ellipse cx="244" cy="159" rx="12" ry="4.5" fill="#FFE082" />
+          <circle cx="298" cy="150" r="30" fill="#FFD154" opacity="0.16" />
+          <rect x="294" y="128" width="12" height="34" rx="5" fill="#5D4037" />
+          <path d="M 276 138 L 312 138 L 304 162 L 284 162 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="3.5" strokeLinejoin="round" />
+          <ellipse cx="294" cy="159" rx="12" ry="4.5" fill="#FFE082" />
           {/* picture frame */}
           <rect x="328" y="126" width="46" height="58" rx="7" fill="#8D6E63" stroke="#5D4037" strokeWidth="4" />
           <rect x="336" y="134" width="30" height="42" rx="4" fill="#16222B" />
           <circle cx="351" cy="152" r="8" fill="#FFF3C9" />
           <circle cx="355" cy="148" r="6" fill="#16222B" />
-          {/* bed */}
-          <rect x="172" y="254" width="16" height="118" rx="7" fill="#6D4C41" stroke="#4E342E" strokeWidth="3.5" />
-          <rect x="180" y="300" width="170" height="62" rx="12" fill="#8D6E63" stroke="#5D4037" strokeWidth="4" />
-          <rect x="188" y="286" width="54" height="28" rx="11" fill="#FFF8E1" stroke="#E0D5BC" strokeWidth="3" />
-          <rect x="248" y="300" width="102" height="62" rx="12" fill="#F48FB1" stroke="#D77A9E" strokeWidth="3.5" />
-          <rect x="188" y="362" width="14" height="12" rx="4" fill="#6D4C41" />
-          <rect x="326" y="362" width="14" height="12" rx="4" fill="#6D4C41" />
+          {/* bed — shifted forward/right so the doorway path stays clear */}
+          <rect x="222" y="270" width="16" height="118" rx="7" fill="#6D4C41" stroke="#4E342E" strokeWidth="3.5" />
+          <rect x="230" y="316" width="170" height="62" rx="12" fill="#8D6E63" stroke="#5D4037" strokeWidth="4" />
+          <rect x="238" y="302" width="54" height="28" rx="11" fill="#FFF8E1" stroke="#E0D5BC" strokeWidth="3" />
+          <rect x="298" y="316" width="102" height="62" rx="12" fill="#F48FB1" stroke="#D77A9E" strokeWidth="3.5" />
+          <rect x="238" y="376" width="14" height="12" rx="4" fill="#6D4C41" />
+          <rect x="376" y="376" width="14" height="12" rx="4" fill="#6D4C41" />
           {/* side table with cute cup */}
           <ellipse cx="450" cy="372" rx="24" ry="6" fill="#6D4C41" />
           <rect x="443" y="320" width="14" height="50" rx="4" fill="#6D4C41" stroke="#5D4037" strokeWidth="3" />
@@ -288,7 +288,7 @@ export default function Level413({ lang, solved, onSolved, onMistake, onProgress
       {/* the draggable curtain covering the window */}
       <div
         className="absolute"
-        style={{ left: `${pctX(CURTAIN.x)}%`, top: `${pctY(CURTAIN.y)}%`, width: "16%", minWidth: 126, aspectRatio: "140 / 244", transform: "translate(-50%, -50%)", zIndex: 14 }}
+        style={{ left: `${pctX(CURTAIN.x)}%`, top: `${pctY(CURTAIN.y)}%`, width: "16%", minWidth: 126, aspectRatio: "140 / 244", transform: "translate(-50%, -50%)", zIndex: 14, pointerEvents: curtainOpen ? "none" : "auto" }}
       >
         <div className="relative h-full w-full">
           {hlCurtain && (

@@ -29,33 +29,52 @@ function FireflySvg() {
 function ElephantSvg({ happy }: { happy: boolean }) {
   return (
     <svg viewBox="0 0 160 140" className="block h-full w-full" aria-hidden>
-      {/* ears */}
-      <ellipse cx="38" cy="46" rx="22" ry="28" fill="#B5B0CF" stroke="#3B2E5A" strokeWidth="4" />
-      <ellipse cx="118" cy="46" rx="22" ry="28" fill="#B5B0CF" stroke="#3B2E5A" strokeWidth="4" />
+      {/* tail with tuft */}
+      <path d="M134 88 Q146 96 142 112" fill="none" stroke="#3B2E5A" strokeWidth="6" strokeLinecap="round" />
+      <path d="M134 88 Q144 96 140 110" fill="none" stroke="#A6A0C3" strokeWidth="2.8" strokeLinecap="round" />
+      <circle cx="141" cy="114" r="3" fill="#3B2E5A" />
+      {/* ears (behind head) with soft inner shading */}
+      <ellipse cx="28" cy="46" rx="18" ry="22" fill="#B5B0CF" stroke="#3B2E5A" strokeWidth="4" />
+      <ellipse cx="26" cy="46" rx="10" ry="13" fill="#CFCADF" />
+      <ellipse cx="88" cy="46" rx="18" ry="22" fill="#B5B0CF" stroke="#3B2E5A" strokeWidth="4" />
+      <ellipse cx="90" cy="46" rx="10" ry="13" fill="#CFCADF" />
+      {/* legs (behind body) */}
+      <rect x="50" y="106" width="16" height="24" rx="7" fill="#918BB1" stroke="#3B2E5A" strokeWidth="4" />
+      <rect x="94" y="106" width="16" height="24" rx="7" fill="#918BB1" stroke="#3B2E5A" strokeWidth="4" />
+      <rect x="66" y="110" width="16" height="22" rx="7" fill="#A6A0C3" stroke="#3B2E5A" strokeWidth="4" />
+      <rect x="110" y="108" width="16" height="23" rx="7" fill="#A6A0C3" stroke="#3B2E5A" strokeWidth="4" />
+      {/* body + subtle belly shading */}
+      <ellipse cx="88" cy="90" rx="46" ry="32" fill="#A6A0C3" stroke="#3B2E5A" strokeWidth="4.5" />
+      <ellipse cx="92" cy="100" rx="28" ry="17" fill="#B5B0CF" />
       {/* head */}
-      <circle cx="78" cy="56" r="40" fill="#A6A0C3" stroke="#3B2E5A" strokeWidth="4.5" />
-      {/* trunk */}
-      <path d="M66 84 Q60 106 70 122 Q76 130 86 126" fill="none" stroke="#3B2E5A" strokeWidth="9" strokeLinecap="round" />
-      <path d="M68 84 Q63 104 72 118" fill="none" stroke="#A6A0C3" strokeWidth="10" strokeLinecap="round" />
+      <circle cx="56" cy="46" r="30" fill="#B5B0CF" stroke="#3B2E5A" strokeWidth="4.5" />
+      {/* outlined trunk with curled tip */}
+      <path d="M54 70 Q46 92 54 108 Q60 120 74 116" fill="none" stroke="#3B2E5A" strokeWidth="10" strokeLinecap="round" />
+      <path d="M54 70 Q48 92 56 107 Q62 117 72 114" fill="none" stroke="#A6A0C3" strokeWidth="5" strokeLinecap="round" />
+      {/* toenails */}
+      <ellipse cx="58" cy="127" rx="3" ry="2.4" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="1.8" />
+      <ellipse cx="118" cy="127" rx="3" ry="2.4" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="1.8" />
+      {/* face */}
       {happy ? (
         <>
-          <path d="M58 50 Q64 44 70 50" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
-          <path d="M86 50 Q92 44 98 50" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
-          <path d="M70 66 Q78 72 86 66" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
+          <path d="M38 42 Q44 36 50 42" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
+          <path d="M62 42 Q68 36 74 42" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
+          <path d="M48 56 Q58 64 68 56" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
         </>
       ) : (
         <>
-          <circle cx="64" cy="50" r="4.4" fill="#3B2E5A" />
-          <circle cx="92" cy="50" r="4.4" fill="#3B2E5A" />
-          <path d="M62 40 Q66 36 70 40 M86 40 Q90 36 94 40" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
-          <path d="M70 68 Q78 63 86 68" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
+          <circle cx="44" cy="42" r="4.4" fill="#3B2E5A" />
+          <circle cx="68" cy="42" r="4.4" fill="#3B2E5A" />
+          <circle cx="45.5" cy="40.5" r="1.4" fill="#FAFAFA" />
+          <circle cx="69.5" cy="40.5" r="1.4" fill="#FAFAFA" />
           {/* worried brows */}
-          <path d="M56 42 L68 45 M104 42 L92 45" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+          <path d="M34 33 L48 36 M78 33 L64 36" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+          <path d="M50 58 Q58 53 66 58" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
         </>
       )}
       {/* blush when happy */}
-      {happy && <circle cx="52" cy="62" r="6" fill="#FFB3C1" opacity="0.8" />}
-      {happy && <circle cx="104" cy="62" r="6" fill="#FFB3C1" opacity="0.8" />}
+      {happy && <circle cx="34" cy="54" r="6" fill="#FFB3C1" opacity="0.8" />}
+      {happy && <circle cx="78" cy="54" r="6" fill="#FFB3C1" opacity="0.8" />}
     </svg>
   );
 }

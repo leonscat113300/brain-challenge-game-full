@@ -11,10 +11,10 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 /* machine. Mechanic: Battery-Transfer Power Combo (medium).           */
 /* SCENE: time machine LEFT (170,280, w 22%): big ring portal machine  */
 /* with empty battery slot = dashed rounded outline at (170,205);      */
-/* future device RIGHT (700,250, w 20%): sleek pod with lid, battery   */
+/* future device RIGHT (640,290, w 20%): sleek pod with lid, battery   */
 /* visible inside; cute character waiting (300,350, w 10%).            */
 /* STEP 1: tap future device → lid opens, battery pops up to           */
-/* (700,190), draggable, sfx.click, toast «باتری جدا شد؛ حالا بکشش!»,  */
+/* (640,230), draggable, sfx.click, toast «باتری جدا شد؛ حالا بکشش!»,  */
 /* onProgress(0.4). STEP 2: drag battery (useDragMove); release over   */
 /* slot (overElement(batteryRef, slotRef, 16)) → snaps into (170,205), */
 /* ring fills purple glow, sparks, portal ellipse opens, character     */
@@ -24,8 +24,8 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 /* «جایش اینجاست؛ جای باتری بالای دستگاه است!» + onMistake;            */
 /* elsewhere → silent snap back.                                       */
 /* hintPulse: 1→glow future device; 2→glow battery; 3→glow empty slot. */
-/* KEY LAYOUT: machine (170,280), slot (170,205), device (700,250),    */
-/* battery (700,190 after unplug), character (300,350).                */
+/* KEY LAYOUT: machine (170,280), slot (170,205), device (640,290),    */
+/* battery (640,230 after unplug), character (300,350).                */
 /* ------------------------------------------------------------------ */
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
@@ -375,8 +375,8 @@ export default function Level464({ lang, solved, onSolved, onMistake, onProgress
         {...(draggable ? drag.bind : {})}
         style={{
           touchAction: "none",
-          left: `${pctX(inserted ? 170 : unplugged ? 700 : 700)}%`,
-          top: `${pctY(inserted ? 205 : unplugged ? 190 : 244)}%`,
+          left: `${pctX(inserted ? 170 : 640)}%`,
+          top: `${pctY(inserted ? 205 : unplugged ? 230 : 284)}%`,
           width: inserted ? "11%" : "9%",
           minWidth: 64,
           aspectRatio: "90 / 52",
@@ -401,8 +401,8 @@ export default function Level464({ lang, solved, onSolved, onMistake, onProgress
         aria-label={fa ? "دستگاه آینده" : "future device"}
         onClick={tapDevice}
         style={{
-          left: `${pctX(700)}%`,
-          top: `${pctY(250)}%`,
+          left: `${pctX(640)}%`,
+          top: `${pctY(290)}%`,
           width: "20%",
           minWidth: 120,
           aspectRatio: "200 / 240",

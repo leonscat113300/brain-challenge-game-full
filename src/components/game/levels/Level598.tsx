@@ -42,7 +42,7 @@ const TOKENS: Array<{ t: Sym; x: number; y: number; r: number }> = [
 
 const COUNTS: Record<Sym, number> = { star: 7, leaf: 6, bolt: 5, moon: 4, heart: 3 };
 const CHIP_ORDER: Sym[] = ["star", "leaf", "bolt", "moon", "heart"];
-const CHIP_X = [222, 336, 450, 564, 678];
+const CHIP_X = [150, 300, 450, 600, 750];
 const CHIP_CY = 370;
 
 const LABELS: Record<Sym, { fa: string; en: string; ring: string }> = {

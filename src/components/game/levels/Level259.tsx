@@ -119,42 +119,60 @@ export default function Level259({ lang, solved, onSolved, onMistake, onProgress
       {/* cyclist + flat bike */}
       <div className="absolute" style={{ left: "10%", top: "30%", width: "52%" }} aria-hidden>
         <svg viewBox="0 0 260 170" className="block w-full" style={{ transform: riding ? "translateX(130%)" : "translateX(0)", transition: "transform 1.4s ease-in-out" }}>
-          {/* rear wheel (flat) or inflated */}
-          <g>
-            <circle cx="70" cy="118" r="38" fill="none" stroke="#37474F" strokeWidth="7" style={{ transform: strokes >= STROKES_NEEDED ? undefined : "scaleY(0.9)", transformOrigin: "70px 156px", transition: "transform .4s ease" }} />
-            <circle cx="70" cy="118" r="38" fill="none" stroke="#90A4AE" strokeWidth="2.5" strokeDasharray="4 10" />
-            {/* valve */}
-            <rect x="104" y="112" width="8" height="12" rx="2.5" fill="#546E7A" stroke="#263238" strokeWidth="2.5" />
-            {/* spokes */}
-            {[0, 45, 90, 135].map((a) => (
-              <line key={a} x1="70" y1="118" x2="70" y2="86" stroke="#78909C" strokeWidth="3" transform={`rotate(${a} 70 118)`} />
+          {/* rear wheel (flat until inflated) — tire, rim, spokes, hub */}
+          <g style={{ transform: strokes >= STROKES_NEEDED ? undefined : "scaleY(0.9)", transformOrigin: "66px 159px", transition: "transform .4s ease" }}>
+            <circle cx="66" cy="120" r="36" fill="none" stroke="#37474F" strokeWidth="7" />
+            <circle cx="66" cy="120" r="27" fill="none" stroke="#90A4AE" strokeWidth="2.5" />
+            {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+              <line key={a} x1="66" y1="120" x2="66" y2="93" stroke="#78909C" strokeWidth="2.5" transform={`rotate(${a} 66 120)`} />
             ))}
+            <circle cx="66" cy="120" r="5" fill="#546E7A" stroke="#263238" strokeWidth="2" />
           </g>
-          {/* front wheel */}
-          <circle cx="200" cy="118" r="34" fill="none" stroke="#37474F" strokeWidth="7" />
-          <circle cx="200" cy="118" r="34" fill="none" stroke="#90A4AE" strokeWidth="2.5" strokeDasharray="4 10" />
-          {/* frame */}
-          <path d="M70 118 L120 70 L200 118 L150 118 L70 118 M120 70 L150 118" fill="none" stroke="#EF6C00" strokeWidth="7" strokeLinecap="round" />
-          {/* seat + handlebar */}
-          <path d="M112 66 h-14" stroke="#3B2E5A" strokeWidth="6" strokeLinecap="round" />
-          <path d="M196 88 q-8 -18 -30 -20" fill="none" stroke="#3B2E5A" strokeWidth="6" strokeLinecap="round" />
-          {/* cyclist */}
+          {/* valve (stays round while the tire squashes) */}
+          <rect x="104" y="112" width="8" height="12" rx="2.5" fill="#546E7A" stroke="#263238" strokeWidth="2.5" />
+          {/* front wheel — tire, rim, spokes, hub */}
           <g>
-            <circle cx="128" cy="22" r="13" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="3.5" />
-            <path d="M118 20 a13 13 0 0 1 20 -3" fill="#5D4037" stroke="#3B2E5A" strokeWidth="3" />
-            <circle cx="124" cy="22" r="1.8" fill="#3B2E5A" />
-            <circle cx="133" cy="22" r="1.8" fill="#3B2E5A" />
-            <path d={strokes >= STROKES_NEEDED || riding ? "M122 29 q6 6 13 0" : "M123 30 q5 3 10 0"} stroke="#3B2E5A" strokeWidth="2.6" fill="none" strokeLinecap="round" />
-            <rect x="114" y="36" width="28" height="36" rx="11" fill="#4DB6AC" stroke="#3B2E5A" strokeWidth="3.5" />
-            <path d="M138 44 q24 8 22 42" fill="none" stroke="#3B2E5A" strokeWidth="6" strokeLinecap="round" />
-            <path d="M120 70 l14 26" stroke="#3B2E5A" strokeWidth="6" strokeLinecap="round" />
-            <path d="M140 70 l-6 24" stroke="#3B2E5A" strokeWidth="6" strokeLinecap="round" />
+            <circle cx="196" cy="120" r="36" fill="none" stroke="#37474F" strokeWidth="7" />
+            <circle cx="196" cy="120" r="27" fill="none" stroke="#90A4AE" strokeWidth="2.5" />
+            {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+              <line key={a} x1="196" y1="120" x2="196" y2="93" stroke="#78909C" strokeWidth="2.5" transform={`rotate(${a} 196 120)`} />
+            ))}
+            <circle cx="196" cy="120" r="5" fill="#546E7A" stroke="#263238" strokeWidth="2" />
+          </g>
+          {/* frame: chainstay, seat stay, top tube, down tube, fork */}
+          <g fill="none" strokeLinecap="round">
+            <path d="M66 120 L106 76 L180 82 L128 120 Z" stroke="#EF6C00" strokeWidth="7" />
+            <path d="M128 120 L182 82" stroke="#EF6C00" strokeWidth="7" />
+            <path d="M182 82 L196 120" stroke="#37474F" strokeWidth="6" />
+          </g>
+          {/* seat, stem and handlebar */}
+          <path d="M95 70 h24" stroke="#3B2E5A" strokeWidth="7" strokeLinecap="round" />
+          <path d="M180 82 L184 62" stroke="#3B2E5A" strokeWidth="5" strokeLinecap="round" />
+          <path d="M172 62 Q184 55 195 63" fill="none" stroke="#3B2E5A" strokeWidth="5" strokeLinecap="round" />
+          {/* crank + pedals */}
+          <circle cx="128" cy="120" r="5.5" fill="#546E7A" stroke="#263238" strokeWidth="2" />
+          <path d="M128 120 L115 133" stroke="#37474F" strokeWidth="4.5" strokeLinecap="round" />
+          <rect x="106" y="129" width="17" height="7" rx="3" fill="#F4933F" stroke="#263238" strokeWidth="2.5" />
+          <path d="M128 120 L141 107" stroke="#37474F" strokeWidth="4.5" strokeLinecap="round" />
+          <rect x="133" y="103" width="17" height="7" rx="3" fill="#F4933F" stroke="#263238" strokeWidth="2.5" />
+          {/* cyclist: legs to pedals, leaning torso, arm on handlebar, helmeted face */}
+          <g>
+            <path d="M102 74 Q114 100 116 130" stroke="#3B2E5A" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <path d="M102 74 Q126 92 138 108" stroke="#3B2E5A" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <rect x="108" y="127" width="14" height="7" rx="3.5" fill="#EF6C00" stroke="#3B2E5A" strokeWidth="2.5" />
+            <rect x="131" y="104" width="14" height="7" rx="3.5" fill="#EF6C00" stroke="#3B2E5A" strokeWidth="2.5" />
+            <rect x="92" y="38" width="26" height="40" rx="12" fill="#4DB6AC" stroke="#3B2E5A" strokeWidth="3.5" transform="rotate(16 105 58)" />
+            <path d="M112 46 Q146 42 178 60" stroke="#3B2E5A" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <circle cx="114" cy="25" r="13" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="3.5" />
+            <path d="M101 23 a13 13 0 0 1 26 0 z" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="3" strokeLinejoin="round" />
+            <path d="M98 23 h32" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+            <circle cx="118" cy="27" r="1.8" fill="#3B2E5A" />
+            <circle cx="125" cy="27" r="1.8" fill="#3B2E5A" />
+            <path d={strokes >= STROKES_NEEDED || riding ? "M116 30 q5 5 10 0" : "M117 32 q5 2 10 0"} stroke="#3B2E5A" strokeWidth="2.6" fill="none" strokeLinecap="round" />
           </g>
           {/* sad sweat when flat */}
           {!riding && strokes < STROKES_NEEDED && (
-            <g>
-              <path d="M146 12 q4 6 0 10 q-4 -4 0 -10" fill="#90CAF9" stroke="#3B2E5A" strokeWidth="2" />
-            </g>
+            <path d="M138 8 q4 6 0 10 q-4 -4 0 -10" fill="#90CAF9" stroke="#3B2E5A" strokeWidth="2" />
           )}
         </svg>
         {/* tire tap zone (mistake) */}

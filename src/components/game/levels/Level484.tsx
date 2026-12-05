@@ -26,7 +26,11 @@ import { Scene, sfx, useDragMove } from "./shared";
 /* ------------------------------------------------------------------ */
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
-const pctY = (y: number) => (y / 460) * 82 + 2;
+/* NOTE: must use the same 96%-high band the painted parchment SVG uses
+   (container inset 2%..2%), otherwise the invisible tap paths, the ruler
+   drop math, the marker and the walking kid all sit ~10% of the scene
+   ABOVE the painted roads and the puzzle becomes unplayable. */
+const pctY = (y: number) => (y / 460) * 96 + 2;
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#CE93D8", "#7CB56B", "#90CAF9"];
 
 type Pt = [number, number];
@@ -222,7 +226,7 @@ export default function Level484({ lang, solved, onSolved, onMistake, onProgress
     const loop = (now: number) => {
       const m = measuringRef.current;
       if (!m) return;
-      const t = Math.min(1, (now - m.t0) / MEASURE_MS);
+      const t = Math.max(0, Math.min(1, (now - m.t0) / MEASURE_MS));
       const fi = t * (pts.length - 1);
       const i0 = Math.floor(fi);
       const i1 = Math.min(pts.length - 1, i0 + 1);
@@ -296,7 +300,7 @@ export default function Level484({ lang, solved, onSolved, onMistake, onProgress
     sfx.whoosh();
     const t0 = performance.now();
     const loop = (now: number) => {
-      const t = Math.min(1, (now - t0) / WALK_MS);
+      const t = Math.max(0, Math.min(1, (now - t0) / WALK_MS));
       const fi = t * (S_PTS.length - 1);
       const i0 = Math.floor(fi);
       const i1 = Math.min(S_PTS.length - 1, i0 + 1);
@@ -394,7 +398,7 @@ export default function Level484({ lang, solved, onSolved, onMistake, onProgress
         </div>
 
         {/* invisible wide tap targets along each road */}
-        <svg viewBox="0 0 900 460" preserveAspectRatio="none" className="absolute" aria-hidden style={{ left: "2%", top: "2%", width: "96%", height: "82%", zIndex: 18, pointerEvents: frozen ? "none" : "auto" }}>
+        <svg viewBox="0 0 900 460" preserveAspectRatio="none" className="absolute" aria-hidden style={{ left: "2%", top: "2%", width: "96%", height: "96%", zIndex: 18, pointerEvents: frozen ? "none" : "auto" }}>
           <path d={S_D} fill="none" stroke="transparent" strokeWidth="44" strokeLinecap="round" style={{ pointerEvents: "stroke", cursor: frozen ? "default" : "pointer" }} onPointerDown={tapStraight} role="button" aria-label={fa ? "مسیر مستقیم" : "straight path"} />
           <path d={C_D} fill="none" stroke="transparent" strokeWidth="44" strokeLinecap="round" style={{ pointerEvents: "stroke", cursor: frozen ? "default" : "pointer" }} onPointerDown={tapCurved} role="button" aria-label={fa ? "مسیر پیچ‌دار" : "winding path"} />
         </svg>

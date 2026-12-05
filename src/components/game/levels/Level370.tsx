@@ -221,7 +221,7 @@ export default function Level370({ lang, solved, onSolved, onMistake, onProgress
               <g key={i}>
                 <circle cx={s.x} cy={s.y} r="26" fill="#4A148C" stroke={placed > i ? "#7FCB8F" : "#C9A227"} strokeWidth="4" style={{ filter: hlSocket(i) ? "drop-shadow(0 0 12px #FFD154)" : undefined, transition: "stroke .3s ease" }} />
                 {placed <= i && (
-                  <text x={s.x} y={s.y + 7} textAnchor="middle" fontSize="17" fontWeight="900" fill="#E1BEE7" opacity="0.5">
+                  <text x={s.x} y={s.y + 7} textAnchor="middle" fontSize="20" fontWeight="900" fill="#E1BEE7" opacity="0.85">
                     {i + 1}
                   </text>
                 )}
@@ -240,12 +240,12 @@ export default function Level370({ lang, solved, onSolved, onMistake, onProgress
             </g>
             <rect x="592" y="184" width="10" height="14" rx="4" fill="#8A6D3B" />
           </g>
-          {/* peeking page corner (stage 1 tap target) */}
+          {/* peeking page corner (stage 1 tap target) — enlarged for clear visibility */}
           <g style={{ filter: hlCorner ? "drop-shadow(0 0 12px #FFD154)" : undefined }}>
-            <path d="M 556 148 L 600 148 L 600 104 Q 582 130 556 148 Z" fill="#FFF8E1" stroke="#D9C08A" strokeWidth="3" />
-            <path d="M 588 120 Q 580 134 566 142" stroke="#D9C08A" strokeWidth="2.5" fill="none" />
+            <path d="M 546 150 L 604 150 L 604 86 Q 578 126 546 150 Z" fill="#FFF8E1" stroke="#C9A227" strokeWidth="3.5" />
+            <path d="M 594 102 Q 581 128 556 144" stroke="#C9A227" strokeWidth="3" fill="none" />
             {!pageOpen && (
-              <path d="M 610 110 l 2 5 5 0.7 -3.6 3.4 1 5 -4.4 -2.6 -4.4 2.6 1 -5 -3.6 -3.4 5 -0.7 Z" fill="#FFE082" style={{ animation: "breathe 1.4s ease-in-out infinite" }} />
+              <path d="M 624 88 L 626.8 96.1 L 635.4 96.3 L 628.6 101.5 L 631.1 109.7 L 624 104.8 L 616.9 109.7 L 619.4 101.5 L 612.6 96.3 L 621.2 96.1 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="2" style={{ animation: "breathe 1.4s ease-in-out infinite" }} />
             )}
           </g>
           {/* tiny runes float up from the seam after the book opens */}
@@ -309,7 +309,7 @@ export default function Level370({ lang, solved, onSolved, onMistake, onProgress
         disabled={solved || done || pageOpen}
         onClick={openPage}
         className="absolute border-none bg-transparent p-0"
-        style={{ left: `${pctX(580)}%`, top: `${pctY(126)}%`, width: "8.5%", aspectRatio: "1.1 / 1", transform: "translate(-50%, -50%)", zIndex: 18, cursor: pageOpen ? "default" : "pointer" }}
+        style={{ left: `${pctX(590)}%`, top: `${pctY(118)}%`, width: "10%", aspectRatio: "1.15 / 1", transform: "translate(-50%, -50%)", zIndex: 18, cursor: pageOpen ? "default" : "pointer" }}
       />
 
       {/* wrong-drop puff at the socket */}

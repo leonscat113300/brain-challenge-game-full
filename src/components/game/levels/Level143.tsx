@@ -20,14 +20,23 @@ function RabbitSvg({ ready }: { ready: boolean }) {
   return (
     <svg viewBox="0 0 100 120" className="block h-full w-full" aria-hidden style={{ transform: ready ? "translateY(-3px)" : undefined, transition: "transform .25s" }}>
       <ellipse cx="50" cy="114" rx="26" ry="4.5" fill="#3B2E5A" opacity="0.14" />
-      <path d="M34 30 Q26 4 40 8 Q48 12 46 30 M64 28 Q74 4 60 8 Q52 12 54 28" fill="#C7C7D1" stroke="#3B2E5A" strokeWidth="4" strokeLinejoin="round" />
+      {/* long upright ears with inner pink */}
+      <ellipse cx="40" cy="18" rx="8.5" ry="16" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="4" transform="rotate(-9 40 18)" />
+      <ellipse cx="40" cy="20" rx="4" ry="10" fill="#FF9FB2" transform="rotate(-9 40 20)" />
+      <ellipse cx="60" cy="18" rx="8.5" ry="16" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="4" transform="rotate(9 60 18)" />
+      <ellipse cx="60" cy="20" rx="4" ry="10" fill="#FF9FB2" transform="rotate(9 60 20)" />
       <ellipse cx="50" cy="58" rx="24" ry="26" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="4.4" />
       <circle cx="42" cy="52" r="3.4" fill="#3B2E5A" />
       <circle cx="58" cy="52" r="3.4" fill="#3B2E5A" />
       <circle cx="37" cy="60" r="4.6" fill="#FF9FB2" opacity="0.85" />
       <circle cx="63" cy="60" r="4.6" fill="#FF9FB2" opacity="0.85" />
-      <path d="M46 62 Q50 66 54 62" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+      <path d="M47.4 57.4 h5.2 l-2.6 3.6 Z" fill="#FF6B81" stroke="#3B2E5A" strokeWidth="1.8" strokeLinejoin="round" />
+      <path d="M46 64 Q50 68 54 64" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+      {/* neat body with belly patch and front paws */}
       <ellipse cx="50" cy="88" rx="18" ry="16" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="4" />
+      <ellipse cx="50" cy="91" rx="10.5" ry="9.5" fill="#F4F4F9" />
+      <ellipse cx="42.5" cy="99" rx="5.2" ry="3.6" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="3" />
+      <ellipse cx="57.5" cy="99" rx="5.2" ry="3.6" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="3" />
       <path d="M38 100 Q36 112 44 112 M62 100 Q64 112 56 112" fill="none" stroke="#3B2E5A" strokeWidth="5" strokeLinecap="round" />
     </svg>
   );
@@ -41,8 +50,8 @@ function KangarooSvg({ ready, joey }: { ready: boolean; joey: boolean }) {
       <path d="M22 96 Q2 104 8 122 Q12 130 24 124" fill="#F4933F" stroke="#3B2E5A" strokeWidth="4.4" strokeLinejoin="round" />
       {/* body */}
       <ellipse cx="62" cy="76" rx="28" ry="36" fill="#F4933F" stroke="#3B2E5A" strokeWidth="4.6" />
-      {/* pouch + joey */}
-      <path d="M44 88 Q62 104 80 88" fill="none" stroke="#3B2E5A" strokeWidth="3.6" strokeLinecap="round" />
+      {/* neat pouch + joey */}
+      <path d="M42 86 Q62 106 82 86 Q79 99 62 101 Q45 99 42 86 Z" fill="#E8843A" stroke="#3B2E5A" strokeWidth="3.6" strokeLinejoin="round" />
       {joey && (
         <g>
           <ellipse cx="62" cy="96" rx="10" ry="8" fill="#C98A5B" stroke="#3B2E5A" strokeWidth="3" />
@@ -50,20 +59,29 @@ function KangarooSvg({ ready, joey }: { ready: boolean; joey: boolean }) {
           <circle cx="66" cy="93" r="1.8" fill="#3B2E5A" />
         </g>
       )}
+      {/* upright ears with inner pink (behind the head) */}
+      <ellipse cx="55" cy="12" rx="7" ry="11" fill="#F4933F" stroke="#3B2E5A" strokeWidth="3.8" transform="rotate(-12 55 12)" />
+      <ellipse cx="55.5" cy="13" rx="3" ry="6" fill="#FFC9A3" transform="rotate(-12 55.5 13)" />
+      <ellipse cx="79" cy="12" rx="7" ry="11" fill="#F4933F" stroke="#3B2E5A" strokeWidth="3.8" transform="rotate(12 79 12)" />
+      <ellipse cx="78.5" cy="13" rx="3" ry="6" fill="#FFC9A3" transform="rotate(12 78.5 13)" />
       {/* head */}
       <circle cx="66" cy="30" r="17" fill="#F4933F" stroke="#3B2E5A" strokeWidth="4.4" />
-      <path d="M52 22 L34 10 Q30 20 44 26 M78 18 Q84 4 90 12 Q94 20 80 26" fill="#F4933F" stroke="#3B2E5A" strokeWidth="4" strokeLinejoin="round" />
       <circle cx="60" cy="27" r="3.2" fill="#3B2E5A" />
       <circle cx="72" cy="27" r="3.2" fill="#3B2E5A" />
       <circle cx="55" cy="34" r="4.4" fill="#FF9FB2" opacity="0.85" />
       <circle cx="77" cy="34" r="4.4" fill="#FF9FB2" opacity="0.85" />
-      <path d="M62 36 Q66 40 70 36" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+      {/* soft muzzle with nose */}
+      <ellipse cx="66" cy="39.5" rx="9.5" ry="5.5" fill="#F8B269" stroke="#3B2E5A" strokeWidth="2.8" />
+      <circle cx="66" cy="37" r="2.5" fill="#3B2E5A" />
+      <path d="M61.5 42 Q66 45 70.5 42" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
       {/* arms */}
       <path d="M46 66 Q38 72 42 80 M78 66 Q86 72 82 80" fill="none" stroke="#3B2E5A" strokeWidth="4.4" strokeLinecap="round" />
-      {/* springy big legs */}
-      <path d="M48 108 Q40 118 46 126 M76 108 Q84 118 78 126" fill="none" stroke="#3B2E5A" strokeWidth="7" strokeLinecap="round" />
-      <ellipse cx="44" cy="128" rx="10" ry="4.6" fill="#F4933F" stroke="#3B2E5A" strokeWidth="4" />
-      <ellipse cx="80" cy="128" rx="10" ry="4.6" fill="#F4933F" stroke="#3B2E5A" strokeWidth="4" />
+      {/* strong springy legs */}
+      <ellipse cx="48" cy="103" rx="9.5" ry="7" fill="#F4933F" stroke="#3B2E5A" strokeWidth="3.6" />
+      <ellipse cx="76" cy="103" rx="9.5" ry="7" fill="#F4933F" stroke="#3B2E5A" strokeWidth="3.6" />
+      <path d="M48 109 Q42 116 45 124 M76 109 Q82 116 79 124" fill="none" stroke="#3B2E5A" strokeWidth="6.5" strokeLinecap="round" />
+      <ellipse cx="44" cy="128" rx="11" ry="5" fill="#F4933F" stroke="#3B2E5A" strokeWidth="4" />
+      <ellipse cx="80" cy="128" rx="11" ry="5" fill="#F4933F" stroke="#3B2E5A" strokeWidth="4" />
     </svg>
   );
 }

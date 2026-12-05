@@ -52,10 +52,11 @@ function BirdPortrait({ body, dark, hybrid }: { body: string; dark: string; hybr
           <circle cx="103" cy="59" r="5" fill={dark} />
         </g>
       ) : (
-        <g fill={body} stroke={dark} strokeWidth="3">
-          <ellipse cx="28" cy="108" rx="8" ry="20" transform="rotate(-38 28 108)" />
-          <ellipse cx="25" cy="94" rx="8" ry="22" transform="rotate(-18 25 94)" />
-          <ellipse cx="27" cy="82" rx="8" ry="22" transform="rotate(-2 27 82)" />
+        <g fill={body} stroke={dark} strokeWidth="3" strokeLinejoin="round">
+          <ellipse cx="29" cy="104" rx="9" ry="21" transform="rotate(-40 29 104)" />
+          <ellipse cx="26" cy="90" rx="9" ry="23" transform="rotate(-20 26 90)" />
+          <ellipse cx="28" cy="77" rx="9" ry="23" transform="rotate(-4 28 77)" />
+          <ellipse cx="35" cy="66" rx="9" ry="21" transform="rotate(12 35 66)" />
         </g>
       )}
       {/* cat ears (hybrid only) */}
@@ -79,24 +80,23 @@ function BirdPortrait({ body, dark, hybrid }: { body: string; dark: string; hybr
       <ellipse cx="70" cy="90" rx="33" ry="31" fill={body} stroke={dark} strokeWidth="3.5" />
       <ellipse cx="70" cy="100" rx="17" ry="15" fill="#FFFDF5" opacity="0.55" />
       <circle cx="70" cy="50" r="25" fill={body} stroke={dark} strokeWidth="3.5" />
-      {/* beak (shared!) */}
-      <path d="M70,52 L88,59 L70,66 Z" fill="#F29B38" stroke="#C97B1D" strokeWidth="2.5" strokeLinejoin="round" />
+      {/* beak (shared!) — protrudes past the face */}
+      <path d="M84,49 L112,59 L84,69 Z" fill="#F29B38" stroke="#C97B1D" strokeWidth="2.5" strokeLinejoin="round" />
       {/* eye */}
-      <circle cx="61" cy="45" r="4" fill="#2E2430" />
-      <circle cx="59.5" cy="43.5" r="1.4" fill="#FFFDF5" />
+      <circle cx="61" cy="44" r="5" fill="#2E2430" />
+      <circle cx="59" cy="42" r="1.8" fill="#FFFDF5" />
+      {/* cheek blush */}
+      <circle cx="54" cy="52" r="3.5" fill="#F2A9C4" opacity="0.75" />
       {/* whiskers (hybrid only) */}
       {hybrid && (
         <g stroke="#FFFDF5" strokeWidth="1.7" strokeLinecap="round" opacity="0.95" fill="none">
-          <path d="M49,58 L28,53 M49,62 L27,61 M50,66 L30,69" />
-          <path d="M93,58 L114,53 M93,62 L115,61 M92,66 L112,69" />
+          <path d="M49,56 L28,51 M49,60 L27,59 M50,64 L29,67" />
+          <path d="M88,72 L110,68 M88,76 L112,76 M86,80 L108,85" />
         </g>
       )}
       {/* wing */}
-      <g stroke={dark} strokeWidth="3" strokeLinecap="round" fill="none" opacity="0.85">
-        <path d="M52,80 Q60,90 53,100" />
-        <path d="M61,78 Q69,90 62,102" />
-        <path d="M70,77 Q78,90 71,102" />
-      </g>
+      <path d="M62,78 Q46,86 50,102 Q54,112 68,106 Q74,103 68,92 Q64,84 62,78 Z" fill={dark} opacity="0.75" />
+      <path d="M58,88 Q55,97 60,106 M66,86 Q63,97 68,107" fill="none" stroke={body} strokeWidth="2" strokeLinecap="round" opacity="0.8" />
       {/* feet */}
       {hybrid ? (
         <g>

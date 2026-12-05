@@ -8,13 +8,13 @@ import { Scene, sfx } from "./shared";
 /* Level 239 — The Dot Buttons. DOCX: سه دکمه باید به ترتیب فعال شوند. /*/
 /* ابتدا دکمهٔ دارای یک نقطه، سپس دو نقطه و در آخر سه نقطه را فشار بده. */
 /* (Order — Dots)                                                      */
-/* Three big buttons on a panel, visually shuffled: [3 dots, 1 dot,     */
-/* 2 dots]. Press 1-dot → then 2-dot → then 3-dot. A wrong press =     */
-/* shake + mistake + progress resets (lights go off). All three lit =  */
-/* hatch opens with a star → win.                                      */
+/* Three big buttons on a panel, shuffled: [3 dots, 1 dot, 2 dots].     */
+/* Press 1-dot → then 2-dot → then 3-dot. A wrong press = shake +       */
+/* mistake + progress resets (lights go off) and the buttons swap       */
+/* places. All three lit = hatch opens with a star → win.               */
 /* ------------------------------------------------------------------ */
 
-const LAYOUT = [3, 1, 2]; // buttons left→right carry 3, 1, 2 dots
+const LAYOUT = [3, 1, 2]; // initial buttons left→right carry 3, 1, 2 dots (order reshuffles after a wrong press)
 const DOTS_POS: Record<number, Array<[number, number]>> = {
   1: [[50, 50]],
   2: [[36, 50], [64, 50]],
@@ -23,6 +23,7 @@ const DOTS_POS: Record<number, Array<[number, number]>> = {
 
 export default function Level239({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const [step, setStep] = useState(0); // 0..3 correct presses done
+  const [layout, setLayout] = useState(LAYOUT);
   const [wrongBtn, setWrongBtn] = useState<number | null>(null);
   const [done, setDone] = useState(false);
   const doneRef = useRef(false);
@@ -44,6 +45,22 @@ export default function Level239({ lang, solved, onSolved, onMistake, onProgress
     );
   };
 
+  /** reshuffle the button positions (guaranteed different from current) */
+  const scramble = () => {
+    setLayout((prev) => {
+      const next = [...prev];
+      let changed = false;
+      while (!changed) {
+        for (let i = next.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [next[i], next[j]] = [next[j], next[i]];
+        }
+        changed = next.some((v, i) => v !== prev[i]);
+      }
+      return next;
+    });
+  };
+
   const press = (dots: number) => () => {
     if (solved || doneRef.current) return;
     const expected = step + 1;
@@ -63,6 +80,7 @@ export default function Level239({ lang, solved, onSolved, onMistake, onProgress
     setWrongBtn(dots);
     timers.current.push(setTimeout(() => setWrongBtn(null), 500));
     setStep(0);
+    scramble();
     onMistake({
       fa: dots < expected
         ? "این دکمه نقطهٔ کمتری دارد! ترتیب از کم به زیاد است و باید از نو شروع کنی."
@@ -83,15 +101,12 @@ export default function Level239({ lang, solved, onSolved, onMistake, onProgress
           {[0, 1, 2].map((i) => (
             <circle key={i} cx={40 + i * 30} cy="28" r="9" fill={step > i ? "#4CAF50" : "#5D5470"} stroke="#3B2E5A" strokeWidth="3" />
           ))}
-          <text x="286" y="33" textAnchor="end" fontSize="12" fontWeight="900" fill="#3B2E5A">
-            {fa ? "از کم به زیاد" : "few → many"}
-          </text>
         </svg>
       </div>
 
       {/* three buttons (shuffled layout) */}
       <div className="absolute flex items-center justify-center gap-[6%]" style={{ left: "10%", top: "36%", width: "80%", height: "44%" }}>
-        {LAYOUT.map((dots, idx) => {
+        {layout.map((dots, idx) => {
           const lit = dots <= step; // buttons lit once their step reached
           const isWrong = wrongBtn === dots;
           return (

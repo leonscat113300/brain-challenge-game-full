@@ -14,11 +14,11 @@ const BLOCKED_MSG = { fa: "راه بسته است! مانع‌ها را کنار
 function RabbitSvg({ fed, className, style }: { fed: boolean; className?: string; style?: React.CSSProperties }) {
   return (
     <svg viewBox="0 0 190 210" className={className} style={style} aria-hidden>
-      {/* ears — long, upright, soft pink inside */}
-      <ellipse cx="70" cy="34" rx="14" ry="36" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="5" transform="rotate(-9 70 34)" />
-      <ellipse cx="70" cy="38" rx="6" ry="23" fill="#FF9FB2" transform="rotate(-9 70 38)" />
-      <ellipse cx="114" cy="30" rx="14" ry="38" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="5" transform="rotate(9 114 30)" />
-      <ellipse cx="114" cy="34" rx="6" ry="25" fill="#FF9FB2" transform="rotate(9 114 34)" />
+      {/* ears — long, upright, fully drawn, soft pink inside */}
+      <ellipse cx="73" cy="38" rx="14" ry="33" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="5" transform="rotate(-9 73 38)" />
+      <ellipse cx="73" cy="42" rx="6" ry="21" fill="#FF9FB2" transform="rotate(-9 73 42)" />
+      <ellipse cx="117" cy="38" rx="14" ry="33" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="5" transform="rotate(9 117 38)" />
+      <ellipse cx="117" cy="42" rx="6" ry="21" fill="#FF9FB2" transform="rotate(9 117 42)" />
       {/* fluffy tail peeking behind */}
       <circle cx="158" cy="180" r="13" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4" />
       {/* body */}

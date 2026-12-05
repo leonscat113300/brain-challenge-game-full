@@ -13,10 +13,24 @@ import type { DragState } from "./shared";
 function KeySvg({ color }: { color: string }) {
   return (
     <svg viewBox="0 0 70 34" className="h-auto w-full" aria-hidden>
-      <circle cx="14" cy="17" r="10" fill="none" stroke={color} strokeWidth="7" />
-      <circle cx="14" cy="17" r="10" fill="none" stroke="#3B2E5A" strokeWidth="2.4" />
-      <path d="M24 17 H62 M52 17 V26 M60 17 V24" stroke={color} strokeWidth="6" strokeLinecap="round" />
-      <path d="M24 17 H62 M52 17 V26 M60 17 V24" stroke="#3B2E5A" strokeWidth="2" strokeLinecap="round" fill="none" />
+      {/* shaft with two rounded teeth (single silhouette, clean outline) */}
+      <path
+        d="M22 13.8 L60 13.8 A3.2 3.2 0 0 1 60 20.2 L60 25 Q60 27.2 57.8 27.2 Q55.5 27.2 55.5 25 L55.5 20.2 L51 20.2 L51 27.8 Q51 30.2 48.6 30.2 Q46.2 30.2 46.2 27.8 L46.2 20.2 L22 20.2 Z"
+        fill={color}
+        stroke="#3B2E5A"
+        strokeWidth="2.4"
+        strokeLinejoin="round"
+      />
+      {/* bow: chunky donut head, outlined on both edges */}
+      <path
+        d="M14 5 A12 12 0 1 1 14 29 A12 12 0 1 1 14 5 Z M14 11.6 A5.4 5.4 0 1 1 14 22.4 A5.4 5.4 0 1 1 14 11.6 Z"
+        fillRule="evenodd"
+        fill={color}
+        stroke="#3B2E5A"
+        strokeWidth="2.4"
+      />
+      {/* little glint on the bow */}
+      <circle cx="10" cy="11" r="2" fill="#FAFAFA" opacity="0.9" />
     </svg>
   );
 }

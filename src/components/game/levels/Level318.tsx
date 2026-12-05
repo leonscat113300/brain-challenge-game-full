@@ -41,21 +41,24 @@ const MuralShape = ({ t }: { t: "s" | "p" | "m" }) => {
   if (t === "s")
     return (
       <svg viewBox="0 0 24 24" className="block w-full">
-        <path d="M12 0 L14.5 9 L24 12 L14.5 15 L12 24 L9.5 15 L0 12 L9.5 9 Z" fill="#FFF3D6" stroke="#C9A227" strokeWidth="1.4" />
+        <path d="M12 0 L14.5 9 L24 12 L14.5 15 L12 24 L9.5 15 L0 12 L9.5 9 Z" fill="#FFD154" stroke="#C9A227" strokeWidth="1.6" strokeLinejoin="round" />
+        <path d="M12 6 L13.2 10.8 L18 12 L13.2 13.2 L12 18 L10.8 13.2 L6 12 L10.8 10.8 Z" fill="#FFF3D6" opacity="0.75" />
       </svg>
     );
   if (t === "p")
     return (
       <svg viewBox="0 0 24 24" className="block w-full">
-        <circle cx="12" cy="12" r="8" fill="#7FCB8F" stroke="#3E7E50" strokeWidth="1.6" />
-        <ellipse cx="12" cy="12" rx="11" ry="3.4" fill="none" stroke="#F0A45C" strokeWidth="1.8" transform="rotate(-14 12 12)" />
+        <circle cx="12" cy="12" r="8" fill="#7FCB8F" stroke="#3E7E50" strokeWidth="1.8" />
+        <path d="M6.5 9 Q12 12.5 17.5 9 M6.5 15 Q12 11.5 17.5 15" fill="none" stroke="#3E7E50" strokeWidth="1" opacity="0.5" />
+        <ellipse cx="12" cy="12" rx="11" ry="3.4" fill="none" stroke="#F0A45C" strokeWidth="2" transform="rotate(-14 12 12)" />
       </svg>
     );
   return (
     <svg viewBox="0 0 24 24" className="block w-full">
-      <circle cx="12" cy="12" r="9" fill="#D9D9E3" stroke="#8E8EA0" strokeWidth="1.6" />
-      <circle cx="9" cy="10" r="2.2" fill="#B9B9C9" />
-      <circle cx="15" cy="14" r="1.7" fill="#B9B9C9" />
+      <circle cx="12" cy="12" r="9" fill="#ECEFF1" stroke="#78909C" strokeWidth="1.8" />
+      <circle cx="9" cy="10" r="2.2" fill="#B9B9C9" stroke="#90A4AE" strokeWidth="0.8" />
+      <circle cx="15" cy="14" r="1.7" fill="#B9B9C9" stroke="#90A4AE" strokeWidth="0.8" />
+      <circle cx="14" cy="8" r="1.2" fill="#CFD4DB" />
     </svg>
   );
 };
@@ -134,9 +137,9 @@ export default function Level318({ lang, solved, onSolved, onMistake, onProgress
       <div className="pointer-events-none absolute inset-0" style={{ background: "repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0 36px, transparent 36px 72px)" }} aria-hidden />
 
       {/* mural wall */}
-      <div className="absolute" style={{ left: "3%", top: "8%", width: "56%", height: "78%", background: "#455262", borderRadius: 16, border: "4px solid #78909C" }} aria-hidden>
+      <div className="absolute" style={{ left: "3%", top: "8%", width: "56%", height: "78%", background: "#455262", borderRadius: 16, border: "4px solid #78909C", boxShadow: "inset 0 0 0 6px #3D4956, inset 0 0 40px rgba(0,0,0,0.25)" }} aria-hidden>
         {MURAL.map((m, i) => (
-          <div key={i} className="pointer-events-none absolute" style={{ left: `${m.l}%`, top: `${m.tp}%`, width: `${m.w}%` }}>
+          <div key={i} className="pointer-events-none absolute" style={{ left: `${m.l}%`, top: `${m.tp}%`, width: `${m.w}%`, filter: "drop-shadow(0 2px 2px rgba(0,0,0,0.35))" }}>
             <MuralShape t={m.t} />
           </div>
         ))}
@@ -150,15 +153,20 @@ export default function Level318({ lang, solved, onSolved, onMistake, onProgress
       {/* robot beside the door */}
       <div className="pointer-events-none absolute" style={{ left: "30%", top: "58%", width: "16%" }} aria-hidden>
         <svg viewBox="0 0 80 100" className="block w-full">
-          <rect x="18" y="26" width="44" height="52" rx="12" fill="#B0BEC5" stroke="#78909C" strokeWidth="4" />
-          <rect x="26" y="8" width="28" height="22" rx="9" fill="#CFD8DC" stroke="#78909C" strokeWidth="4" />
+          <path d="M40 8 L40 2" stroke="#78909C" strokeWidth="3" strokeLinecap="round" />
+          <circle cx="40" cy="2" r="3" fill="#EF5350" stroke="#78909C" strokeWidth="1.6" />
+          <rect x="18" y="26" width="44" height="52" rx="12" fill="#B0BEC5" stroke="#5D7482" strokeWidth="4" />
+          <rect x="26" y="8" width="28" height="22" rx="9" fill="#CFD8DC" stroke="#5D7482" strokeWidth="4" />
           <circle cx="34" cy="18" r="4" fill="#1E6B66" />
           <circle cx="46" cy="18" r="4" fill="#1E6B66" />
+          <circle cx="35.4" cy="16.6" r="1.3" fill="#FAFAFA" />
+          <circle cx="47.4" cy="16.6" r="1.3" fill="#FAFAFA" />
           <rect x="30" y="40" width="20" height="10" rx="3" fill="#37474F" />
-          <circle cx="35" cy="62" r="4" fill="#EF5350" style={{ animation: "breathe 1s ease-in-out infinite" }} />
-          <circle cx="45" cy="62" r="4" fill="#FFD154" style={{ animation: "breathe 1.2s ease-in-out infinite" }} />
-          <rect x="24" y="80" width="10" height="14" rx="4" fill="#78909C" />
-          <rect x="46" y="80" width="10" height="14" rx="4" fill="#78909C" />
+          <path d="M26 56 h28 M26 72 h28" stroke="#78909C" strokeWidth="2" strokeLinecap="round" opacity="0.6" />
+          <circle cx="35" cy="62" r="4" fill="#EF5350" stroke="#37474F" strokeWidth="1.6" style={{ animation: "breathe 1s ease-in-out infinite" }} />
+          <circle cx="45" cy="62" r="4" fill="#FFD154" stroke="#37474F" strokeWidth="1.6" style={{ animation: "breathe 1.2s ease-in-out infinite" }} />
+          <rect x="24" y="80" width="10" height="14" rx="4" fill="#78909C" stroke="#5D7482" strokeWidth="2" />
+          <rect x="46" y="80" width="10" height="14" rx="4" fill="#78909C" stroke="#5D7482" strokeWidth="2" />
         </svg>
       </div>
 
@@ -167,7 +175,9 @@ export default function Level318({ lang, solved, onSolved, onMistake, onProgress
         {/* door */}
         <div className="absolute inset-x-0" style={{ top: "0%", height: open ? "100%" : "100%", background: "#1C262B", borderRadius: 14, border: "4px solid #78909C", overflow: "hidden" }} aria-hidden>
           <div style={{ height: "100%", background: "#4A5A78", borderRadius: 10, border: "3px solid #37475F", transition: "transform 1s ease-in-out", transform: open ? "translateY(-94%)" : "translateY(0)" }}>
-            <div className="absolute" style={{ left: "36%", top: "18%", width: "28%", height: "20%", background: "#B3E5FC", borderRadius: 999, opacity: 0.7 }} />
+            <div className="absolute" style={{ left: "36%", top: "18%", width: "28%", height: "20%", background: "#B3E5FC", borderRadius: 999, opacity: 0.7, border: "2px solid rgba(255,255,255,0.45)" }} />
+            <div className="absolute" style={{ right: "10%", top: "52%", width: "9%", aspectRatio: "1 / 1", background: "#FFD154", borderRadius: 999, border: "2px solid #C9A227" }} />
+            <div className="absolute" style={{ left: "12%", right: "12%", top: "76%", height: "5%", background: "repeating-linear-gradient(45deg, #FFD154 0 8px, #37475F 8px 16px)", borderRadius: 4, opacity: 0.85 }} />
           </div>
           {open && <div className="absolute inset-x-[10%] inset-y-[10%]" style={{ background: "radial-gradient(circle, #FFF3D6 0%, rgba(255,243,214,0.25) 60%, transparent 100%)", animation: "pop-in .6s ease both" }} />}
         </div>
@@ -175,9 +185,9 @@ export default function Level318({ lang, solved, onSolved, onMistake, onProgress
         <div
           className="absolute"
           style={{
-            left: "-30%",
+            left: "-18%",
             top: "14%",
-            width: "62%",
+            width: "56%",
             height: "72%",
             background: "#37474F",
             borderRadius: 14,
@@ -195,7 +205,7 @@ export default function Level318({ lang, solved, onSolved, onMistake, onProgress
               {/* icon + label */}
               <div className="absolute" style={{ left: "0%", top: "8%", width: "26%", height: "84%" }} aria-hidden>
                 {iconRow(row)}
-                <span className="absolute whitespace-nowrap" style={{ left: "50%", bottom: "-14%", transform: "translateX(-50%)", fontSize: 8, fontWeight: 900, color: "#90A4AE" }}>
+                <span className="absolute whitespace-nowrap" style={{ left: "50%", bottom: "-14%", transform: "translateX(-50%)", fontSize: 9, fontWeight: 900, color: "#B0BEC5" }}>
                   {rowLabel(row)}
                 </span>
               </div>

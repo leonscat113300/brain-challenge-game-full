@@ -7,20 +7,22 @@ import { Scene, useDragMove, overElement, sfx } from "./shared";
 /* ------------------------------------------------------------------ */
 /* Level 260 — The Letter Delivery. DOCX: نامه باید به خانه شماره ۱۲    */
 /* برسد / شماره خانه‌ها را دنبال کن و نامه را به صندوق درست بکش. (Drag)  */
-/* Three houses numbered 3, 7 and 12 (Persian digits in fa mode). Drag  */
-/* the envelope into house 12's mailbox slot → the letter drops in, the */
-/* flag rises and a postman cheers → win. Wrong house = mistake with    */
-/* its number named; the letter returns.                                */
+/* Four houses numbered 3, 12, 21 and 7 in jumbled order (Persian digits */
+/* in fa mode; 21 is the near-miss distractor for 12). Drag the envelope */
+/* into house 12's mailbox slot → the letter drops in, the flag rises    */
+/* and a postman cheers → win. Wrong house = mistake with its number     */
+/* named; the letter returns. Mailbox drop zones live in SVG space so    */
+/* they stay glued to the mailboxes on any screen aspect.                */
 /* ------------------------------------------------------------------ */
 
 const FA_DIGITS = ["۰", "۱", "۲", "۳", "۴", "۵", "۶", "۷", "۸", "۹"];
-const HOUSES = [3, 7, 12];
+const HOUSES = [3, 12, 21, 7];
 
 export default function Level260({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const [delivered, setDelivered] = useState(false);
   const [done, setDone] = useState(false);
   const letterRef = useRef<HTMLDivElement | null>(null);
-  const boxRefs = useRef<Array<HTMLDivElement | null>>([null, null, null]);
+  const boxRefs = useRef<Array<SVGGElement | null>>([null, null, null, null]);
   const timers = useRef<Array<ReturnType<typeof setTimeout>>>([]);
   const doneRef = useRef(false);
   const fa = lang === "fa";
@@ -48,7 +50,7 @@ export default function Level260({ lang, solved, onSolved, onMistake, onProgress
     const letterEl = letterRef.current;
     let hitIdx = -1;
     if (letterEl) {
-      hitIdx = boxRefs.current.findIndex((el) => el && overElement(letterEl, el, 14));
+      hitIdx = boxRefs.current.findIndex((el) => el && overElement(letterEl, el as unknown as HTMLElement, 14));
     }
     api.reset();
     if (hitIdx === -1) {
@@ -75,60 +77,59 @@ export default function Level260({ lang, solved, onSolved, onMistake, onProgress
 
   return (
     <Scene bg="linear-gradient(180deg,#FFF8E1 0%,#F6ECD4 100%)">
-      {/* street with three houses */}
+      {/* street with four houses */}
       <div className="absolute" style={{ left: "4%", top: "10%", width: "92%", height: "62%" }} aria-hidden>
         <svg viewBox="0 0 460 240" className="block h-full w-full">
           {/* ground */}
           <rect x="0" y="200" width="460" height="40" rx="8" fill="#BCAAA4" stroke="#8D6E63" strokeWidth="3" />
           {/* houses */}
           {HOUSES.map((num, i) => {
-            const x = 24 + i * 150;
-            const h = num === 12 ? 120 : num === 7 ? 104 : 96;
-            const colors = num === 3 ? "#FFB74D" : num === 7 ? "#A5D6A7" : "#EF9A9A";
+            const x = 14 + i * 110;
+            const h = num === 12 ? 120 : num === 21 ? 104 : num === 3 ? 96 : 88;
+            const colors = num === 3 ? "#FFB74D" : num === 12 ? "#EF9A9A" : num === 21 ? "#A5D6A7" : "#B3E5FC";
             return (
               <g key={num}>
                 {/* house body */}
-                <rect x={x} y={200 - h} width="120" height={h} rx="8" fill={colors} stroke="#3B2E5A" strokeWidth="4.5" />
+                <rect x={x} y={200 - h} width="100" height={h} rx="8" fill={colors} stroke="#3B2E5A" strokeWidth="4.5" />
                 {/* roof */}
-                <path d={`M${x - 8} ${200 - h} L${x + 60} ${200 - h - 34} L${x + 128} ${200 - h} Z`} fill="#8D6E63" stroke="#3B2E5A" strokeWidth="4.5" />
+                <path d={`M${x - 8} ${200 - h} L${x + 50} ${200 - h - 30} L${x + 108} ${200 - h} Z`} fill="#8D6E63" stroke="#3B2E5A" strokeWidth="4.5" />
+                {/* window */}
+                <rect x={x + 8} y={200 - h + 16} width="26" height="24" rx="5" fill="#FFF3DC" stroke="#3B2E5A" strokeWidth="3" />
                 {/* door */}
-                <rect x={x + 42} y={200 - 56} width="34" height="56" rx="5" fill="#6D4C41" stroke="#3B2E5A" strokeWidth="3.5" />
-                {/* mailbox beside door */}
-                <rect x={x + 86} y={200 - 74} width="26" height="20" rx="5" fill={delivered && num === 12 ? "#7CFFB2" : "#90A4AE"} stroke="#263238" strokeWidth="3" />
-                <rect x={x + 94} y={200 - 60} width="10" height="8" rx="2" fill="#263238" />
+                <rect x={x + 34} y={144} width="32" height="56" rx="5" fill="#6D4C41" stroke="#3B2E5A" strokeWidth="3.5" />
                 {/* door number plate */}
-                <rect x={x + 44} y={200 - 48} width="30" height="20" rx="5" fill="#FFF" stroke="#3B2E5A" strokeWidth="2.5" />
-                <text x={x + 59} y={200 - 33} textAnchor="middle" fontSize="14" fontWeight="900" fill="#3B2E5A">
+                <rect x={x + 36} y={152} width="28" height="20" rx="5" fill="#FFF" stroke="#3B2E5A" strokeWidth="2.5" />
+                <text x={x + 50} y={167} textAnchor="middle" fontSize="13" fontWeight="900" fill="#3B2E5A">
                   {fa ? FA_DIGITS[num] : num}
                 </text>
-                {/* window */}
-                <rect x={x + 14} y={200 - h + 16} width="30" height="24" rx="5" fill="#FFF3DC" stroke="#3B2E5A" strokeWidth="3" />
+                {/* mailbox beside door */}
+                <rect x={x + 70} y={126} width="24" height="20" rx="5" fill={delivered && num === 12 ? "#7CFFB2" : "#90A4AE"} stroke="#263238" strokeWidth="3" />
+                <rect x={x + 79} y={140} width="8" height="8" rx="2" fill="#263238" />
                 {num === 12 && delivered && (
                   <g>
-                    <line x1={x + 99} y1={200 - 74} x2={x + 99} y2={200 - 88} stroke="#2E7D32" strokeWidth="3.5" strokeLinecap="round" />
-                    <path d={`M${x + 93} ${200 - 88} l6 -6 6 6`} fill="none" stroke="#2E7D32" strokeWidth="3.5" strokeLinecap="round" />
+                    <line x1={x + 82} y1={126} x2={x + 82} y2={112} stroke="#2E7D32" strokeWidth="3.5" strokeLinecap="round" />
+                    <path d={`M${x + 76} 112 l6 -6 6 6`} fill="none" stroke="#2E7D32" strokeWidth="3.5" strokeLinecap="round" />
                   </g>
                 )}
               </g>
             );
           })}
-        </svg>
 
-        {/* mailbox drop zones (per house) */}
-        {HOUSES.map((_, i) => {
-          const x = 24 + i * 150;
-          return (
-            <div
-              key={i}
-              ref={(el) => {
-                boxRefs.current[i] = el;
-              }}
-              className="absolute"
-              style={{ left: `${((x + 78) / 460) * 100}%`, top: `${((200 - 84) / 240) * 100}%`, width: `${(42 / 460) * 100}%`, height: `${(40 / 240) * 100}%` }}
-              aria-hidden
-            />
-          );
-        })}
+          {/* mailbox drop zones — in SVG space so they track the map on any screen aspect */}
+          {HOUSES.map((num, i) => {
+            const x = 14 + i * 110;
+            return (
+              <g
+                key={`zone-${num}`}
+                ref={(el) => {
+                  boxRefs.current[i] = el;
+                }}
+              >
+                <rect x={x + 60} y={112} width="46" height="48" fill="transparent" />
+              </g>
+            );
+          })}
+        </svg>
       </div>
 
       {/* envelope (draggable) */}
@@ -153,7 +154,7 @@ export default function Level260({ lang, solved, onSolved, onMistake, onProgress
 
       {/* delivered letter in box 12 */}
       {delivered && (
-        <div className="pointer-events-none absolute" style={{ left: "76.5%", top: "52%", width: "5%" }} aria-hidden>
+        <div className="pointer-events-none absolute" style={{ left: "42.6%", top: "42.5%", width: "5%" }} aria-hidden>
           <svg viewBox="0 0 40 30" className="block w-full" style={{ animation: "pop-in .4s ease both" }}>
             <rect x="2" y="2" width="36" height="26" rx="4" fill="#FFF" stroke="#3B2E5A" strokeWidth="3" />
             <path d="M4 4 L20 16 L36 4" fill="none" stroke="#EF6C00" strokeWidth="2.5" />

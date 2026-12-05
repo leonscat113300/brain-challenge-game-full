@@ -122,14 +122,29 @@ export default function Level286({ lang, solved, onSolved, onMistake, onProgress
               <rect x="4" y="14" width="34" height="10" rx="5" fill="#E8A100" />
               <path d="M36 10 l14 9 -14 9 z" fill="#E8A100" />
             </g>
-            {/* taxi */}
-            <path d="M44 62 q4 -26 32 -28 l14 -14 q28 -6 54 0 l13 14 q24 4 26 26 l0 8 q-2 6 -8 6 l-123 0 q-8 0 -8 -6 z" fill="#FFD154" stroke="#B26A00" strokeWidth="4.5" />
-            <rect x="90" y="24" width="40" height="16" rx="6" fill="#FFF7E8" stroke="#B26A00" strokeWidth="3" />
-            <text x="97" y="37" fontSize="12" fontWeight="900" fill="#B26A00">TAXI</text>
-            <circle cx="70" cy="66" r="12" fill="#3B2E2A" stroke="#1E1A16" strokeWidth="3" />
-            <circle cx="140" cy="66" r="12" fill="#3B2E2A" stroke="#1E1A16" strokeWidth="3" />
-            <circle cx="70" cy="66" r="4.5" fill="#B0BEC5" />
-            <circle cx="140" cy="66" r="4.5" fill="#B0BEC5" />
+            {/* taxi body — clean sedan facing right */}
+            <path d="M64 38 L80 38 L88 24 Q90 18 98 18 L112 18 Q120 18 122 24 L130 38 L148 40 Q160 42 160 50 L160 56 Q160 64 152 64 L72 64 Q64 64 64 58 Z" fill="#FFD154" stroke="#B26A00" strokeWidth="4.5" strokeLinejoin="round" />
+            {/* roof sign */}
+            <rect x="93" y="7" width="24" height="11" rx="3.5" fill="#FFF7E8" stroke="#B26A00" strokeWidth="2.5" />
+            <text x="105" y="15.5" textAnchor="middle" fontSize="7.5" fontWeight="900" fill="#B26A00">TAXI</text>
+            {/* windows (split by a pillar) */}
+            <path d="M90 22 L98 22 L98 36 L84 36 Z" fill="#FFF7E8" stroke="#B26A00" strokeWidth="3" strokeLinejoin="round" />
+            <path d="M104 22 L114 22 L121 36 L104 36 Z" fill="#FFF7E8" stroke="#B26A00" strokeWidth="3" strokeLinejoin="round" />
+            {/* checker band */}
+            {Array.from({ length: 15 }).map((_, k) => (
+              <rect key={k} x={67 + k * 6} y={47.5} width={5} height={4.5} rx={1} fill={k % 2 === 0 ? "#2E2A26" : "#FFF7E8"} />
+            ))}
+            {/* door line + handle */}
+            <path d="M100 38 L100 62" stroke="#B26A00" strokeWidth="2.5" opacity="0.6" strokeLinecap="round" />
+            <rect x="104" y="42" width="8" height="3.5" rx="1.75" fill="#B26A00" opacity="0.85" />
+            {/* headlight + taillight */}
+            <rect x="151" y="43" width="8" height="7.5" rx="2.5" fill="#FFD154" stroke="#B26A00" strokeWidth="2" />
+            <rect x="64.5" y="43" width="6" height="7.5" rx="2.5" fill="#FF6B81" stroke="#B26A00" strokeWidth="2" />
+            {/* complete wheels */}
+            <circle cx="84" cy="66" r="12" fill="#3B2E2A" stroke="#1E1A16" strokeWidth="3.5" />
+            <circle cx="140" cy="66" r="12" fill="#3B2E2A" stroke="#1E1A16" strokeWidth="3.5" />
+            <circle cx="84" cy="66" r="5.5" fill="#B0BEC5" stroke="#455A64" strokeWidth="2" />
+            <circle cx="140" cy="66" r="5.5" fill="#B0BEC5" stroke="#455A64" strokeWidth="2" />
           </svg>
         </div>
         {/* direction label */}

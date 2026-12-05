@@ -243,9 +243,9 @@ export default function Level99({ lang, solved, onSolved, onMistake, onProgress,
       {/* found! badge */}
       {found && (
         <div className="pointer-events-none absolute left-1/2 top-[16%] w-[46%] -translate-x-1/2" style={{ animation: "star-pop 0.6s ease-out both" }} aria-hidden>
-          <svg viewBox="0 0 200 70">
-            <rect x="4" y="4" width="192" height="62" rx="20" fill="#FFD154" stroke="#3B2E5A" strokeWidth="4.5" />
-            <text x="100" y="44" textAnchor="middle" fontSize="26" fontWeight="800" fill="#3B2E5A">
+          <svg viewBox="0 0 220 70" className="h-auto w-full">
+            <rect x="4" y="4" width="212" height="62" rx="20" fill="#FFD154" stroke="#3B2E5A" strokeWidth="4.5" />
+            <text x="110" y="44" textAnchor="middle" fontSize={lang === "fa" ? 22 : 20} fontWeight="800" fill="#3B2E5A" style={{ direction: lang === "fa" ? "rtl" : "ltr" }}>
               {lang === "fa" ? "ظرف B سوراخ است!" : "Container B leaks!"}
             </text>
           </svg>

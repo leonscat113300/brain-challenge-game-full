@@ -138,7 +138,7 @@ export default function Level237({ lang, solved, onSolved, onMistake, onProgress
             <div ref={screwRef} className="absolute" style={{ left: "12%", top: "14%", width: "28%", height: "32%" }} aria-hidden />
           </>
         )}
-        <div className="absolute inset-x-0" style={{ top: attached ? "-56%" : "14%", height: "60%" }} aria-hidden>
+        <div className="absolute inset-x-0" style={{ top: attached ? "-56%" : "-16%", height: "60%" }} aria-hidden>
           {!attached && (
             <p className="text-center text-[11px] font-black text-[#3B2E5A]">
               {fa ? "دو نقطه روی جعبه!" : "two spots on the box!"}

@@ -11,7 +11,7 @@ import { Scene, sfx } from "./shared";
 /* screen shows recorded facts with icons: STAR = RED, MOONS = 3,     */
 /* SOUND = PING (a wavy line). Three cute aliens each make a claim in */
 /* a speech bubble. Alien 1: "The star is red" (true). Alien 2:       */
-/* "There are three moons" (true). Alien 3: "The sound is a GONG"     */
+/* "There are three moons" (true). Alien 3: "The sound is KONG"       */
 /* (contradicts the PING data → the liar). Tap the liar → reveal      */
 /* animation, win. Tap a truthful alien = mistake + shake.            */
 /* Differs from all prior logic levels (L26 toggle pair, L326 pole    */
@@ -30,9 +30,9 @@ type AlienDef = {
 };
 
 const ALIENS: AlienDef[] = [
-  { id: 1, x: 180, body: "#7FCB8F", dark: "#3E8E52", horns: "antenna", claim: { fa: "ستاره قرمز است!", en: "The star is red!" }, liar: false, icon: "star" },
-  { id: 2, x: 450, body: "#FFB74D", dark: "#C98820", horns: "spikes", claim: { fa: "سه قمر می‌بینم!", en: "I see three moons!" }, liar: false, icon: "moons" },
-  { id: 3, x: 720, body: "#CE93D8", dark: "#8E44AD", horns: "curl", claim: { fa: "صدای ثبت‌شده گونگ است!", en: "The recorded sound is a GONG!" }, liar: true, icon: "sound" },
+  { id: 1, x: 180, body: "#7FCB8F", dark: "#3E8E52", horns: "antenna", claim: { fa: "ستاره قرمز است.", en: "The star is red." }, liar: false, icon: "star" },
+  { id: 2, x: 450, body: "#FFB74D", dark: "#C98820", horns: "spikes", claim: { fa: "سه قمر می‌بینم.", en: "I see three moons." }, liar: false, icon: "moons" },
+  { id: 3, x: 720, body: "#CE93D8", dark: "#8E44AD", horns: "curl", claim: { fa: "صدای ثبت‌شده کونگ است.", en: "The recorded sound is a Kong." }, liar: true, icon: "sound" },
 ];
 
 export default function Level337({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
@@ -128,11 +128,11 @@ export default function Level337({ lang, solved, onSolved, onMistake, onProgress
               <g key={a.id} transform={`translate(${a.x} 200)`} style={{ animation: shakeId === a.id ? "shake-hard .45s ease-in-out" : undefined, filter: isCaught ? "drop-shadow(0 0 16px #EF5350)" : hl ? "drop-shadow(0 0 14px #FFD154)" : undefined }}>
                 {/* speech bubble */}
                 <g transform="translate(0 -118)">
-                  <rect x="-105" y="-64" width="210" height="76" rx="14" fill="#F4F1FF" stroke={a.dark} strokeWidth="4" />
+                  <rect x="-115" y="-72" width="230" height="84" rx="16" fill="#F4F1FF" stroke={a.dark} strokeWidth="4" />
                   <path d="M -10 12 L 0 28 L 12 12 Z" fill="#F4F1FF" stroke={a.dark} strokeWidth="4" strokeLinejoin="round" />
-                  <foreignObject x="-98" y="-60" width="196" height="70">
-                    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100%", direction: fa ? "rtl" : "ltr" }}>
-                      <span style={{ fontSize: 13, fontWeight: 900, color: "#3A2E5C", textAlign: "center", lineHeight: 1.25 }}>{a.claim[fa ? "fa" : "en"]}</span>
+                  <foreignObject x="-106" y="-66" width="212" height="72">
+                    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100%", padding: "6px 12px", boxSizing: "border-box", direction: fa ? "rtl" : "ltr" }}>
+                      <span style={{ fontSize: 16, fontWeight: 900, color: "#3A2E5C", textAlign: "center", lineHeight: 1.3, overflowWrap: "break-word" }}>{a.claim[fa ? "fa" : "en"]}</span>
                     </div>
                   </foreignObject>
                 </g>

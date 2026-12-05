@@ -309,7 +309,7 @@ export default function Level470({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* runaway-shadow label */}
-      <div className="pointer-events-none absolute" aria-hidden style={{ left: `${pctX(505)}%`, top: `${pctY(288)}%`, transform: "translate(-50%, -50%)", zIndex: 16, opacity: fixed ? 0 : 1, transition: "opacity .5s ease" }}>
+      <div className="pointer-events-none absolute" aria-hidden style={{ left: `${pctX(565)}%`, top: `${pctY(288)}%`, transform: "translate(-50%, -50%)", zIndex: 16, opacity: fixed ? 0 : 1, transition: "opacity .5s ease" }}>
         <span className="w-fit px-2 py-0.5 text-[10px] font-black" style={{ display: "inline-block", background: "#FFFDF5", border: "2px solid #6A1B9A", borderRadius: 999, color: "#6A1B9A", whiteSpace: "nowrap" }} dir={fa ? "rtl" : "ltr"}>
           {fa ? "سایهٔ فراری" : "runaway shadow"}
         </span>

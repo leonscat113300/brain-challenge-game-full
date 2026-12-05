@@ -7,17 +7,22 @@ import { Scene, Pulse, sfx } from "./shared";
 /* ------------------------------------------------------------------ */
 /* Level 126 — The Slipping Penguin. A 4×4 ice board: swipe anywhere   */
 /* and the penguin slides in that direction until something stops it   */
-/* (rocks are hard, the grid edge is hard). Entering the water hole =  */
-/* splash + mistake; landing on the fish tile = win.                   */
-/* Rocks: (0,1) (2,1) (3,1) — start (1,0), fish (1,3), hole (2,2).     */
+/* (rocks are hard, the grid edge is hard). Sliding into a water hole  */
+/* = splash + back to start; landing on the fish tile = win.           */
+/* Rocks: (0,3) (3,2) — holes: (2,1) (3,3).                            */
+/* Start (3,0), fish (1,3). Solution: up, right, down, right, up.      */
 /* ------------------------------------------------------------------ */
 
 type Dir = "up" | "down" | "left" | "right";
 
-const START = { r: 1, c: 0 };
+const START = { r: 3, c: 0 };
 const FISH = { r: 1, c: 3 };
-const HOLE = { r: 2, c: 2 };
-const ROCKS = new Set(["0,1", "2,1", "3,1"]);
+const ROCKS = new Set(["0,3", "3,2"]);
+const HOLES = new Set(["2,1", "3,3"]);
+const HOLE_CELLS: Array<{ r: number; c: number }> = [
+  { r: 2, c: 1 },
+  { r: 3, c: 3 },
+];
 const DIRS: Record<Dir, [number, number]> = { up: [-1, 0], down: [1, 0], left: [0, -1], right: [0, 1] };
 
 const SPLASH_MSG: BiText = { fa: "بلاپ! در حفرهٔ آب افتاد!", en: "Splash! He fell into the water hole!" };
@@ -114,6 +119,7 @@ function HeartSvg({ className = "" }: { className?: string }) {
 export default function Level126({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const [pos, setPos] = useState({ ...START });
   const [splash, setSplash] = useState(false);
+  const [splashCell, setSplashCell] = useState<{ r: number; c: number } | null>(null);
   const [won, setWon] = useState(false);
   const posRef = useRef({ ...START });
   const busyRef = useRef(false);
@@ -145,7 +151,7 @@ export default function Level126({ lang, solved, onSolved, onMistake, onProgress
         if (ROCKS.has(`${nr},${nc}`)) break; /* rocks are hard: stop here */
         r = nr;
         c = nc;
-        if (r === HOLE.r && c === HOLE.c) {
+        if (HOLES.has(`${r},${c}`)) {
           hit = "hole";
           break;
         }
@@ -172,12 +178,14 @@ export default function Level126({ lang, solved, onSolved, onMistake, onProgress
           setTimeout(() => {
             splashRef.current = true;
             setSplash(true);
+            setSplashCell({ r, c });
             sfx.fail();
             onMistake(SPLASH_MSG);
             timers.current.push(
               setTimeout(() => {
                 splashRef.current = false;
                 setSplash(false);
+                setSplashCell(null);
                 posRef.current = { ...START };
                 setPos({ ...START });
                 busyRef.current = false;
@@ -264,7 +272,7 @@ export default function Level126({ lang, solved, onSolved, onMistake, onProgress
       >
         {CELLS.map(({ r, c }) => {
           const rock = ROCKS.has(`${r},${c}`);
-          const isHole = r === HOLE.r && c === HOLE.c;
+          const isHole = HOLES.has(`${r},${c}`);
           const isFish = r === FISH.r && c === FISH.c;
           return (
             <div key={`${r}-${c}`} className="relative p-[3px]">
@@ -309,16 +317,20 @@ export default function Level126({ lang, solved, onSolved, onMistake, onProgress
         </div>
 
         {/* splash droplets */}
-        {splash &&
+        {splash && splashCell &&
           [
-            { l: "54%", t: "50%" },
-            { l: "67%", t: "49%" },
-            { l: "60%", t: "62%" },
-          ].map((p, i) => (
+            { dx: -6, dy: -10 },
+            { dx: 5, dy: -9 },
+            { dx: 0, dy: 2 },
+          ].map((o, i) => (
             <div
               key={i}
               className="pointer-events-none absolute z-30 w-[5%]"
-              style={{ left: p.l, top: p.t, animation: `drop-fall .6s ${i * 0.08}s ease-in both` }}
+              style={{
+                left: `${splashCell.c * 25 + 12.5 + o.dx}%`,
+                top: `${splashCell.r * 25 + 12.5 + o.dy}%`,
+                animation: `drop-fall .6s ${i * 0.08}s ease-in both`,
+              }}
               aria-hidden
             >
               <svg viewBox="0 0 16 20" className="block h-auto w-full">

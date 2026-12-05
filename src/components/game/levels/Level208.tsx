@@ -128,7 +128,8 @@ export default function Level208({ lang, solved, onSolved, onMistake, onProgress
 
       {/* the big pot (drop target) */}
       <div className="absolute" style={{ right: "16%", bottom: "10%", width: "34%" }}>
-        <div ref={potRef} className="relative" style={{ height: 0 }} aria-hidden />
+        {/* drop target covers the whole pot so pours onto the visible pot register */}
+        <div ref={potRef} className="absolute inset-0" style={{ pointerEvents: "none" }} aria-hidden />
         <svg viewBox="0 0 150 120" className="block w-full" aria-hidden>
           <defs>
             <clipPath id="l208-pot-clip">

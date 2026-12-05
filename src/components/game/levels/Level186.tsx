@@ -15,7 +15,7 @@ import { Scene, sfx } from "./shared";
 function ChalkSvg({ className = "", style }: { className?: string; style?: React.CSSProperties }) {
   return (
     <svg viewBox="0 0 44 16" className={`block ${className}`} style={style} aria-hidden>
-      <rect x="2" y="3" width="40" height="10" rx="5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="2.6" />
+      <rect x="2" y="3" width="40" height="10" rx="5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" />
       <path d="M6 6 h14" stroke="#C9C3D8" strokeWidth="2" strokeLinecap="round" />
     </svg>
   );
@@ -120,7 +120,9 @@ export default function Level186({ lang, solved, onSolved, onMistake, onProgress
               {boxOpen ? (
                 <>
                   <rect x="52" y="44" width="96" height="16" rx="7" fill="#6E4620" stroke="#3B2E5A" strokeWidth="2.6" />
-                  <ChalkSvg className="absolute" style={{ left: "32%", top: "60%", width: "36%" }} />
+                  <g transform="translate(64 60)">
+                    <ChalkSvg style={{ width: 71, height: 25.8 }} />
+                  </g>
                 </>
               ) : (
                 <>

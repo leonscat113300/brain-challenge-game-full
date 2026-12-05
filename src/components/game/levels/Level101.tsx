@@ -13,31 +13,49 @@ import type { DragState } from "./shared";
 function RabbitSvg({ scared, hopping }: { scared: boolean; hopping: boolean }) {
   return (
     <svg viewBox="0 0 110 120" className="h-auto w-full" aria-hidden style={hopping ? { animation: "bob 0.55s ease-in-out infinite" } : undefined}>
-      {/* ears */}
-      <ellipse cx="40" cy="18" rx="9" ry="20" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4" transform="rotate(-12 40 18)" />
-      <ellipse cx="62" cy="16" rx="9" ry="20" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4" transform="rotate(10 62 16)" />
-      <ellipse cx="40" cy="18" rx="4" ry="12" fill="#FF6B81" transform="rotate(-12 40 18)" />
-      <ellipse cx="62" cy="16" rx="4" ry="12" fill="#FF6B81" transform="rotate(10 62 16)" />
-      {/* head + body */}
-      <circle cx="52" cy="48" r="24" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4.5" />
-      <ellipse cx="58" cy="88" rx="30" ry="22" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4.5" />
-      {/* face */}
-      {scared ? (
-        <>
-          <circle cx="43" cy="46" r="6" fill="#3B2E5A" />
-          <circle cx="62" cy="46" r="6" fill="#3B2E5A" />
-          <circle cx="44.6" cy="44.2" r="1.9" fill="#FAFAFA" />
-          <circle cx="63.6" cy="44.2" r="1.9" fill="#FAFAFA" />
-          <ellipse cx="52" cy="62" rx="5" ry="7" fill="#3B2E5A" />
-        </>
-      ) : (
-        <>
-          <path d="M38 46 Q43 41 48 46 M57 46 Q62 41 67 46" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
-          <path d="M47 58 Q52 63 57 58" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
-        </>
-      )}
-      {/* tail */}
-      <circle cx="88" cy="84" r="9" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3.4" />
+      <g style={{ animation: scared ? "l101-tremble 0.3s linear infinite" : undefined }}>
+        {/* ears with a periodic idle twitch */}
+        <g style={{ animation: "l101-ear-twitch 4.6s ease-in-out infinite", transformBox: "fill-box", transformOrigin: "50% 92%" }}>
+          <ellipse cx="40" cy="22" rx="9" ry="19" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4" transform="rotate(-12 40 22)" />
+          <ellipse cx="40" cy="23" rx="4" ry="11" fill="#FF6B81" transform="rotate(-12 40 22)" />
+          <ellipse cx="62" cy="20" rx="9" ry="19" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4" transform="rotate(10 62 20)" />
+          <ellipse cx="62" cy="21" rx="4" ry="11" fill="#FF6B81" transform="rotate(10 62 20)" />
+        </g>
+        {/* body */}
+        <ellipse cx="58" cy="88" rx="30" ry="22" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4.5" />
+        {/* hind foot + front paws */}
+        <ellipse cx="81" cy="102" rx="13" ry="8" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3.6" />
+        <ellipse cx="42" cy="107" rx="8" ry="5.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3.4" />
+        <ellipse cx="58" cy="109" rx="8" ry="5.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3.4" />
+        {/* tail pompom */}
+        <circle cx="88" cy="82" r="9" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3.4" />
+        {/* head */}
+        <circle cx="52" cy="48" r="24" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4.5" />
+        {/* whiskers */}
+        <path d="M30 50 L19 46 M30 56 L19 59 M74 50 L85 46 M74 56 L85 59" stroke="#3B2E5A" strokeWidth="1.8" strokeLinecap="round" opacity="0.55" fill="none" />
+        {/* blush cheeks */}
+        <circle cx="34" cy="57" r="4.5" fill="#FF9FB2" opacity="0.75" />
+        <circle cx="70" cy="57" r="4.5" fill="#FF9FB2" opacity="0.75" />
+        {/* face */}
+        {scared ? (
+          <>
+            <circle cx="44" cy="44" r="6.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="2.6" />
+            <circle cx="62" cy="44" r="6.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="2.6" />
+            <circle cx="44.5" cy="43" r="3" fill="#3B2E5A" />
+            <circle cx="62.5" cy="43" r="3" fill="#3B2E5A" />
+            <circle cx="45.5" cy="41.8" r="1.1" fill="#FAFAFA" />
+            <circle cx="63.5" cy="41.8" r="1.1" fill="#FAFAFA" />
+            <ellipse cx="52" cy="62" rx="4.5" ry="6" fill="#3B2E5A" />
+          </>
+        ) : (
+          <>
+            <path d="M38 45 Q43 40 48 45 M57 45 Q62 40 67 45" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
+            <path d="M48 60 Q52 64 56 60" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+          </>
+        )}
+        {/* little pink nose */}
+        <path d="M48.5 52 Q52 50 55.5 52 Q55.5 55.5 52 57.5 Q48.5 55.5 48.5 52 Z" fill="#FF6B81" stroke="#3B2E5A" strokeWidth="1.8" strokeLinejoin="round" />
+      </g>
     </svg>
   );
 }
@@ -45,24 +63,42 @@ function RabbitSvg({ scared, hopping }: { scared: boolean; hopping: boolean }) {
 function FoxSvg({ chasing }: { chasing: boolean }) {
   return (
     <svg viewBox="0 0 130 110" className="h-auto w-full" aria-hidden style={chasing ? { animation: "bob 0.4s ease-in-out infinite" } : undefined}>
-      {/* tail */}
-      <path d="M100 84 Q124 80 122 58 Q120 44 106 48" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="4.5" strokeLinejoin="round" />
-      <path d="M112 62 Q118 66 114 76" fill="none" stroke="#FAFAFA" strokeWidth="6" strokeLinecap="round" />
+      {/* bushy tail with a gentle sway */}
+      <g style={{ animation: `l101-tail-sway ${chasing ? "0.9s" : "2.6s"} ease-in-out infinite`, transformBox: "fill-box", transformOrigin: "8% 92%" }}>
+        <path d="M96 78 Q122 84 126 62 Q127 46 111 44 Q100 42 98 54 Q106 58 104 66 Q102 74 94 74 Z" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="4.5" strokeLinejoin="round" />
+        {/* white tail tip */}
+        <ellipse cx="115" cy="52" rx="8" ry="11" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" transform="rotate(28 115 52)" />
+      </g>
+      {/* far legs */}
+      <rect x="52" y="92" width="9" height="12" rx="4" fill="#DE7A28" stroke="#3B2E5A" strokeWidth="3" />
+      <rect x="76" y="92" width="9" height="12" rx="4" fill="#DE7A28" stroke="#3B2E5A" strokeWidth="3" />
+      {/* near legs */}
+      <rect x="44" y="94" width="10" height="14" rx="4" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="3.4" />
+      <rect x="84" y="94" width="10" height="14" rx="4" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="3.4" />
       {/* body */}
-      <ellipse cx="66" cy="86" rx="36" ry="20" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="4.5" />
+      <ellipse cx="66" cy="80" rx="36" ry="19" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="4.5" />
+      {/* chest patch */}
+      <ellipse cx="46" cy="84" rx="14" ry="11" fill="#FAFAFA" opacity="0.9" />
       {/* head */}
       <circle cx="40" cy="50" r="24" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="4.5" />
+      {/* cheek fluff */}
+      <path d="M22 66 L14 72 L28 72 Z" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="2.6" strokeLinejoin="round" />
       {/* snout */}
-      <path d="M22 56 L4 62 L24 68 Z" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3.4" strokeLinejoin="round" />
-      <circle cx="7" cy="61" r="3" fill="#3B2E5A" />
-      {/* ears */}
+      <path d="M24 54 L4 61 L26 67 Z" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3.4" strokeLinejoin="round" />
+      <circle cx="6.5" cy="60.5" r="3" fill="#3B2E5A" />
+      {/* ears with pale inner fur */}
       <path d="M28 32 L22 10 L42 22 Z" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="4" strokeLinejoin="round" />
       <path d="M52 30 L58 8 L62 28 Z" fill="#FF8C42" stroke="#3B2E5A" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M28.5 28 L25 15.5 L35 22 Z" fill="#FAFAFA" opacity="0.85" />
+      <path d="M54 26 L57.5 13 L59.5 24 Z" fill="#FAFAFA" opacity="0.85" />
       {/* face */}
       <circle cx="36" cy="48" r="4.6" fill="#3B2E5A" />
       <circle cx="52" cy="48" r="4.6" fill="#3B2E5A" />
       <circle cx="37.4" cy="46.6" r="1.5" fill="#FAFAFA" />
       <circle cx="53.4" cy="46.6" r="1.5" fill="#FAFAFA" />
+      {/* blush */}
+      <circle cx="30" cy="58" r="4" fill="#FF9FB2" opacity="0.8" />
+      <circle cx="57" cy="58" r="4" fill="#FF9FB2" opacity="0.8" />
     </svg>
   );
 }
@@ -149,6 +185,24 @@ export default function Level101({ lang, solved, onSolved, onMistake, onProgress
 
   return (
     <Scene bg="linear-gradient(180deg,#CDEFF7 0%,#DFF6E9 46%,#A8DF9C 48%,#7EC973 72%,#67B25C 100%)">
+      <style>{`
+        @keyframes l101-ear-twitch {
+          0%, 82%, 100% { transform: rotate(0deg); }
+          86% { transform: rotate(-8deg); }
+          90% { transform: rotate(6deg); }
+          94% { transform: rotate(-3deg); }
+        }
+        @keyframes l101-tail-sway {
+          0%, 100% { transform: rotate(0deg); }
+          50% { transform: rotate(10deg); }
+        }
+        @keyframes l101-tremble {
+          0%, 100% { transform: translate(0px, 0px); }
+          25% { transform: translate(1.2px, -0.8px); }
+          50% { transform: translate(-1.2px, 0.6px); }
+          75% { transform: translate(0.8px, 1px); }
+        }
+      `}</style>
       {/* sun + clouds */}
       <div className="pointer-events-none absolute left-[8%] top-[6%] w-[16%]" aria-hidden>
         <svg viewBox="0 0 60 60" style={{ animation: "spin 10s linear infinite" }}>

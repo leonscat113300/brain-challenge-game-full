@@ -219,13 +219,6 @@ export default function Level544({ lang, solved, onSolved, onMistake, onProgress
         );
       })}
 
-      {/* question chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(46)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
-        <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #C9A227", color: "#6d5c00" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "عدد سه‌رقمی‌ای بیاب که هر سه چراغ سبز شود!" : "Find the 3-digit code that lights all three lamps!"}
-        </span>
-      </div>
-
       {/* toast bubble */}
       {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "88%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">

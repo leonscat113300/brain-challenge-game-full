@@ -15,11 +15,22 @@ import type { DragState } from "./shared";
 function BananaSvg({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 120 110" className={className} aria-hidden>
-      <path d="M22 22 Q34 78 98 72" fill="none" stroke="#3B2E5A" strokeWidth="27" strokeLinecap="round" />
-      <path d="M22 22 Q34 78 98 72" fill="none" stroke="#FFD154" strokeWidth="20" strokeLinecap="round" />
-      <path d="M30 34 Q40 70 86 68" fill="none" stroke="#FFE38A" strokeWidth="7" strokeLinecap="round" opacity="0.9" />
-      <circle cx="22" cy="22" r="6.5" fill="#8B5E3C" stroke="#3B2E5A" strokeWidth="2.6" />
-      <circle cx="98" cy="72" r="6" fill="#8B5E3C" stroke="#3B2E5A" strokeWidth="2.6" />
+      {/* banana body: tapered crescent with natural tips */}
+      <path
+        d="M26 20 Q16 52 38 76 Q64 98 102 74 Q90 72 72 74 Q46 74 34 50 Q29 32 26 20 Z"
+        fill="#FFD154"
+        stroke="#3B2E5A"
+        strokeWidth="4"
+        strokeLinejoin="round"
+      />
+      {/* soft highlight along the back */}
+      <path d="M34 57 Q46 68 62 75 Q76 80 88 77" fill="none" stroke="#FFE38A" strokeWidth="4.5" strokeLinecap="round" opacity="0.85" />
+      {/* ripe speckles */}
+      <circle cx="48" cy="72" r="1.7" fill="#E8B93E" />
+      <circle cx="66" cy="80" r="1.7" fill="#E8B93E" />
+      {/* stem tip + blossom tip */}
+      <circle cx="26" cy="20" r="5" fill="#8B5E3C" stroke="#3B2E5A" strokeWidth="2.4" />
+      <circle cx="102" cy="74" r="4.5" fill="#8B5E3C" stroke="#3B2E5A" strokeWidth="2.4" />
     </svg>
   );
 }
@@ -189,17 +200,24 @@ export default function Level106({ lang, solved, onSolved, onMistake, onProgress
       {/* measuring field for the banana fall */}
       <div ref={fieldRef} className="pointer-events-none absolute inset-0" aria-hidden />
 
-      {/* big branch from the top-right with leaves */}
+      {/* big branch from the top-right with bark texture and leaves */}
       <div className="pointer-events-none absolute right-0 top-0 w-[44%]" aria-hidden>
         <svg viewBox="0 0 200 90" className="h-auto w-full">
-          <path d="M200 30 Q120 18 44 52" fill="none" stroke="#3B2E5A" strokeWidth="16" strokeLinecap="round" />
-          <path d="M200 30 Q120 18 44 52" fill="none" stroke="#8B5E3C" strokeWidth="9" strokeLinecap="round" />
+          {/* main branch: tapered wooden limb */}
+          <path d="M200 14 Q142 16 98 30 Q66 41 46 50 Q39 54 47 58 Q68 52 100 45 Q142 35 200 42 Z" fill="#8B5E3C" stroke="#3B2E5A" strokeWidth="4" strokeLinejoin="round" />
+          {/* bark texture lines + knot */}
+          <path d="M160 21 Q158 26 162 30 M120 29 Q118 34 122 38 M76 39 Q74 43 78 47" stroke="#6E4429" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+          <circle cx="150" cy="30" r="3.2" fill="#6E4429" />
+          {/* twig hanging down */}
           <path d="M56 54 Q52 64 58 74" fill="none" stroke="#3B2E5A" strokeWidth="7" strokeLinecap="round" />
           <path d="M56 54 Q52 64 58 74" fill="none" stroke="#8B5E3C" strokeWidth="3.6" strokeLinecap="round" />
+          {/* leaves with veins */}
           <ellipse cx="120" cy="12" rx="30" ry="14" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="3.6" />
           <ellipse cx="160" cy="20" rx="26" ry="12" fill="#57B257" stroke="#3B2E5A" strokeWidth="3.6" />
           <ellipse cx="84" cy="26" rx="24" ry="12" fill="#57B257" stroke="#3B2E5A" strokeWidth="3.6" />
           <ellipse cx="140" cy="38" rx="22" ry="11" fill="#6BC36B" stroke="#3B2E5A" strokeWidth="3.4" />
+          <ellipse cx="62" cy="80" rx="12" ry="7" fill="#57B257" stroke="#3B2E5A" strokeWidth="3" transform="rotate(18 62 80)" />
+          <path d="M96 15 Q120 11 144 13 M138 22 Q160 18 182 21 M64 27 Q84 24 104 26 M122 39 Q140 36 158 38" stroke="#2E7D3E" strokeWidth="2.2" fill="none" strokeLinecap="round" />
         </svg>
       </div>
 

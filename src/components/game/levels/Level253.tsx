@@ -112,8 +112,8 @@ export default function Level253({ lang, solved, onSolved, onMistake, onProgress
         />
       </div>
 
-      {/* pedestrian signal box (top-right of road) */}
-      <div className="absolute" style={{ left: "74%", top: "12%", width: "16%" }} aria-hidden>
+      {/* pedestrian signal box (top-left corner of the scene — clear of the blue car) */}
+      <div className="pointer-events-none absolute" style={{ left: "4%", top: "0.5%", width: "16%" }} aria-hidden>
         <svg viewBox="0 0 80 110" className="block w-full">
           <rect x="14" y="8" width="52" height="94" rx="14" fill="#546E7A" stroke="#263238" strokeWidth="4.5" />
           <circle cx="40" cy="34" r="16" fill={green || done ? "#EF5350" : "#EF5350"} opacity={green || done ? 0.25 : 1} stroke="#0B1E24" strokeWidth="3" />

@@ -14,7 +14,7 @@ import { num } from "@/lib/game/utils";
 /* SCENE: cute flat time-train bottom-left (200,330) w 30% with glow   */
 /* and open doors; departure board top-center (450,80) w 26% showing   */
 /* «امروز: ۱۴۰۳/۰۷/۱۵» via num() digits (en: "Today: 1403/07/15");     */
-/* THREE cute passengers in a row (360/450/540, y 240, w 12%) each     */
+/* THREE cute passengers in a row (360/450/540, y 290, w 12%) each     */
 /* holding a face-down ticket («؟») and a boarding button «سوار کن».   */
 /* INTERACTION: tap a ticket → scaleX flip reveals its date            */
 /* (past ۱۴۰۲/۰۳/۱۰ · TODAY ۱۴۰۳/۰۷/۱۵ · future ۱۴۰۵/۰۱/۰۲),           */
@@ -28,7 +28,7 @@ import { num } from "@/lib/game/utils";
 /* hintPulse: the tickets until all 3 are flipped, then the correct    */
 /* passenger's boarding button.                                        */
 /* KEY LAYOUT: board (450,80) w 26%; train (200,330) w 30%;            */
-/* passengers (360/450/540,240) w 12%; tickets at (x+58,196);          */
+/* passengers (360/450/540,290) w 12%; tickets at (x+58,196);          */
 /* board buttons at (x,300).                                           */
 /* ------------------------------------------------------------------ */
 
@@ -278,7 +278,7 @@ export default function Level454({ lang, solved, onSolved, onMistake, onProgress
               className="absolute"
               style={{
                 left: `${pctX(moving || gone ? 255 : p.x)}%`,
-                top: `${pctY(moving || gone ? 318 : 240)}%`,
+                top: `${pctY(moving || gone ? 318 : 290)}%`,
                 width: "12%",
                 minWidth: 84,
                 aspectRatio: "110 / 150",

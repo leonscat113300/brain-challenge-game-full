@@ -283,29 +283,45 @@ function StoneArt({ idx, lifted }: { idx: number; lifted: boolean }) {
 function CatArt({ happy }: { happy: boolean }) {
   return (
     <g>
-      <path d="M 14 66 Q -4 52 8 34 Q 16 24 24 30" stroke="#D7A86E" strokeWidth="9" fill="none" strokeLinecap="round" />
-      <ellipse cx="38" cy="58" rx="26" ry="20" fill="#F6E7D8" stroke="#C9A87E" strokeWidth="3.5" />
-      <path d="M 36 20 L 40 4 L 50 16 Z" fill="#F6E7D8" stroke="#C9A87E" strokeWidth="3" />
-      <path d="M 58 14 L 66 2 L 72 18 Z" fill="#F6E7D8" stroke="#C9A87E" strokeWidth="3" />
-      <path d="M 44 12 Q 56 -14 68 14 Z" fill="#7B1FA2" stroke="#5E35B1" strokeWidth="3" />
-      <circle cx="56" cy="0" r="3.5" fill="#FFD154" />
+      {/* curled tail (outlined, behind the body) */}
+      <path d="M 24 70 Q 4 76 2 58 Q 2 46 13 48" fill="none" stroke="#3B2E5A" strokeWidth="9" strokeLinecap="round" />
+      <path d="M 24 70 Q 4 76 2 58 Q 2 46 13 48" fill="none" stroke="#F6E7D8" strokeWidth="5" strokeLinecap="round" />
+      {/* body */}
+      <ellipse cx="44" cy="66" rx="24" ry="16" fill="#F6E7D8" stroke="#3B2E5A" strokeWidth="3" />
+      <ellipse cx="44" cy="69" rx="13" ry="9" fill="#FFF6EA" />
+      {/* front paws */}
+      <ellipse cx="35" cy="79" rx="6.5" ry="4" fill="#F6E7D8" stroke="#3B2E5A" strokeWidth="2.5" />
+      <ellipse cx="53" cy="79" rx="6.5" ry="4" fill="#F6E7D8" stroke="#3B2E5A" strokeWidth="2.5" />
+      {/* ears with inner pink */}
+      <path d="M 27 25 L 22 3 L 43 13 Z" fill="#F6E7D8" stroke="#3B2E5A" strokeWidth="3" strokeLinejoin="round" />
+      <path d="M 29 20 L 26.5 8 L 38.5 13.5 Z" fill="#F8BBD0" />
+      <path d="M 61 25 L 66 3 L 45 13 Z" fill="#F6E7D8" stroke="#3B2E5A" strokeWidth="3" strokeLinejoin="round" />
+      <path d="M 59 20 L 61.5 8 L 49.5 13.5 Z" fill="#F8BBD0" />
+      {/* head */}
+      <circle cx="44" cy="32" r="20" fill="#F6E7D8" stroke="#3B2E5A" strokeWidth="3" />
+      {/* tiny wizard hat between the ears */}
+      <path d="M 31 15 Q 47 -9 63 15 Z" fill="#7B1FA2" stroke="#5E35B1" strokeWidth="3" strokeLinejoin="round" />
+      <circle cx="47" cy="7" r="3.2" fill="#FFD154" />
+      {/* face */}
       {happy ? (
         <>
-          <path d="M 43 32 Q 46 28 49 32" stroke="#4E342E" strokeWidth="2.4" fill="none" strokeLinecap="round" />
-          <path d="M 56 32 Q 59 28 62 32" stroke="#4E342E" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+          <path d="M 33 31 Q 37 26.5 41 31" stroke="#3B2E5A" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+          <path d="M 47 31 Q 51 26.5 55 31" stroke="#3B2E5A" strokeWidth="2.6" fill="none" strokeLinecap="round" />
         </>
       ) : (
         <>
-          <circle cx="46" cy="32" r="2.6" fill="#4E342E" />
-          <circle cx="60" cy="32" r="2.6" fill="#4E342E" />
+          <circle cx="37" cy="30" r="2.8" fill="#3B2E5A" />
+          <circle cx="51" cy="30" r="2.8" fill="#3B2E5A" />
+          <circle cx="38" cy="29" r="1" fill="#FFFFFF" />
+          <circle cx="52" cy="29" r="1" fill="#FFFFFF" />
         </>
       )}
-      <path d="M 49 40 Q 53 44 57 40" stroke="#4E342E" strokeWidth="2.2" fill="none" strokeLinecap="round" />
-      <circle cx="40" cy="38" r="3" fill="#F8BBD0" opacity="0.7" />
-      <circle cx="67" cy="38" r="3" fill="#F8BBD0" opacity="0.7" />
-      <path d="M 30 36 l -8 -2 M 30 40 l -8 2 M 74 36 l 8 -2 M 74 40 l 8 2" stroke="#C9A87E" strokeWidth="1.8" strokeLinecap="round" />
-      <ellipse cx="30" cy="76" rx="7" ry="5" fill="#F6E7D8" stroke="#C9A87E" strokeWidth="2.5" />
-      <ellipse cx="48" cy="76" rx="7" ry="5" fill="#F6E7D8" stroke="#C9A87E" strokeWidth="2.5" />
+      <path d="M 42.5 35.5 L 45.5 35.5 L 44 38 Z" fill="#F48FB1" stroke="#3B2E5A" strokeWidth="1.4" strokeLinejoin="round" />
+      <path d="M 40 40.5 Q 42 42.8 44 40.5 Q 46 42.8 48 40.5" stroke="#3B2E5A" strokeWidth="2" fill="none" strokeLinecap="round" />
+      <circle cx="30" cy="37" r="3.2" fill="#F8BBD0" opacity="0.8" />
+      <circle cx="58" cy="37" r="3.2" fill="#F8BBD0" opacity="0.8" />
+      {/* whiskers */}
+      <path d="M 25 31 L 13 28.5 M 25 35 L 12.5 35.5 M 63 31 L 75 28.5 M 63 35 L 75.5 35.5" stroke="#B9906B" strokeWidth="1.8" strokeLinecap="round" />
     </g>
   );
 }

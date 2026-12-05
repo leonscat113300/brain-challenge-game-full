@@ -230,9 +230,6 @@ export default function Level320({ lang, solved, onSolved, onMistake, onProgress
         <span className="absolute" style={{ left: "54%", top: "82%", width: "34%", fontSize: 9, fontWeight: 900, color: "#B0BEC5", textAlign: "center" }} aria-hidden>
           {fa ? "" : ""}
         </span>
-        <span className="absolute" style={{ left: "4%", top: "82%", width: "40%", fontSize: 9, fontWeight: 900, color: "#B0BEC5", textAlign: "center" }} aria-hidden>
-          {fa ? "متر یخ" : "freeze meter"}
-        </span>
       </div>
 
       {/* celebration */}

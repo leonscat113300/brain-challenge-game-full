@@ -1,15 +1,19 @@
 "use client";
 
-import React, { useCallback, useRef, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
 import type { LevelProps } from "@/lib/game/types";
 import { useShake, Scene, Pulse, sfx } from "./shared";
+import { num } from "@/lib/game/utils";
 
 /* ------------------------------------------------------------------ */
 /* Level 8 — Lights Off: shake the device (or tap the chunky button)   */
 /* to charge the pendant lamps until the dark room lights up.          */
+/* Hard mode: 12 shakes needed AND the charge leaks away (−1 every 2s) */
+/* — watch the energy meter above the button and keep shaking!         */
 /* ------------------------------------------------------------------ */
 
-const GOAL = 6;
+const GOAL = 12;
+const DECAY_MS = 2000;
 
 function StarSvg({ className, style }: { className?: string; style?: React.CSSProperties }) {
   return (
@@ -34,6 +38,8 @@ export default function Level8({ lang, solved, onSolved, onProgress, hintPulse }
   const swingTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   /* parallel shake counter (each shake event adds exactly 1) */
   const energyRef = useRef(0);
+  /* displayed energy, kept in sync with energyRef (shakes add, decay drains) */
+  const [energyShown, setEnergyShown] = useState(0);
 
   const flickerBulbs = useCallback(() => {
     bulbRefs.current.forEach((b) => {
@@ -70,6 +76,7 @@ export default function Level8({ lang, solved, onSolved, onProgress, hintPulse }
 
     /* report shake progress and light the room at full energy */
     energyRef.current += 1;
+    setEnergyShown(energyRef.current);
     const e = energyRef.current;
     onProgress(Math.min(1, e / GOAL));
     if (e >= GOAL) {
@@ -81,11 +88,25 @@ export default function Level8({ lang, solved, onSolved, onProgress, hintPulse }
     }
   }, [solved, lit, flickerBulbs, onProgress, onSolved]);
 
-  const { energy, nudge, requestPermission } = useShake(handleShake, true);
+  const { nudge, requestPermission } = useShake(handleShake, true);
 
   const enableMotion = () => {
     void requestPermission().then((ok) => setPermGranted(ok));
   };
+
+  /* the charge leaks away: −1 energy every ~2 seconds (clamped at 0),
+     paused once the room is lit / level solved */
+  useEffect(() => {
+    if (lit || solved) return;
+    const id = window.setInterval(() => {
+      if (energyRef.current > 0) {
+        energyRef.current -= 1;
+        setEnergyShown(energyRef.current);
+        onProgress(Math.min(1, energyRef.current / GOAL));
+      }
+    }, DECAY_MS);
+    return () => window.clearInterval(id);
+  }, [lit, solved, onProgress]);
 
   const lampX = ["27%", "63%"];
 
@@ -155,7 +176,7 @@ export default function Level8({ lang, solved, onSolved, onProgress, hintPulse }
               width: "60%",
               height: "52%",
               transform: `translateX(-50%) scale(${lit ? 1 : 0.3})`,
-              opacity: lit ? 1 : Math.min(0.22, energy * 0.035),
+              opacity: lit ? 1 : Math.min(0.22, energyShown * 0.035),
               transition: "opacity 0.8s ease, transform 0.8s ease",
               background: "radial-gradient(ellipse at center, rgba(255,209,84,0.55) 0%, rgba(255,209,84,0.16) 45%, rgba(255,209,84,0) 72%)",
             }}
@@ -201,6 +222,22 @@ export default function Level8({ lang, solved, onSolved, onProgress, hintPulse }
 
       {/* controls (outside the jolt wrapper, never covering the lamps) */}
       <div className="absolute inset-x-0 bottom-[3%] z-30 flex flex-col items-center gap-2 px-4">
+        {/* energy meter: shows charge out of GOAL; it drains over time */}
+        <div className="flex w-[216px] flex-col items-center gap-1" aria-hidden>
+          <div className="h-3.5 w-full overflow-hidden rounded-full border-[3px] border-[#3B2E5A] bg-[#241A3F]">
+            <div
+              className="h-full rounded-full"
+              style={{
+                width: `${Math.min(100, (energyShown / GOAL) * 100)}%`,
+                background: "linear-gradient(90deg,#E8A81C,#FFD154)",
+                transition: "width 0.3s ease",
+              }}
+            />
+          </div>
+          <span className="text-[11px] font-extrabold tracking-wide" style={{ color: "#D9C27E" }}>
+            {lang === "fa" ? `انرژی ${num(energyShown, lang)}/${num(GOAL, lang)}` : `Energy ${energyShown}/${GOAL}`}
+          </span>
+        </div>
         <button
           type="button"
           onClick={nudge}

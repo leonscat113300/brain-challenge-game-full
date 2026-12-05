@@ -70,24 +70,47 @@ function FeatherSvg({ color, vaneFill }: { color: FeatherColor; vaneFill: string
 
 function PeacockSvg({ dancing }: { dancing: boolean }) {
   return (
-    <svg viewBox="0 0 160 130" className="block h-full w-full" aria-hidden>
-      {/* body */}
-      <ellipse cx="80" cy="88" rx="44" ry="34" fill="#3E9BC0" stroke="#3B2E5A" strokeWidth="4.5" />
-      <ellipse cx="80" cy="96" rx="30" ry="22" fill="#5FB6D4" stroke="#3B2E5A" strokeWidth="3.4" />
-      {/* head */}
-      <circle cx="80" cy="38" r="20" fill="#5FB6D4" stroke="#3B2E5A" strokeWidth="4.5" />
-      <circle cx="44" cy="30" r="5" fill="#3B2E5A" />
-      <circle cx="86" cy="30" r="5" fill="#3B2E5A" />
-      <path d="M72 46 Q80 52 88 46" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
-      <path d="M74 20 Q72 10 66 8 M86 20 Q88 10 94 8" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
-      {/* beak */}
-      <path d="M76 52 L84 52 L80 62 Z" fill="#FFB84D" stroke="#3B2E5A" strokeWidth="3" strokeLinejoin="round" />
+    <svg viewBox="0 0 200 170" className="block h-full w-full" aria-hidden>
+      {/* fanned tail: five feathers with distinct eye-spots */}
+      {[-50, -25, 0, 25, 50].map((a) => (
+        <g key={a} transform={`rotate(${a} 100 126)`}>
+          <path d="M100 116 L100 70" stroke="#3B2E5A" strokeWidth="3.5" strokeLinecap="round" />
+          <ellipse cx="100" cy="48" rx="14" ry="24" fill="#1EC8CF" stroke="#3B2E5A" strokeWidth="3.4" />
+          <circle cx="100" cy="48" r="9.5" fill="#2FA898" stroke="#3B2E5A" strokeWidth="2.6" />
+          <circle cx="100" cy="48" r="5.5" fill="#FFD154" stroke="#3B2E5A" strokeWidth="2" />
+          <circle cx="100" cy="48" r="2.2" fill="#3B2E5A" />
+        </g>
+      ))}
       {/* feet */}
-      <path d="M64 118 L64 126 M96 118 L96 126" stroke="#3B2E5A" strokeWidth="5" strokeLinecap="round" />
+      <path
+        d="M88 132 L88 150 M88 150 L81 155 M88 150 L95 155 M112 132 L112 150 M112 150 L105 155 M112 150 L119 155"
+        fill="none"
+        stroke="#3B2E5A"
+        strokeWidth="4"
+        strokeLinecap="round"
+      />
+      {/* body */}
+      <ellipse cx="100" cy="106" rx="35" ry="29" fill="#3E9BC0" stroke="#3B2E5A" strokeWidth="4.5" />
+      <ellipse cx="100" cy="114" rx="23" ry="19" fill="#5FB6D4" stroke="#3B2E5A" strokeWidth="3.4" />
+      {/* neck + head */}
+      <path d="M100 84 L100 60" stroke="#3B2E5A" strokeWidth="13" strokeLinecap="round" />
+      <path d="M100 84 L100 60" stroke="#5FB6D4" strokeWidth="7.5" strokeLinecap="round" />
+      <circle cx="100" cy="48" r="15" fill="#5FB6D4" stroke="#3B2E5A" strokeWidth="4.5" />
+      {/* crest with rounded tips */}
+      <path d="M100 34 L100 20 M92 36 L84 24 M108 36 L116 24" fill="none" stroke="#3B2E5A" strokeWidth="2.8" strokeLinecap="round" />
+      <circle cx="100" cy="17" r="4" fill="#2FA898" stroke="#3B2E5A" strokeWidth="2.4" />
+      <circle cx="82" cy="21" r="4" fill="#2FA898" stroke="#3B2E5A" strokeWidth="2.4" />
+      <circle cx="118" cy="21" r="4" fill="#2FA898" stroke="#3B2E5A" strokeWidth="2.4" />
+      {/* face */}
+      <circle cx="94" cy="46" r="2.8" fill="#3B2E5A" />
+      <circle cx="106" cy="46" r="2.8" fill="#3B2E5A" />
+      <path d="M95 54 L107 54 L101 62 Z" fill="#FFB84D" stroke="#3B2E5A" strokeWidth="2.6" strokeLinejoin="round" />
+      <circle cx="89" cy="52" r="3" fill="#FFB3C1" opacity="0.8" />
+      <circle cx="113" cy="52" r="3" fill="#FFB3C1" opacity="0.8" />
       {dancing && (
         <>
-          <ellipse cx="30" cy="60" rx="14" ry="8" fill="#5FB6D4" stroke="#3B2E5A" strokeWidth="3.4" transform="rotate(-24 30 60)" />
-          <ellipse cx="130" cy="60" rx="14" ry="8" fill="#5FB6D4" stroke="#3B2E5A" strokeWidth="3.4" transform="rotate(24 130 60)" />
+          <ellipse cx="58" cy="84" rx="14" ry="8" fill="#5FB6D4" stroke="#3B2E5A" strokeWidth="3.4" transform="rotate(-24 58 84)" />
+          <ellipse cx="142" cy="84" rx="14" ry="8" fill="#5FB6D4" stroke="#3B2E5A" strokeWidth="3.4" transform="rotate(24 142 84)" />
         </>
       )}
     </svg>

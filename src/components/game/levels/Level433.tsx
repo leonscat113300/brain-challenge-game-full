@@ -302,7 +302,8 @@ export default function Level433({ lang, solved, onSolved, onMistake, onProgress
               minWidth: OBJ_MIN[i],
               aspectRatio: OBJ_AR[i],
               transform: `translate(calc(-50% + ${dragging ? drag.x : 0}px), calc(-50% + ${dragging ? drag.y : 0}px))`,
-              zIndex: dragging ? 40 : isPlaced ? 22 : 26,
+              /* vase (گلدان) paints in front: once both are home, the book sits behind it */
+              zIndex: dragging ? 40 : isPlaced ? (i === 0 ? 24 : 22) : 26,
               transition: dragging ? "none" : "left .45s cubic-bezier(.3,1.3,.5,1), top .45s cubic-bezier(.3,1.3,.5,1)",
             }}
           >

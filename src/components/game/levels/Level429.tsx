@@ -13,7 +13,7 @@ import { Scene, sfx } from "./shared";
 /* y≈150) — spots 1/3/4 hold cute flat cars (red/yellow/green) and the */
 /* 2nd spot is EMPTY (dashed outline + «جای خالی» sign). From the      */
 /* empty spot a curving DOUBLE dashed track runs to the exit GATE at   */
-/* bottom-right (800,400). A white evidence board (718,101) labelled   */
+/* bottom-right (800,400). A white evidence board (718,75) labelled    */
 /* «طرح رد لاستیک» shows the track's tread: ZIGZAG chevrons. BOTTOM:   */
 /* 3 candidate cars (250/450/650, y≈370) each with a white tread plate */
 /* under it: car1 = vertical bars, car2 = ZIGZAG (matches!),           */
@@ -23,7 +23,7 @@ import { Scene, sfx } from "./shared";
 /* Empty spot / board taps → sfx.tick only. onProgress: 0.4 on first   */
 /* car tap, 1 on solve. hintPulse: board+track pulse first, then car2. */
 /* KEY SVG COORDS: spots y106..192; track curves 300,196 → 800,398;    */
-/* board (600..836, 58..144); gate (760..856, 296..398); cars bottom.  */
+/* board (600..836, 32..118); gate (760..856, 296..398); cars bottom.  */
 /* DIFFERS from L422 (timeline bands): here a zoomed pattern board is  */
 /* compared against small plates under each candidate.                 */
 /* ------------------------------------------------------------------ */
@@ -197,12 +197,12 @@ export default function Level429({ lang, solved, onSolved, onMistake, onProgress
           <rect x="760" y="332" width="96" height="14" rx="7" fill="#8D6E63" stroke="#6D4C41" strokeWidth="3" />
           <rect x="764" y="346" width="12" height="52" rx="4" fill="#A98274" stroke="#6D4C41" strokeWidth="2.5" />
           <rect x="840" y="346" width="12" height="52" rx="4" fill="#A98274" stroke="#6D4C41" strokeWidth="2.5" />
-          {/* evidence board with the track tread */}
-          <rect x="600" y="58" width="236" height="86" rx="12" fill="#FFFDF5" stroke="#B8AE9E" strokeWidth="4" style={hlTrack ? { animation: `l429-hint 1.1s ease-in-out ${hintPulse}` } : undefined} />
-          <text x="718" y="82" textAnchor="middle" fill="#4E5B50" fontSize="13" fontWeight={900}>
+          {/* evidence board with the track tread (raised higher for clarity) */}
+          <rect x="600" y="32" width="236" height="86" rx="12" fill="#FFFDF5" stroke="#B8AE9E" strokeWidth="4" style={hlTrack ? { animation: `l429-hint 1.1s ease-in-out ${hintPulse}` } : undefined} />
+          <text x="718" y="56" textAnchor="middle" fill="#4E5B50" fontSize="13" fontWeight={900}>
             {fa ? "طرح رد لاستیک" : "track tread"}
           </text>
-          <path d="M 622 112 L 640 92 L 658 112 L 676 92 L 694 112 L 712 92 L 730 112 L 748 92 L 766 112 L 784 92 L 802 112" fill="none" stroke="#4E5B50" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M 622 86 L 640 66 L 658 86 L 676 66 L 694 86 L 712 66 L 730 86 L 748 66 L 766 86 L 784 66 L 802 86" fill="none" stroke="#4E5B50" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
           {/* little hedge decor */}
           <ellipse cx="80" cy="300" rx="52" ry="26" fill="#A5C6A0" />
           <ellipse cx="112" cy="292" rx="34" ry="20" fill="#8FBF8C" />
@@ -228,7 +228,7 @@ export default function Level429({ lang, solved, onSolved, onMistake, onProgress
         onClick={tapSpot}
         disabled={solved || done}
         className="absolute border-none bg-transparent p-0"
-        style={{ left: `${pctX(718)}%`, top: `${pctY(101)}%`, width: "25%", height: "19%", transform: "translate(-50%, -50%)", zIndex: 12, cursor: solved || done ? "default" : "pointer" }}
+        style={{ left: `${pctX(718)}%`, top: `${pctY(75)}%`, width: "25%", height: "19%", transform: "translate(-50%, -50%)", zIndex: 12, cursor: solved || done ? "default" : "pointer" }}
       >
         <span className="sr-only">{fa ? "طرح رد لاستیک" : "track tread"}</span>
       </button>

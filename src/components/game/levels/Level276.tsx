@@ -125,9 +125,34 @@ export default function Level276({ lang, solved, onSolved, onMistake, onProgress
           {[46, 64, 82, 100].map((y) => (
             <line key={y} x1="34" y1={y} x2="96" y2={y} stroke="#546E7A" strokeWidth="4" />
           ))}
-          {inBin.peel && <path d="M46 74 q10 -8 18 0 q8 8 18 0" stroke="#C0CA33" strokeWidth="5" fill="none" strokeLinecap="round" />}
-          {inBin.can && <rect x="52" y="92" width="16" height="24" rx="4" fill="#EC9BB4" stroke="#37474F" strokeWidth="3" />}
-          {inBin.paper && <circle cx="70" cy="136" r="10" fill="#FFF7E8" stroke="#37474F" strokeWidth="3" />}
+          {/* small leaf already resting inside the full bin */}
+          <path d="M64 152 Q70 142 84 146 Q82 156 68 156 Q65 155 64 152 Z" fill="#9CCC65" stroke="#33691E" strokeWidth="2.5" strokeLinejoin="round" />
+          <path d="M68 151 Q76 147 81 148" stroke="#33691E" strokeWidth="2" fill="none" strokeLinecap="round" />
+          {/* three big leaves (complete, unclipped, distinct shapes + veins) appear as litter is dropped in */}
+          {inBin.peel && (
+            <g>
+              <path d="M32 80 Q40 56 66 60 Q68 82 44 88 Q36 88 32 80 Z" fill="#8BC34A" stroke="#33691E" strokeWidth="3" strokeLinejoin="round" />
+              <path d="M38 78 Q52 68 62 62" stroke="#33691E" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+              <path d="M46 72 L47 78" stroke="#33691E" strokeWidth="2" fill="none" strokeLinecap="round" />
+              <path d="M54 66 L55 72" stroke="#33691E" strokeWidth="2" fill="none" strokeLinecap="round" />
+            </g>
+          )}
+          {inBin.can && (
+            <g>
+              <path d="M56 102 Q56 84 76 84 Q94 86 90 104 Q74 112 56 102 Z" fill="#7CB342" stroke="#33691E" strokeWidth="3" strokeLinejoin="round" />
+              <path d="M62 98 Q78 90 86 90" stroke="#33691E" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+              <path d="M72 91 L73 99" stroke="#33691E" strokeWidth="2" fill="none" strokeLinecap="round" />
+              <path d="M80 92 L80 100" stroke="#33691E" strokeWidth="2" fill="none" strokeLinecap="round" />
+            </g>
+          )}
+          {inBin.paper && (
+            <g>
+              <path d="M34 134 Q44 110 64 118 Q60 140 42 142 Q36 141 34 134 Z" fill="#AED581" stroke="#33691E" strokeWidth="3" strokeLinejoin="round" />
+              <path d="M40 130 Q52 120 60 121" stroke="#33691E" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+              <path d="M48 122 L49 129" stroke="#33691E" strokeWidth="2" fill="none" strokeLinecap="round" />
+              <path d="M55 122 L54 130" stroke="#33691E" strokeWidth="2" fill="none" strokeLinecap="round" />
+            </g>
+          )}
         </svg>
         {/* lid tap zone */}
         <button

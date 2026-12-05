@@ -278,9 +278,9 @@ export default function Level90({ lang, solved, onSolved, onMistake, onProgress,
       {/* caught badge */}
       {revealed && (
         <div className="absolute left-[8%] top-[10%] w-[20%]" style={{ animation: "star-pop 0.7s 0.4s ease both" }} aria-hidden>
-          <svg viewBox="0 0 100 60">
-            <rect x="4" y="6" width="92" height="46" rx="12" fill="#FFD154" stroke="#3B2E5A" strokeWidth="4" />
-            <text x="50" y="38" textAnchor="middle" fontSize="20" fontWeight="900" fill="#33205E">
+          <svg viewBox="0 0 150 64" className="h-auto w-full">
+            <rect x="4" y="8" width="142" height="48" rx="14" fill="#FFD154" stroke="#3B2E5A" strokeWidth="4" />
+            <text x="75" y="39" textAnchor="middle" fontSize={lang === "fa" ? 19 : 20} fontWeight="900" fill="#33205E" style={{ direction: lang === "fa" ? "rtl" : "ltr" }}>
               {lang === "fa" ? "گیرش انداخت!" : "GOTCHA!"}
             </text>
           </svg>

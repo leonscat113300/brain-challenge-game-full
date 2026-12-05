@@ -24,7 +24,7 @@ import { Scene, sfx } from "./shared";
 /* head-shake wobble.                                                  */
 /* hintPulse: the wet-hands suspect pulses.                            */
 /* KEY COORDS: door (70,70,180,268); handle (196,198,46,15); suspects  */
-/* centered at x 500/655/810, feet on the floor line y≈400.            */
+/* centered at x 450/605/760, feet on the floor line y≈400.            */
 /* DIFFERS from the other observe-and-pick levels: the evidence is a   */
 /* physical trace (drops) that must be matched to a body state (hands),*/
 /* with a red-herring gloved suspect to keep it from being trivial.    */
@@ -34,7 +34,7 @@ const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
 const CONFETTI_COLORS = ["#7EC3E8", "#FFD154", "#F48FB1", "#7CB56B"];
 const DROP_D = "M 5 0 C 6.6 3 10 5.6 10 9 A 5 5 0 1 1 0 9 C 0 5.6 3.4 3 5 0 Z";
-const SUSPECT_X = [500, 655, 810];
+const SUSPECT_X = [450, 605, 760];
 
 function SuspectArt({ i }: { i: number }) {
   const skin = "#F6D7B8";

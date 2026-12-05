@@ -6,9 +6,9 @@ import { Scene, sfx } from "./shared";
 
 /* ------------------------------------------------------------------ */
 /* Level 492 — The Spiral Tunnel («تونل مارپیچ»). Deep space hides an   */
-/* Archimedean spiral tunnel around (450,225): 2.4 turns, outer radius */
+/* Archimedean spiral tunnel around (450,225): 2.8 turns, outer radius */
 /* 175 shrinking to a 30px exit at the center, drawn as two parallel   */
-/* wall strokes (#6C5A9E, w9) with a corridor half-width of ~34px. The */
+/* wall strokes (#6C5A9E, w9) with a corridor half-width of ~28px. The */
 /* entry mouth sits on the right side at (625,225) marked with dots    */
 /* and chevrons.                                                       */
 /* Mechanic: Spiral-Tunnel Steer Drag (special).                       */
@@ -17,7 +17,7 @@ import { Scene, sfx } from "./shared";
 /* drag it — its center follows the pointer through the overlay rect   */
 /* (client coords → 900x460). Each move computes (shipR, shipθ) around */
 /* the center and compares against every spiral branch r(θ±2πk):       */
-/* min |shipR − r(θc)| ≤ 36 → inside corridor, lastSafe is updated;    */
+/* min |shipR − r(θc)| ≤ 30 → inside corridor, lastSafe is updated;    */
 /* otherwise → wall hit: sfx.fail + throttled mistake + ship springs   */
 /* back to the last safe spot. Releasing mid-corridor just parks the   */
 /* ship (re-grabbable). Reaching shipR ≤ 34 → walls fade, the rocket   */
@@ -30,12 +30,12 @@ const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#CE93D8", "#7CB56B", "#90CAF9"];
 const TAU = Math.PI * 2;
-const TURNS = 2.4;
+const TURNS = 2.8;
 const THETA_MAX = TURNS * TAU;
 const R_OUT = 175;
 const R_IN = 30;
 const CENTER = { x: 450, y: 225 };
-const CORRIDOR_HALF = 36;
+const CORRIDOR_HALF = 30;
 const START: [number, number] = [CENTER.x + R_OUT, CENTER.y];
 const EXIT: [number, number] = [1020, -70];
 

@@ -7,10 +7,10 @@ import { Scene, sfx } from "./shared";
 /* ------------------------------------------------------------------ */
 /* Level 512 — The Two Guards («دو نگهبان»). World 53 «تالار منطق»     */
 /* (wine #6D1A36, soft #F4E6EB). Mountain fork (#EFE7D6): two paths    */
-/* diverge from center bottom to a LEFT arch (180,200) and a RIGHT     */
-/* arch (720,200) (rounded gateway svgs with perspective trapezoid     */
+/* diverge from center bottom to a LEFT arch (160,200) and a RIGHT     */
+/* arch (740,200) (rounded gateway svgs with perspective trapezoid     */
 /* paths); two cute flat knight guards — left (300,290) truth-teller,  */
-/* right (600,290) liar (w 14%, viewBox 140x170); a speech panel       */
+/* right (600,290) liar (w 16%, viewBox 140x170); a speech panel       */
 /* top-center shows question buttons + answer bubble; a signpost       */
 /* stands between the paths; a small hero starts at (450,392).         */
 /* FIXED TRUTH MODEL (deterministic): safe path = RIGHT.               */
@@ -43,8 +43,8 @@ const GUARDS = [
   { x: 300, y: 290, color: "#4E8D7C", dark: "#2F5F53" },
   { x: 600, y: 290, color: "#B0475F", dark: "#7E2E42" },
 ];
-const ARCH_L = { x: 180, y: 200 };
-const ARCH_R = { x: 720, y: 200 };
+const ARCH_L = { x: 160, y: 200 };
+const ARCH_R = { x: 740, y: 200 };
 const START = { x: 450, y: 392 };
 const FLOWERS = [
   [513, 392],
@@ -72,11 +72,11 @@ function GuardArt({ color, dark }: { color: string; dark: string }) {
       <path d="M 70 20 Q 60 2 44 10 Q 56 16 58 30 Z" fill="#FFD154" stroke="#4A3A2C" strokeWidth="3" />
       {/* helmet */}
       <path d="M 34 62 Q 34 22 70 22 Q 106 22 106 62 L 106 74 L 34 74 Z" fill={color} stroke="#3A2430" strokeWidth="4.5" />
-      {/* face opening */}
-      <rect x="42" y="58" width="56" height="40" rx="14" fill="#F6D7BC" stroke="#3A2430" strokeWidth="4" />
-      <circle cx="58" cy="74" r="4" fill="#3A2430" />
-      <circle cx="82" cy="74" r="4" fill="#3A2430" />
-      <path d="M 62 86 Q 70 91 78 86" stroke="#3A2430" strokeWidth="3" fill="none" strokeLinecap="round" />
+      {/* face opening (enlarged so expressions read clearly) */}
+      <rect x="38" y="52" width="64" height="48" rx="16" fill="#F6D7BC" stroke="#3A2430" strokeWidth="4" />
+      <circle cx="57" cy="72" r="4.5" fill="#3A2430" />
+      <circle cx="83" cy="72" r="4.5" fill="#3A2430" />
+      <path d="M 60 88 Q 70 94 80 88" stroke="#3A2430" strokeWidth="3" fill="none" strokeLinecap="round" />
       {/* body */}
       <path d="M 40 100 Q 70 88 100 100 L 104 152 Q 70 162 36 152 Z" fill={color} stroke="#3A2430" strokeWidth="4.5" />
       <rect x="44" y="128" width="52" height="9" rx="4.5" fill={dark} />
@@ -387,7 +387,7 @@ export default function Level512({ lang, solved, onSolved, onMistake, onProgress
 
       {/* monster popping from behind the left arch */}
       {monster && (
-        <div className="absolute" style={{ left: `${pctX(180)}%`, top: `${pctY(148)}%`, width: "14%", minWidth: 100, aspectRatio: "140 / 120", transform: "translate(-50%, -50%)", zIndex: 24, animation: "l512-pop .45s ease both" }} aria-hidden>
+        <div className="absolute" style={{ left: `${pctX(160)}%`, top: `${pctY(148)}%`, width: "14%", minWidth: 100, aspectRatio: "140 / 120", transform: "translate(-50%, -50%)", zIndex: 24, animation: "l512-pop .45s ease both" }} aria-hidden>
           <MonsterArt />
         </div>
       )}
@@ -403,8 +403,8 @@ export default function Level512({ lang, solved, onSolved, onMistake, onProgress
           style={{
             left: `${pctX(g.x)}%`,
             top: `${pctY(g.y)}%`,
-            width: "14%",
-            minWidth: 104,
+            width: "16%",
+            minWidth: 112,
             aspectRatio: "140 / 170",
             transform: "translate(-50%, -50%)",
             zIndex: 20,
@@ -445,7 +445,7 @@ export default function Level512({ lang, solved, onSolved, onMistake, onProgress
             role="dialog"
             aria-label={fa ? (panelGuard === 0 ? "گفت‌وگو با نگهبان چپ" : "گفت‌وگو با نگهبان راست") : panelGuard === 0 ? "talk to the left guard" : "talk to the right guard"}
             className="absolute"
-            style={{ left: "50%", top: `${pctY(26)}%`, width: "54%", minWidth: 300, transform: "translateX(-50%)", zIndex: 32, background: "#FFFDF6", border: "4px solid #6D1A36", borderRadius: 22, padding: "10px 14px", boxShadow: "0 6px 0 rgba(74,21,38,.3)", animation: "pop-in .3s ease both" }}
+            style={{ left: "50%", top: "50%", width: "54%", minWidth: 300, transform: "translate(-50%, -50%)", zIndex: 32, background: "#FFFDF6", border: "4px solid #6D1A36", borderRadius: 22, padding: "10px 14px", boxShadow: "0 6px 0 rgba(74,21,38,.3)", animation: "pop-in .3s ease both" }}
           >
             <div className="mb-1.5 flex items-center gap-2">
               <div className="h-9 w-9 shrink-0 overflow-hidden rounded-full" style={{ border: "3px solid #6D1A36", background: "#F4E6EB" }} aria-hidden>

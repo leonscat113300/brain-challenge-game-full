@@ -91,10 +91,15 @@ export default function Level255({ lang, solved, onSolved, onMistake, onProgress
           style={{ left: "36%", top: "13%", width: "16%", transform: `translate(${drag.x}px, ${drag.y}px) ${drag.dragging ? "rotate(-6deg)" : ""}`, touchAction: "none", filter: highlightBalloon ? "drop-shadow(0 0 12px #FFD154)" : undefined }}
         >
           <svg viewBox="0 0 80 130" className="block w-full">
-            <ellipse cx="40" cy="34" rx="30" ry="36" fill="#EF5350" stroke="#3B2E5A" strokeWidth="4.5" />
-            <ellipse cx="30" cy="22" rx="9" ry="12" fill="#FF8A80" opacity="0.8" />
-            <path d="M36 70 l4 8 l-8 0 Z" fill="#C62828" stroke="#3B2E5A" strokeWidth="3" />
-            <path d="M40 78 q-8 14 0 26 q8 12 0 22" fill="none" stroke="#3B2E5A" strokeWidth="3.5" strokeLinecap="round" />
+            {/* teardrop balloon body */}
+            <path d="M40 1 C56 1 69 14 69 31 C69 51 55 63 45 69 L35 69 C25 63 11 51 11 31 C11 14 24 1 40 1 Z" fill="#EF5350" stroke="#3B2E5A" strokeWidth="4.5" strokeLinejoin="round" />
+            {/* glossy highlights */}
+            <ellipse cx="28" cy="19" rx="8" ry="12" fill="#FF8A80" opacity="0.85" transform="rotate(-18 28 19)" />
+            <circle cx="52" cy="15" r="3.4" fill="#FFFFFF" opacity="0.55" />
+            {/* knot */}
+            <path d="M33 69 h14 l-7 9 Z" fill="#C62828" stroke="#3B2E5A" strokeWidth="3" strokeLinejoin="round" />
+            {/* wavy string */}
+            <path d="M40 78 C35 88 46 94 40 104 C34 113 45 118 40 126" fill="none" stroke="#3B2E5A" strokeWidth="3.5" strokeLinecap="round" />
           </svg>
         </div>
       )}
@@ -103,9 +108,11 @@ export default function Level255({ lang, solved, onSolved, onMistake, onProgress
       {seated && (
         <div className="pointer-events-none absolute" style={{ left: "56%", top: "44%", width: "16%" }} aria-hidden>
           <svg viewBox="0 0 80 130" className="block w-full" style={{ animation: "bob 1.6s ease-in-out infinite" }}>
-            <ellipse cx="40" cy="34" rx="30" ry="36" fill="#EF5350" stroke="#3B2E5A" strokeWidth="4.5" />
-            <ellipse cx="30" cy="22" rx="9" ry="12" fill="#FF8A80" opacity="0.8" />
-            <path d="M40 78 q-8 14 0 26" fill="none" stroke="#3B2E5A" strokeWidth="3.5" strokeLinecap="round" />
+            <path d="M40 1 C56 1 69 14 69 31 C69 51 55 63 45 69 L35 69 C25 63 11 51 11 31 C11 14 24 1 40 1 Z" fill="#EF5350" stroke="#3B2E5A" strokeWidth="4.5" strokeLinejoin="round" />
+            <ellipse cx="28" cy="19" rx="8" ry="12" fill="#FF8A80" opacity="0.85" transform="rotate(-18 28 19)" />
+            <circle cx="52" cy="15" r="3.4" fill="#FFFFFF" opacity="0.55" />
+            <path d="M33 69 h14 l-7 9 Z" fill="#C62828" stroke="#3B2E5A" strokeWidth="3" strokeLinejoin="round" />
+            <path d="M40 78 C36 88 44 94 40 102" fill="none" stroke="#3B2E5A" strokeWidth="3.5" strokeLinecap="round" />
           </svg>
         </div>
       )}
@@ -117,15 +124,30 @@ export default function Level255({ lang, solved, onSolved, onMistake, onProgress
           <g>
             <path d="M22 62 q-10 -18 -4 -30" stroke="#FFCC80" strokeWidth="8" strokeLinecap="round" fill="none" />
             <path d="M68 62 q10 -18 4 -30" stroke="#FFCC80" strokeWidth="8" strokeLinecap="round" fill="none" />
+            {/* shirt sleeves at the shoulders */}
+            <circle cx="23" cy="61" r="6.5" fill="#4DB6AC" stroke="#3B2E5A" strokeWidth="2.6" />
+            <circle cx="67" cy="61" r="6.5" fill="#4DB6AC" stroke="#3B2E5A" strokeWidth="2.6" />
             <circle cx="17" cy="28" r="8" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="3" />
             <circle cx="73" cy="28" r="8" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="3" />
           </g>
+          {/* neck + head with hair */}
+          <rect x="41" y="76" width="8" height="8" rx="3" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="2.4" />
           <circle cx="45" cy="66" r="16" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="4" />
+          <path d="M29 62 Q30 47 45 47 Q60 47 61 62 Q56 52 45 52 Q34 52 29 62 Z" fill="#8D5A2B" stroke="#3B2E5A" strokeWidth="2.6" strokeLinejoin="round" />
+          <circle cx="36" cy="70" r="3" fill="#FF9FB2" opacity="0.7" />
+          <circle cx="54" cy="70" r="3" fill="#FF9FB2" opacity="0.7" />
           <circle cx="39" cy="63" r="2.4" fill="#3B2E5A" />
           <circle cx="51" cy="63" r="2.4" fill="#3B2E5A" />
+          <path d="M35.5 58.5 q3.5 -2.5 7 -0.5 M47.5 58 q3.5 -2 7 0.5" stroke="#3B2E5A" strokeWidth="2" fill="none" strokeLinecap="round" />
           <path d={seated || done ? "M38 72 q7 7 14 0" : "M39 73 q6 3 12 0"} stroke="#3B2E5A" strokeWidth="3" fill="none" strokeLinecap="round" />
+          {/* shirt with collar + hem */}
           <rect x="32" y="82" width="26" height="34" rx="10" fill="#4DB6AC" stroke="#3B2E5A" strokeWidth="3.5" />
+          <path d="M41 82 L45 88 L49 82" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="2.2" strokeLinejoin="round" />
+          <path d="M33 106 h24" stroke="#3B2E5A" strokeWidth="2" opacity="0.5" />
+          {/* legs + shoes */}
           <path d="M38 116 l-4 10 M52 116 l4 10" stroke="#3B2E5A" strokeWidth="5" strokeLinecap="round" />
+          <ellipse cx="33.5" cy="127.5" rx="5" ry="2.6" fill="#3B2E5A" />
+          <ellipse cx="56.5" cy="127.5" rx="5" ry="2.6" fill="#3B2E5A" />
         </svg>
         {/* hands drop zone */}
         <div ref={handsRef} className="absolute" style={{ left: "-30%", top: "-32%", width: "160%", height: "55%" }} aria-hidden />

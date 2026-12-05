@@ -12,7 +12,7 @@ import { Scene, sfx } from "./shared";
 /* slate wall #3E4F59, wood floor, wall LAMP at (90,120) with a big    */
 /* semi-transparent warm light cone shining to the RIGHT (polygon      */
 /* 110,110 → 850,42 → 850,240 → 110,150) and a muted plaque under it   */
-/* (90,197): «نور از چپ»/"Light from left". Three wood-framed PHOTOS   */
+/* (90,197): «نور»/"Light". Three wood-framed PHOTOS                    */
 /* (centers x 205/450/695, y≈252, ≈24% wide / min 104px, hanging       */
 /* strings from nails at y≈146): each shows a table + vase; photo1     */
 /* RIGHT (correct), photo2 (middle) shadow falls LEFT (FORGED),        */
@@ -194,7 +194,7 @@ export default function Level417({ lang, solved, onSolved, onMistake, onProgress
         aria-hidden
       >
         <p className="text-center text-[10px] font-black leading-tight text-[#8A7A5C]" dir={fa ? "rtl" : "ltr"}>
-          {fa ? "نور از چپ" : "Light from left"}
+          {fa ? "نور" : "Light"}
         </p>
       </div>
 

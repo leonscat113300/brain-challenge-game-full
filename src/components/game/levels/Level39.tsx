@@ -111,8 +111,10 @@ export default function Level39({ lang, solved, onSolved, onMistake, onProgress,
       (d: DragState, api) => {
         api.reset();
         if (solved || done || wrapped) return;
-        /* a plain tap unfolds the blanket — it must be open before it can warm anyone */
-        if (!d.everMoved) {
+        /* a plain tap (or a tiny jittery release — common on touch) unfolds the
+           blanket — it must be open before it can warm anyone */
+        const isTap = !d.everMoved || (Math.abs(d.x) <= 25 && Math.abs(d.y) <= 25);
+        if (isTap) {
           if (!unfolded) {
             setUnfolded(true);
             sfx.pop();
@@ -120,7 +122,6 @@ export default function Level39({ lang, solved, onSolved, onMistake, onProgress,
           }
           return;
         }
-        if (Math.abs(d.x) <= 25 && Math.abs(d.y) <= 25) return;
         if (overElement(blanketRef, penguinRef, 12)) {
           if (!unfolded) {
             onMistake({ fa: "اول پتو رو باز کن!", en: "Unfold the blanket first!" });

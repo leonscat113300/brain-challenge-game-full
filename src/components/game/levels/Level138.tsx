@@ -26,7 +26,7 @@ function FishShadowSvg() {
   return (
     <svg viewBox="0 0 70 34" className="block h-full w-full" aria-hidden>
       <ellipse cx="30" cy="17" rx="24" ry="11" fill="#2E2547" opacity="0.75" />
-      <path d="M52 17 L68 6 L64 17 L68 28 Z" fill="#2E2547" opacity="0.75" />
+      <path d="M52 17 L68 6 L64 17 L68 28 Z" fill="#2E2547" opacity="0.75" className="l138-fish-tail" />
     </svg>
   );
 }
@@ -167,6 +167,19 @@ export default function Level138({ lang, solved, onSolved, onMistake, onProgress
 
   return (
     <Scene bg="linear-gradient(180deg,#DCF7F8 0%,#E9F6DB 100%)">
+      {/* level-scoped keyframes: the fish's wagging tail (the gentle bob reuses the global `bob`) */}
+      <style>{`
+        @keyframes l138-fish-wag {
+          0% { transform: rotate(0deg); }
+          100% { transform: rotate(14deg); }
+        }
+        .l138-fish-tail {
+          transform-box: fill-box;
+          transform-origin: 0% 50%;
+          animation: l138-fish-wag 0.5s ease-in-out infinite alternate;
+        }
+      `}</style>
+
       {/* aurora deco */}
       <svg viewBox="0 0 400 80" className="absolute left-0 top-0 w-full opacity-60" aria-hidden>
         <path d="M0 40 Q80 10 160 40 T400 30" fill="none" stroke="#BFE7F5" strokeWidth="14" strokeLinecap="round" opacity="0.6" />
@@ -175,7 +188,7 @@ export default function Level138({ lang, solved, onSolved, onMistake, onProgress
 
       {/* water under the ice */}
       <div className="absolute inset-x-0" style={{ top: "34%", bottom: "22%", background: "linear-gradient(180deg,#1EC8CF 0%,#2FA898 100%)", borderRadius: 18 }}>
-        {/* the moving fish shadow */}
+        {/* the moving fish shadow (gentle bob + wagging tail) */}
         <div
           className="absolute w-[16%]"
           style={{
@@ -187,7 +200,9 @@ export default function Level138({ lang, solved, onSolved, onMistake, onProgress
           }}
           aria-hidden
         >
-          <FishShadowSvg />
+          <div className="h-full w-full" style={{ animation: "bob 1.6s ease-in-out infinite" }}>
+            <FishShadowSvg />
+          </div>
         </div>
       </div>
 

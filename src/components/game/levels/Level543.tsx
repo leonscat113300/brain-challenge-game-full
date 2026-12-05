@@ -157,8 +157,8 @@ export default function Level543({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* question chip */}
-      <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(52)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
+      {/* question chip — raised above the sun and nudged left */}
+      <div className="pointer-events-none absolute" style={{ left: 0, right: "56px", top: `${pctY(18)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
         <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #C9A227", color: "#6d5c00" }} dir={fa ? "rtl" : "ltr"}>
           {fa ? "قطار برقی رو به شمال می‌رود؛ دودش به کدام سمت می‌رود؟" : "The electric train heads north — where does its smoke go?"}
         </span>

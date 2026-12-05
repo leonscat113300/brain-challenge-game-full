@@ -176,7 +176,7 @@ export default function Level33({ lang, solved, onSolved, onMistake, onProgress,
           <motion.div className="h-full w-full" style={{ x: bx }}>
             <motion.div
               className="h-full w-full"
-              animate={scored ? { y: 38, scale: 0.78, opacity: 0.9 } : { y: 0, scale: 1, opacity: 1 }}
+              animate={scored ? { x: 26, scale: 0.72, opacity: 0.9 } : { x: 0, scale: 1, opacity: 1 }}
               transition={{ duration: 0.5, ease: "easeIn" }}
             >
               <div ref={spinRef} className="h-full w-full">
@@ -185,10 +185,17 @@ export default function Level33({ lang, solved, onSolved, onMistake, onProgress,
             </motion.div>
           </motion.div>
         </div>
-        {/* wicker basket with open mouth */}
-        <div ref={basketRef} className="absolute bottom-[8px] right-0 z-10 w-[17%] min-w-[82px]">
-          <Pulse active={hintPulse > 0 && !done}>
-            <BasketSvg className="h-auto w-full" />
+        {/* wicker basket lying on its side: rotated -90deg so its open mouth
+            faces LEFT, toward the incoming ball — the ball drops straight in.
+            Fixed 84x96 box keeps the mouth vertically aligned with the ball. */}
+        <div ref={basketRef} className="absolute right-0 z-10" style={{ width: 84, height: 96, bottom: -9 }}>
+          <Pulse active={hintPulse > 0 && !done} className="h-full w-full">
+            <div className="relative h-full w-full">
+              <BasketSvg
+                className="absolute left-1/2 top-1/2 h-[84px] w-[96px] max-w-none"
+                style={{ transform: "translate(-50%, -50%) rotate(-90deg)" }}
+              />
+            </div>
           </Pulse>
         </div>
       </div>

@@ -16,7 +16,7 @@ import { Scene, sfx } from "./shared";
 /*   lock3 [tall, tall, short]                                         */
 /* The found golden KEY (130,342, tag «کلید پیدا شده») has teeth       */
 /* [tall, short, tall]. Tap the key → it lifts with a golden glow and  */
-/* a zoom panel appears top-center showing the key's pattern BIG       */
+/* a zoom panel appears at screen center showing the key's pattern BIG  */
 /* («طرح دندانه‌ها»/"teeth pattern") → onProgress(.4). Tap the key      */
 /* again → deselect. With the key selected, tapping a padlock flies    */
 /* the key to that lock (rect-measured tween), it turns 90° (sfx.tick):*/
@@ -27,7 +27,7 @@ import { Scene, sfx } from "./shared";
 /* hintPulse: the key pulses until first selected, then the middle     */
 /* (correct) lock pulses.                                              */
 /* KEY SVG COORDS: locks (280,300)(450,300)(620,300) 12% wide (100x118 */
-/* art); key (130,342) 12% wide (120x70 art); zoom panel (450,104) 34% */
+/* art); key (130,342) 12% wide (120x70 art); zoom panel (450,230) 34% */
 /* wide; table top y 330..354.                                         */
 /* DIFFERS from L415 (single key→door): a three-way visual pattern     */
 /* comparison with select→inspect→try flow and per-lock feedback.      */
@@ -47,7 +47,7 @@ const LOCK_PATTERNS: number[][] = [
   [16, 16, 8],
 ];
 const KEY_POS = { x: 130, y: 342 };
-const PANEL_POS = { x: 450, y: 104 };
+const PANEL_POS = { x: 450, y: 230 };
 const WIN_SPARKS = [
   { x: 402, y: 248, d: 0 },
   { x: 500, y: 252, d: 0.12 },

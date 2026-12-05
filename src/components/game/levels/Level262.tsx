@@ -77,12 +77,12 @@ export default function Level262({ lang, solved, onSolved, onMistake, onProgress
           <line x1="210" y1="14" x2="210" y2="246" stroke="#E0DCD4" strokeWidth="8" />
           <line x1="310" y1="14" x2="310" y2="246" stroke="#E0DCD4" strokeWidth="8" />
 
-          {/* route A (red): main square → top → entrance 1; blocked */}
-          <path d="M40 216 q-10 -80 70 -146 q60 -46 120 0 q30 24 84 24" fill="none" stroke="#EF5350" strokeWidth="9" strokeLinecap="round" />
+          {/* route A (red): main square → over the top → entrance 1; blocked */}
+          <path d="M40 216 Q26 122 92 92 Q140 66 186 66" fill="none" stroke="#EF5350" strokeWidth="9" strokeLinecap="round" />
           {/* route B (green): main square → zigzag → entrance 2; clean */}
-          <path d="M40 216 q90 40 150 -10 q54 -44 160 -44 q30 0 56 24" fill="none" stroke="#66BB6A" strokeWidth="9" strokeLinecap="round" />
+          <path d="M40 216 Q120 252 158 204 Q196 158 186 132" fill="none" stroke="#66BB6A" strokeWidth="9" strokeLinecap="round" />
           {/* route C (orange): main square → bottom → entrance 3; blocked */}
-          <path d="M40 216 q40 34 100 26 q80 -12 130 6 q50 18 96 -6" fill="none" stroke="#F2A33C" strokeWidth="9" strokeLinecap="round" />
+          <path d="M40 216 Q70 250 118 238 Q168 226 186 194" fill="none" stroke="#F2A33C" strokeWidth="9" strokeLinecap="round" />
 
           {/* main square marker */}
           <circle cx="40" cy="216" r="14" fill="#37474F" stroke="#263238" strokeWidth="4" />
@@ -93,28 +93,28 @@ export default function Level262({ lang, solved, onSolved, onMistake, onProgress
 
           {/* no-entry crosses */}
           <g>
-            <g transform="translate(292 92)">
+            <g transform="translate(140 72)">
               <circle cx="0" cy="0" r="16" fill="#FFF" stroke="#D32F2F" strokeWidth="4" />
               <line x1="-9" y1="-9" x2="9" y2="9" stroke="#D32F2F" strokeWidth="4.5" strokeLinecap="round" />
               <line x1="9" y1="-9" x2="-9" y2="9" stroke="#D32F2F" strokeWidth="4.5" strokeLinecap="round" />
             </g>
-            <text x="292" y="128" textAnchor="middle" fontSize="10.5" fontWeight="900" fill="#D32F2F">
+            <text x="140" y="106" textAnchor="middle" fontSize="10.5" fontWeight="900" fill="#D32F2F">
               {fa ? "توقف ممنوع" : "no entry"}
             </text>
-            <g transform="translate(232 236)">
+            <g transform="translate(160 221)">
               <circle cx="0" cy="0" r="16" fill="#FFF" stroke="#D32F2F" strokeWidth="4" />
               <line x1="-9" y1="-9" x2="9" y2="9" stroke="#D32F2F" strokeWidth="4.5" strokeLinecap="round" />
               <line x1="9" y1="-9" x2="-9" y2="9" stroke="#D32F2F" strokeWidth="4.5" strokeLinecap="round" />
             </g>
-            <text x="232" y="258" textAnchor="middle" fontSize="10.5" fontWeight="900" fill="#D32F2F">
+            <text x="160" y="250" textAnchor="middle" fontSize="10.5" fontWeight="900" fill="#D32F2F">
               {fa ? "توقف ممنوع" : "no entry"}
             </text>
           </g>
 
-          {/* metro entrances */}
+          {/* metro entrances — the three M squares, centered in the map */}
           {([1, 2, 3] as Entrance[]).map((e, i) => {
-            const x = 372;
-            const y = 96 + i * 62;
+            const x = 210;
+            const y = 66 + i * 64;
             return (
               <g key={e}>
                 <rect x={x - 22} y={y - 22} width="44" height="44" rx="10" fill={e === CORRECT && (arrived || done) ? "#C8F7DC" : "#455A64"} stroke="#263238" strokeWidth="4" />
@@ -131,11 +131,11 @@ export default function Level262({ lang, solved, onSolved, onMistake, onProgress
           {/* arriving train strip */}
           {arrived && !done && (
             <g style={{ animation: "slide-up .6s ease both" }}>
-              <rect x="120" y="112" width="120" height="36" rx="12" fill="#66BB6A" stroke="#263238" strokeWidth="4" />
-              <rect x="132" y="120" width="22" height="18" rx="4" fill="#E8F5E9" />
-              <rect x="160" y="120" width="22" height="18" rx="4" fill="#E8F5E9" />
-              <circle cx="142" cy="152" r="7" fill="#37474F" />
-              <circle cx="216" cy="152" r="7" fill="#37474F" />
+              <rect x="88" y="118" width="86" height="34" rx="12" fill="#66BB6A" stroke="#263238" strokeWidth="4" />
+              <rect x="100" y="126" width="20" height="16" rx="4" fill="#E8F5E9" />
+              <rect x="126" y="126" width="20" height="16" rx="4" fill="#E8F5E9" />
+              <circle cx="106" cy="154" r="7" fill="#37474F" />
+              <circle cx="156" cy="154" r="7" fill="#37474F" />
             </g>
           )}
         </svg>
@@ -146,11 +146,11 @@ export default function Level262({ lang, solved, onSolved, onMistake, onProgress
             key={e}
             onClick={pick(e)}
             disabled={solved || done || arrived}
-            aria-label={fa ? `ورودی مترو ${fa ? ["۱", "۲", "۳"][i] : e}` : `metro entrance ${e}`}
+            aria-label={fa ? `ورودی مترو ${["۱", "۲", "۳"][i]}` : `metro entrance ${e}`}
             className="absolute cursor-pointer rounded-2xl"
             style={{
-              left: `${((372 - 30) / 420) * 100}%`,
-              top: `${((96 + i * 62 - 26) / 260) * 100}%`,
+              left: `${((210 - 30) / 420) * 100}%`,
+              top: `${((66 + i * 64 - 26) / 260) * 100}%`,
               width: `${(60 / 420) * 100}%`,
               height: `${(52 / 260) * 100}%`,
               background: "transparent",

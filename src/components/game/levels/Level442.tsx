@@ -178,7 +178,7 @@ export default function Level442({ lang, solved, onSolved, onMistake, onProgress
     <Scene bg="#F1E9DB">
       <style>{`
         @keyframes l442-hint { 0%,100% { filter: drop-shadow(0 0 3px rgba(255,209,84,.4)); } 50% { filter: drop-shadow(0 0 13px #FFD154); } }
-        @keyframes l442-no { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-4deg); } 60% { transform: rotate(4deg); } }
+        @keyframes l442-no { 0% { transform: translate(-50%, -50%) translateY(0); } 45% { transform: translate(-50%, -50%) translateY(11px); } 72% { transform: translate(-50%, -50%) translateY(3px); } 100% { transform: translate(-50%, -50%) translateY(0); } }
       `}</style>
 
       {/* shelf scenery */}
@@ -225,7 +225,7 @@ export default function Level442({ lang, solved, onSolved, onMistake, onProgress
 
       {/* the three lamps */}
       {LAMPS.map((L, i) => (
-        <div key={`lamp${i}`} className="absolute" style={{ left: `${pctX(L.x)}%`, top: `${pctY(285)}%`, width: "17%", minWidth: 110, aspectRatio: "150 / 210", transform: "translate(-50%, -50%)", zIndex: 12, animation: floatTag?.i === i && TEMPS[i] === "cold" && checked[i] ? "l442-no .5s ease both" : undefined }}>
+        <div key={`lamp${i}`} className="absolute" style={{ left: `${pctX(L.x)}%`, top: `${pctY(285)}%`, width: "17%", minWidth: 110, aspectRatio: "150 / 210", transform: "translate(-50%, -50%)", zIndex: 12, animation: floatTag?.i === i && TEMPS[i] === "cold" && checked[i] ? "l442-no .55s ease-in-out both" : undefined }}>
           <button
             type="button"
             aria-label={fa ? `لامپ ${["اول", "دوم", "سوم"][i]}` : `lamp ${i + 1}`}

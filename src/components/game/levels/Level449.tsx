@@ -26,7 +26,7 @@ import { num } from "@/lib/game/utils";
 /* hintPulse: unplaced chips; once all placed → accuse button (or the  */
 /* correct suspect when the chips are grouped on the wrong one).       */
 /* KEY LAYOUT: cards (590, 130/230/330) w 34%; chips y 405 x           */
-/* 180/450/720; note panel (170, 60) w 36%.                            */
+/* 180/450/720; note panel top-left (3%, 6%) w 36%.                    */
 /* DIFFERS from L432 (single drop target): three chip × three card     */
 /* grouping with a commit (accuse) step.                               */
 /* ------------------------------------------------------------------ */
@@ -218,10 +218,10 @@ export default function Level449({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       </div>
 
-      {/* case facts note panel (top-left) */}
-      <div className="absolute" style={{ left: `${pctX(170)}%`, top: `${pctY(60)}%`, width: "36%", minWidth: 240, transform: "translate(-50%, -50%)", zIndex: 12 }}>
+      {/* case facts note panel (top-left, always fully inside the scene) */}
+      <div className="absolute" style={{ left: "3%", top: "6%", width: "36%", minWidth: 240, zIndex: 30 }}>
         <div className="rounded-2xl px-3 py-2" style={{ background: "#FFFDF5", border: "3px solid #C9A227", boxShadow: "0 3px 6px rgba(0,0,0,.1)" }} dir={fa ? "rtl" : "ltr"}>
-          <p className="text-[11px] font-black text-[#8D6E63]">{fa ? "حقایق پرونده" : "Case facts"}</p>
+          <p className="text-xs font-black text-[#8D6E63]">{fa ? "حقایق پرونده" : "Case facts"}</p>
           {[
             { Icon: PrintIcon, fa: "اثر مارپیچ روی جعبه", en: "Spiral print on the box" },
             { Icon: ClockIcon, fa: "ساعت ۹:۱۵ کسی نبود", en: "No one at 9:15" },
@@ -229,7 +229,7 @@ export default function Level449({ lang, solved, onSolved, onMistake, onProgress
           ].map((f, i) => (
             <div key={`f${i}`} className="flex items-center" style={{ gap: 5, marginTop: 3 }}>
               <f.Icon />
-              <span className="text-[9.5px] font-black text-[#6D4C41]" dir={fa ? "rtl" : "ltr"}>
+              <span className="text-[10.5px] font-black text-[#6D4C41]" dir={fa ? "rtl" : "ltr"}>
                 {fa ? f.fa : f.en}
               </span>
             </div>

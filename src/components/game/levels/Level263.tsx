@@ -134,23 +134,54 @@ export default function Level263({ lang, solved, onSolved, onMistake, onProgress
       {/* bike courier */}
       <div className="absolute" style={{ left: "2%", top: "34%", width: "44%" }} aria-hidden>
         <svg viewBox="0 0 220 170" className="block w-full">
-          {/* wheels */}
-          <circle cx="56" cy="126" r="34" fill="none" stroke="#37474F" strokeWidth="7" />
-          <circle cx="56" cy="126" r="34" fill="none" stroke="#90A4AE" strokeWidth="2.5" strokeDasharray="4 10" />
-          <circle cx="170" cy="126" r="34" fill="none" stroke="#37474F" strokeWidth="7" />
-          <circle cx="170" cy="126" r="34" fill="none" stroke="#90A4AE" strokeWidth="2.5" strokeDasharray="4 10" />
-          {/* frame */}
-          <path d="M56 126 L100 84 L170 126 L128 126 Z" fill="none" stroke="#E53935" strokeWidth="7" strokeLinecap="round" />
-          <path d="M100 84 L94 60" stroke="#E53935" strokeWidth="6" strokeLinecap="round" />
-          <path d="M76 56 q18 -10 34 4" fill="none" stroke="#37474F" strokeWidth="6" strokeLinecap="round" />
-          {/* courier */}
-          <circle cx="92" cy="26" r="13" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="3.5" />
-          <path d="M82 22 a13 13 0 0 1 20 -2" fill="#5D4037" stroke="#3B2E5A" strokeWidth="3" />
-          <circle cx="88" cy="26" r="1.8" fill="#3B2E5A" />
-          <circle cx="97" cy="26" r="1.8" fill="#3B2E5A" />
-          <path d={cleared || delivering || done ? "M86 33 q6 6 13 0" : "M87 34 q5 3 10 0"} stroke="#3B2E5A" strokeWidth="2.6" fill="none" strokeLinecap="round" />
-          <rect x="78" y="40" width="28" height="36" rx="11" fill="#E53935" stroke="#3B2E5A" strokeWidth="3.5" />
-          <path d="M80 74 l-8 44 M104 74 l6 44" stroke="#3B2E5A" strokeWidth="6" strokeLinecap="round" />
+          {/* wheels with rims, spokes and hubs */}
+          <g>
+            <circle cx="56" cy="126" r="34" fill="none" stroke="#37474F" strokeWidth="7" />
+            <circle cx="56" cy="126" r="25" fill="none" stroke="#90A4AE" strokeWidth="2.5" />
+            {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+              <line key={a} x1="56" y1="126" x2="56" y2="101" stroke="#78909C" strokeWidth="2.5" transform={`rotate(${a} 56 126)`} />
+            ))}
+            <circle cx="56" cy="126" r="4.5" fill="#546E7A" stroke="#263238" strokeWidth="2" />
+          </g>
+          <g>
+            <circle cx="170" cy="126" r="34" fill="none" stroke="#37474F" strokeWidth="7" />
+            <circle cx="170" cy="126" r="25" fill="none" stroke="#90A4AE" strokeWidth="2.5" />
+            {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => (
+              <line key={a} x1="170" y1="126" x2="170" y2="101" stroke="#78909C" strokeWidth="2.5" transform={`rotate(${a} 170 126)`} />
+            ))}
+            <circle cx="170" cy="126" r="4.5" fill="#546E7A" stroke="#263238" strokeWidth="2" />
+          </g>
+          {/* frame: chainstay, seat stay, top tube, down tube, fork */}
+          <g fill="none" strokeLinecap="round">
+            <path d="M56 126 L94 84 L144 80 L110 126 Z" stroke="#E53935" strokeWidth="6.5" />
+            <path d="M110 126 L148 80" stroke="#E53935" strokeWidth="6.5" />
+            <path d="M148 80 L170 126" stroke="#37474F" strokeWidth="6" />
+          </g>
+          {/* seat, stem and handlebar */}
+          <path d="M84 78 h22" stroke="#3B2E5A" strokeWidth="6.5" strokeLinecap="round" />
+          <path d="M146 80 L150 62" stroke="#3B2E5A" strokeWidth="5" strokeLinecap="round" />
+          <path d="M138 60 Q150 54 161 62" fill="none" stroke="#3B2E5A" strokeWidth="5" strokeLinecap="round" />
+          {/* crank + pedals */}
+          <circle cx="110" cy="126" r="5" fill="#546E7A" stroke="#263238" strokeWidth="2" />
+          <path d="M110 126 L98 138" stroke="#37474F" strokeWidth="4.5" strokeLinecap="round" />
+          <rect x="89" y="134" width="16" height="7" rx="3" fill="#F4933F" stroke="#263238" strokeWidth="2.5" />
+          <path d="M110 126 L122 114" stroke="#37474F" strokeWidth="4.5" strokeLinecap="round" />
+          <rect x="114" y="110" width="16" height="7" rx="3" fill="#F4933F" stroke="#263238" strokeWidth="2.5" />
+          {/* courier: legs to pedals, leaning torso, arm on handlebar, helmeted face */}
+          <g>
+            <path d="M92 74 Q100 102 98 132" stroke="#3B2E5A" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <path d="M92 74 Q114 96 121 112" stroke="#3B2E5A" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <rect x="90" y="129" width="14" height="7" rx="3.5" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="2.5" />
+            <rect x="114" y="108" width="14" height="7" rx="3.5" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="2.5" />
+            <rect x="78" y="36" width="26" height="40" rx="12" fill="#E53935" stroke="#3B2E5A" strokeWidth="3.5" transform="rotate(14 91 56)" />
+            <path d="M96 44 Q126 48 148 62" stroke="#3B2E5A" strokeWidth="6" fill="none" strokeLinecap="round" />
+            <circle cx="94" cy="24" r="12.5" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="3.5" />
+            <path d="M81.5 22 a12.5 12.5 0 0 1 25 0 z" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="3" strokeLinejoin="round" />
+            <path d="M79 22 h30" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+            <circle cx="98" cy="26" r="1.8" fill="#3B2E5A" />
+            <circle cx="105" cy="26" r="1.8" fill="#3B2E5A" />
+            <path d={cleared || delivering || done ? "M97 30 q5 5 10 0" : "M98 32 q5 2 10 0"} stroke="#3B2E5A" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+          </g>
           {/* back rack with package */}
           <rect x="20" y="66" width="42" height="10" rx="4" fill="#455A64" stroke="#263238" strokeWidth="3" />
           {!delivering && !done && (

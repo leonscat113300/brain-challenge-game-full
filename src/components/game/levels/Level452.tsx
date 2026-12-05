@@ -170,15 +170,21 @@ export default function Level452({ lang, solved, onSolved, onMistake, onProgress
           <rect x="6" y="6" width="888" height="448" rx="30" fill="#F6EFDD" stroke="#C9B187" strokeWidth="7" />
           {/* sepia past zone */}
           <rect x="22" y="24" width="390" height="412" rx="24" fill="#EFE0C3" stroke="#D8C49A" strokeWidth="5" />
-          <text x="330" y="46" textAnchor="middle" fill="#A98E5F" fontSize="15" fontWeight={800}>
-            {fa ? "گذشته" : "the past"}
-          </text>
           {/* mint present zone */}
           <rect x="488" y="24" width="390" height="412" rx="24" fill="#E2F4EA" stroke="#A8D8BC" strokeWidth="5" />
-          <text x="700" y="46" textAnchor="middle" fill="#5E9150" fontSize="15" fontWeight={800}>
-            {fa ? "زمان حال" : "the present"}
-          </text>
         </svg>
+      </div>
+
+      {/* zone labels: «زمان گذشته» / «زمان حال» — crisp HTML pills, fully readable */}
+      <div className="pointer-events-none absolute" style={{ left: "37.2%", top: "7.4%", transform: "translateX(-50%)", zIndex: 14 }} aria-hidden>
+        <span className="block rounded-full px-3 py-1 text-sm font-black" style={{ background: "#FBF4E4", border: "3px solid #B98E5F", color: "#6D4C41", whiteSpace: "nowrap" }} dir={fa ? "rtl" : "ltr"}>
+          {fa ? "زمان گذشته" : "The past"}
+        </span>
+      </div>
+      <div className="pointer-events-none absolute" style={{ left: "76.7%", top: "7.4%", transform: "translateX(-50%)", zIndex: 14 }} aria-hidden>
+        <span className="block rounded-full px-3 py-1 text-sm font-black" style={{ background: "#E2F4EA", border: "3px solid #7CB56B", color: "#2E7D32", whiteSpace: "nowrap" }} dir={fa ? "rtl" : "ltr"}>
+          {fa ? "زمان حال" : "The present"}
+        </span>
       </div>
 
       {/* wall clock showing the present 3:00 (wrong tap path) */}

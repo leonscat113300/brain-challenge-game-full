@@ -43,18 +43,28 @@ const SUSPECTS = [
 function GrandmaArt() {
   return (
     <svg viewBox="0 0 120 160" className="block w-full" aria-hidden>
-      <circle cx="60" cy="22" r="13" fill="#C7B8D9" />
       <circle cx="60" cy="34" r="20" fill="#F5DCC0" stroke="#B98E5A" strokeWidth="3" />
-      <circle cx="52" cy="30" r="7" fill="none" stroke="#6D4C41" strokeWidth="2.4" />
-      <circle cx="68" cy="30" r="7" fill="none" stroke="#6D4C41" strokeWidth="2.4" />
-      <line x1="59" y1="30" x2="61" y2="30" stroke="#6D4C41" strokeWidth="2.4" />
-      <circle cx="52" cy="31" r="2" fill="#4E342E" />
-      <circle cx="68" cy="31" r="2" fill="#4E342E" />
-      <path d="M 55 40 Q 60 43 65 40" stroke="#4E342E" strokeWidth="2" fill="none" strokeLinecap="round" />
-      <path d="M 46 20 Q 52 8 60 12" stroke="#C7B8D9" strokeWidth="3" fill="none" strokeLinecap="round" />
+      {/* gray hair: bun + hairline */}
+      <circle cx="60" cy="12" r="8" fill="#C7B8D9" stroke="#9E8EC0" strokeWidth="2.5" />
+      <path d="M 40 34 Q 40 16 60 15 Q 80 16 80 34 Q 72 25 60 25 Q 48 25 40 34 Z" fill="#C7B8D9" stroke="#9E8EC0" strokeWidth="2.5" strokeLinejoin="round" />
+      {/* round glasses + eyes */}
+      <circle cx="52" cy="33" r="6.5" fill="none" stroke="#6D4C41" strokeWidth="2.4" />
+      <circle cx="68" cy="33" r="6.5" fill="none" stroke="#6D4C41" strokeWidth="2.4" />
+      <line x1="58.5" y1="33" x2="61.5" y2="33" stroke="#6D4C41" strokeWidth="2.4" />
+      <circle cx="52" cy="33" r="2.4" fill="#4E342E" />
+      <circle cx="68" cy="33" r="2.4" fill="#4E342E" />
+      {/* nose, smile, blush */}
+      <path d="M 59 38 Q 61.5 40 59 42" stroke="#B98E5A" strokeWidth="2" fill="none" strokeLinecap="round" />
+      <path d="M 54 45 Q 60 49 66 45" stroke="#4E342E" strokeWidth="2.2" fill="none" strokeLinecap="round" />
+      <circle cx="45" cy="39" r="3" fill="#F8BBD0" opacity="0.8" />
+      <circle cx="75" cy="39" r="3" fill="#F8BBD0" opacity="0.8" />
+      {/* purple dress with collar + buttons */}
       <path d="M 34 58 Q 30 92 44 122 L 76 122 Q 90 92 86 58 Q 60 50 34 58 Z" fill="#AB47BC" stroke="#7B1FA2" strokeWidth="3" />
-      <circle cx="42" cy="72" r="3" fill="#F8BBD0" opacity="0.8" />
-      <circle cx="78" cy="72" r="3" fill="#F8BBD0" opacity="0.8" />
+      <path d="M 50 57 Q 60 63 70 57" stroke="#E1BEE7" strokeWidth="3" fill="none" strokeLinecap="round" />
+      <circle cx="60" cy="72" r="2.4" fill="#E1BEE7" />
+      <circle cx="60" cy="86" r="2.4" fill="#E1BEE7" />
+      <circle cx="60" cy="100" r="2.4" fill="#E1BEE7" />
+      {/* pointy curly slippers */}
       <path d="M 38 122 L 34 132 L 52 132 L 48 122 Z" fill="#4E342E" />
       <path d="M 72 122 L 68 132 L 86 132 L 82 122 Z" fill="#4E342E" />
       <path d="M 34 132 Q 28 132 26 126 Q 24 132 30 136 Q 36 136 34 132 Z" fill="#8D6E63" stroke="#5D4037" strokeWidth="2" />
@@ -66,18 +76,28 @@ function GrandmaArt() {
 function KidArt() {
   return (
     <svg viewBox="0 0 120 160" className="block w-full" aria-hidden>
-      <path d="M 38 22 Q 60 6 82 22 L 82 30 Q 60 22 38 30 Z" fill="#7CB56B" stroke="#5E9150" strokeWidth="3" />
-      <ellipse cx="86" cy="26" rx="10" ry="4.5" fill="#5E9150" />
       <circle cx="60" cy="42" r="20" fill="#FFE0B2" stroke="#B07B4F" strokeWidth="3" />
-      <circle cx="53" cy="38" r="2.4" fill="#4E342E" />
-      <circle cx="67" cy="38" r="2.4" fill="#4E342E" />
-      <path d="M 54 48 Q 60 53 66 48" stroke="#4E342E" strokeWidth="2.2" fill="none" strokeLinecap="round" />
-      <circle cx="47" cy="45" r="3.2" fill="#F8BBD0" opacity="0.85" />
-      <circle cx="73" cy="45" r="3.2" fill="#F8BBD0" opacity="0.85" />
+      {/* messy green hair with fringe */}
+      <path d="M 38 24 Q 60 4 82 24 L 82 32 Q 60 24 38 32 Z" fill="#7CB56B" stroke="#5E9150" strokeWidth="3" strokeLinejoin="round" />
+      <ellipse cx="86" cy="28" rx="10" ry="4.5" fill="#5E9150" />
+      {/* eyes with glints */}
+      <circle cx="53" cy="38" r="2.8" fill="#4E342E" />
+      <circle cx="67" cy="38" r="2.8" fill="#4E342E" />
+      <circle cx="54" cy="37" r="1" fill="#FFFFFF" />
+      <circle cx="68" cy="37" r="1" fill="#FFFFFF" />
+      {/* happy open smile + blush */}
+      <path d="M 53 46 Q 60 53 67 46" stroke="#4E342E" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+      <circle cx="46" cy="45" r="3.4" fill="#F8BBD0" opacity="0.85" />
+      <circle cx="74" cy="45" r="3.4" fill="#F8BBD0" opacity="0.85" />
+      {/* yellow shirt with collar + green pocket */}
       <path d="M 42 62 Q 30 96 40 118 L 80 118 Q 90 96 78 62 Q 60 56 42 62 Z" fill="#FFD54F" stroke="#E0B23F" strokeWidth="3" />
-      <rect x="52" y="70" width="16" height="20" rx="6" fill="#7CB56B" />
+      <path d="M 50 61 Q 60 67 70 61" stroke="#E0B23F" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+      <rect x="52" y="72" width="16" height="20" rx="6" fill="#7CB56B" />
+      {/* round glossy yellow rain boots */}
       <path d="M 46 118 L 44 132 L 62 132 L 60 118 Z" fill="#FFC107" stroke="#E0B23F" strokeWidth="2.6" />
       <path d="M 74 118 L 72 132 L 90 132 L 88 118 Z" fill="#FFC107" stroke="#E0B23F" strokeWidth="2.6" />
+      <rect x="43" y="116" width="20" height="5" rx="2.5" fill="#E0B23F" />
+      <rect x="71" y="116" width="20" height="5" rx="2.5" fill="#E0B23F" />
       <path d="M 42 132 Q 38 136 44 138 L 64 138 Q 66 134 62 132 Z" fill="#FFD54F" stroke="#E0B23F" strokeWidth="2.6" />
       <path d="M 70 132 Q 66 136 72 138 L 92 138 Q 94 134 90 132 Z" fill="#FFD54F" stroke="#E0B23F" strokeWidth="2.6" />
       <circle cx="50" cy="127" r="2.6" fill="#FFFDF5" />
@@ -89,14 +109,26 @@ function KidArt() {
 function GuardArt() {
   return (
     <svg viewBox="0 0 120 160" className="block w-full" aria-hidden>
+      {/* service cap with visor + badge */}
       <path d="M 36 30 Q 60 8 84 30 L 84 38 L 36 38 Z" fill="#8D6E63" stroke="#5D4037" strokeWidth="3" />
       <rect x="32" y="36" width="56" height="7" rx="3.5" fill="#5D4037" />
+      <circle cx="60" cy="22" r="3.5" fill="#FFD54F" stroke="#C9A227" strokeWidth="1.6" />
       <circle cx="60" cy="52" r="18" fill="#FFE0B2" stroke="#B07B4F" strokeWidth="3" />
-      <circle cx="53" cy="48" r="2.4" fill="#4E342E" />
-      <circle cx="67" cy="48" r="2.4" fill="#4E342E" />
-      <path d="M 54 58 L 58 58 M 62 58 L 66 58" stroke="#4E342E" strokeWidth="2.2" strokeLinecap="round" />
+      {/* eyes with glints */}
+      <circle cx="53" cy="48" r="2.8" fill="#4E342E" />
+      <circle cx="67" cy="48" r="2.8" fill="#4E342E" />
+      <circle cx="54" cy="47" r="1" fill="#FFFFFF" />
+      <circle cx="68" cy="47" r="1" fill="#FFFFFF" />
+      {/* friendly mouth */}
+      <path d="M 54 58 Q 60 62 66 58" stroke="#4E342E" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+      {/* uniform with collar, buttons + belt */}
       <path d="M 40 70 Q 28 100 38 120 L 82 120 Q 92 100 80 70 Q 60 64 40 70 Z" fill="#6D4C41" stroke="#4E342E" strokeWidth="3" />
-      <circle cx="60" cy="88" r="6" fill="#FFD54F" stroke="#C9A227" strokeWidth="2" />
+      <path d="M 52 67 L 60 75 L 68 67" stroke="#4E342E" strokeWidth="2.4" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="52" cy="82" r="2.4" fill="#FFD54F" />
+      <circle cx="68" cy="82" r="2.4" fill="#FFD54F" />
+      <rect x="39" y="104" width="42" height="6" rx="3" fill="#3E2723" />
+      <rect x="56" y="103" width="8" height="8" rx="2" fill="#FFD54F" stroke="#C9A227" strokeWidth="1.4" />
+      {/* big rectangular boots */}
       <path d="M 42 120 L 38 140 L 60 140 L 58 120 Z" fill="#4E342E" stroke="#3E2723" strokeWidth="2.6" />
       <path d="M 78 120 L 74 140 L 96 140 L 92 120 Z" fill="#4E342E" stroke="#3E2723" strokeWidth="2.6" />
       <rect x="34" y="138" width="28" height="8" rx="3" fill="#3E2723" />
@@ -269,7 +301,7 @@ export default function Level402({ lang, solved, onSolved, onMistake, onProgress
         <div
           key={i}
           className="absolute"
-          style={{ left: `${pctX(s.x)}%`, top: `${pctY(s.y)}%`, width: "11.5%", minWidth: 50, transform: "translate(-50%, -50%)", zIndex: 15 }}
+          style={{ left: `${pctX(s.x)}%`, top: `${pctY(s.y)}%`, width: "13%", minWidth: 64, transform: "translate(-50%, -50%)", zIndex: 15 }}
         >
           <button
             type="button"

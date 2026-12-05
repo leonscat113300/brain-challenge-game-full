@@ -10,11 +10,11 @@ import { Scene, sfx } from "./shared";
 /* Inspect four cute townsfolk and spot the anachronism. Mechanic:     */
 /* Gadget-Anachronism Spot (easy).                                     */
 /* SCENE: pastel town square. FOUR cute flat characters in a row at    */
-/* (250/400/550/700, y 260, each w ~13%): c0 elderly man with golden   */
+/* (180/360/540/720, y 260, each w ~13%): c0 elderly man with golden   */
 /* pocket watch, c1 explorer with rolled paper map, c2 kid with        */
 /* FLOATING glowing hologram phone (hovering flat screen with light    */
 /* beams, gentle float CSS) = CORRECT, c3 photographer with vintage    */
-/* film camera. Caption chips at y≈345: «ساعت جیبی»/«نقشهٔ کاغذی»/     */
+/* film camera. Caption chips at y≈332: «ساعت جیبی»/«نقشهٔ کاغذی»/     */
 /* «گوشی هولوگرام»/«دوربین قدیمی» — "Pocket watch"/"Paper map"/        */
 /* "Hologram phone"/"Old camera".                                      */
 /* INTERACTION: tap a character → magnify bubble above him with the    */
@@ -24,7 +24,7 @@ import { Scene, sfx } from "./shared";
 /* «مسافر آینده پیدا شد! 🛸», win sequence.                             */
 /* hintPulse: 1→glow all captions; 2→glow all characters; 3→glow ONLY  */
 /* c2.                                                                 */
-/* KEY LAYOUT: chars (250/400/550/700, 260), captions y 345.           */
+/* KEY LAYOUT: chars (180/360/540/720, 260), captions y 332.           */
 /* ------------------------------------------------------------------ */
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
@@ -32,9 +32,9 @@ const pctY = (y: number) => (y / 460) * 82 + 2;
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#CE93D8", "#7CB56B", "#90CAF9"];
 const ACCENT = "#6A1B9A";
 
-const CHAR_X = [250, 400, 550, 700];
+const CHAR_X = [180, 360, 540, 720];
 const CHAR_Y = 260;
-const CHIP_Y = 345;
+const CHIP_Y = 332;
 
 const CHIP_TEXT: { fa: string; en: string }[] = [
   { fa: "ساعت جیبی", en: "Pocket watch" },
@@ -417,7 +417,8 @@ export default function Level467({ lang, solved, onSolved, onMistake, onProgress
             left: `${pctX(cx)}%`,
             top: `${pctY(CHIP_Y)}%`,
             transform: "translate(-50%, -50%)",
-            zIndex: 16,
+            zIndex: 22,
+            pointerEvents: "none",
             background: "rgba(255,255,255,.85)",
             border: "3px solid #C7B3DD",
             borderRadius: 999,

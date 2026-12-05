@@ -207,8 +207,8 @@ export default function Level250({ lang, solved, onSolved, onMistake, onProgress
               <circle cx="64" cy="106" r="5" fill="#ECEFF1" opacity="0.9" style={{ animation: "float-up 1.7s .3s ease-out infinite", transformOrigin: "64px 106px" }} />
             </g>
           )}
-          {/* sockets (dashed outlines) */}
-          <rect x={158} y={126} width={52} height={62} rx="10" fill={seated.battery ? "#A5D6A7" : "#455A64"} stroke="#FFD54F" strokeWidth="3.5" strokeDasharray={seated.battery ? undefined : "8 6"} />
+          {/* sockets (dashed outlines) — battery socket sits where the ± label and its drop zone are */}
+          <rect x={83} y={109} width={52} height={62} rx="10" fill={seated.battery ? "#A5D6A7" : "#455A64"} stroke="#FFD54F" strokeWidth="3.5" strokeDasharray={seated.battery ? undefined : "8 6"} />
           <text x={110} y={152} textAnchor="middle" fontSize="20" fontWeight="900" fill="#2E4136">
             ±
           </text>

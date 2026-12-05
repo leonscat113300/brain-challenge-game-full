@@ -12,7 +12,8 @@ import { Scene, sfx, useDragMove, overElement } from "./shared";
 /* (lever up = on / down = off, labels کلید ۱/۲/۳); RIGHT room        */
 /* (#E9DFD6) «اتاق لامپ‌ها» has three ceiling lamps (560/670/780,      */
 /* y 205) w 13% each with a thermometer chip, plus a tray of draggable */
-/* switch-tag chips (560/670/780, y 395) and the travel pill (450,410).*/
+/* switch-tag chips (533/670/807, tray y ~397) and the travel pill     */
+/* (450,420).                                                          */
 /* DIFFERS from L442 (tap-peek pick): here the player toggles switches,*/
 /* travels through the door, and MAPS lamps to switches with drag      */
 /* chips instead of peeking at lamps one by one.                       */
@@ -48,6 +49,7 @@ const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#CE93D8", "#7CB56B", "#90CAF9"];
 
 const SWITCH_X = [130, 240, 350];
 const LAMP_X = [560, 670, 780];
+const CHIP_X = [533, 670, 807];
 const WARM_MS = 2500;
 
 function LampArt({ state, ring }: { state: "on" | "warm" | "cold"; ring: boolean }) {
@@ -330,7 +332,7 @@ export default function Level511({ lang, solved, onSolved, onMistake, onProgress
           <rect x="444" y="10" width="12" height="196" rx="6" fill="#B99C6F" stroke="#8A6E4F" strokeWidth="3" />
           <rect x="444" y="330" width="12" height="112" rx="6" fill="#B99C6F" stroke="#8A6E4F" strokeWidth="3" />
           {/* chip tray in the lamp room */}
-          <rect x="496" y="372" width="360" height="50" rx="14" fill="#C9B48E" stroke="#B49B72" strokeWidth="3" />
+          <rect x="460" y="372" width="420" height="50" rx="14" fill="#C9B48E" stroke="#B49B72" strokeWidth="3" />
           {/* decorations: picture (left), rug (right) */}
           <rect x="84" y="118" width="64" height="48" rx="9" fill="#FFFDF6" stroke="#8A6E4F" strokeWidth="4" />
           <circle cx="116" cy="142" r="12" fill="#7CB56B" />
@@ -475,10 +477,10 @@ export default function Level511({ lang, solved, onSolved, onMistake, onProgress
             {...(frozen || room !== "lamp" || traveling ? {} : dg.bind)}
             className="absolute"
             style={{
-              left: `${pctX(LAMP_X[i])}%`,
-              top: `${pctY(395)}%`,
-              width: "13%",
-              minWidth: 92,
+              left: `${pctX(CHIP_X[i])}%`,
+              top: "84.9%",
+              width: "13.4%",
+              minWidth: 54,
               aspectRatio: "130 / 58",
               transform: isDrag ? `translate(calc(-50% + ${dg.x}px), calc(-50% + ${dg.y}px))` : "translate(-50%, -50%)",
               zIndex: isDrag ? 30 : 22,
@@ -487,13 +489,13 @@ export default function Level511({ lang, solved, onSolved, onMistake, onProgress
             }}
           >
             <div className="flex h-full w-full items-center justify-center gap-1 rounded-2xl" style={{ background: "#FFFDF6", border: "3px solid #6D1A36", boxShadow: "0 3px 0 rgba(74,21,38,.3)" }}>
-              <svg viewBox="0 0 20 20" className="h-3.5 w-3.5 shrink-0" aria-hidden>
+              <svg viewBox="0 0 20 20" className="h-3 w-3 shrink-0" aria-hidden>
                 <circle cx="10" cy="12" r="6" fill="#FFD154" stroke="#B98A1F" strokeWidth="2" />
                 <line x1="7" y1="4" x2="7" y2="8" stroke="#B98A1F" strokeWidth="2.5" strokeLinecap="round" />
                 <line x1="13" y1="4" x2="13" y2="8" stroke="#B98A1F" strokeWidth="2.5" strokeLinecap="round" />
               </svg>
-              <span className="text-[11px] font-black text-[#6D1A36]" dir={fa ? "rtl" : "ltr"}>
-                {fa ? `کلید ${num(i + 1)}` : `Switch ${i + 1}`}
+              <span className="whitespace-nowrap text-[10px] font-black text-[#6D1A36]" dir={fa ? "rtl" : "ltr"}>
+                {fa ? `کلید ${num(i + 1)}` : `Key ${i + 1}`}
               </span>
             </div>
           </div>
@@ -546,7 +548,7 @@ export default function Level511({ lang, solved, onSolved, onMistake, onProgress
         onClick={travel}
         disabled={frozen || traveling}
         className="absolute border-0 bg-transparent p-0"
-        style={{ left: `${pctX(450)}%`, top: `${pctY(410)}%`, transform: "translate(-50%, -50%)", zIndex: 30, cursor: frozen || traveling ? "default" : "pointer", animation: hlTravel }}
+        style={{ left: `${pctX(450)}%`, top: `${pctY(420)}%`, transform: "translate(-50%, -50%)", zIndex: 30, cursor: frozen || traveling ? "default" : "pointer", animation: hlTravel }}
       >
         <span className="block rounded-full px-4 py-1.5 text-xs font-black" style={{ background: "#FFD154", color: "#4A1526", border: "3px solid #6D1A36", boxShadow: "0 3px 0 rgba(74,21,38,.4)", whiteSpace: "nowrap" }} dir={fa ? "rtl" : "ltr"}>
           {room === "switch" ? (fa ? "برو به اتاق لامپ‌ها" : "Go to the lamp room") : fa ? "برگرد به اتاق کلیدها" : "Back to the switch room"}

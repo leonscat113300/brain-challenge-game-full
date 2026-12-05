@@ -11,12 +11,12 @@ import { Scene, sfx } from "./shared";
 /* Mechanic: Frame Count Keypad Entry (medium). Detective office:      */
 /* WALL: exactly 4 picture frames in a 2×2 grid — (165,125) (285,125)  */
 /* (165,225) (285,225) — cat, flower, house, magnifier. RIGHT: steel   */
-/* SAFE (636,42)-(864,302) with a swinging door; a clue card pinned    */
+/* SAFE (636,52)-(864,312) with a swinging door; a clue card pinned    */
 /* beside it (595,120) reads «رمز: قاب‌ها ، شمع‌ها»/"Code: frames,     */
-/* candles"; the door carries an LCD (750,90) and a 3×4 keypad of      */
-/* round buttons — cols x=700/750/800, rows y=118/170/222/274. A desk  */
+/* candles"; the door carries an LCD (750,100) and a 3×4 keypad of     */
+/* round buttons — cols x=700/750/800, rows y=128/180/232/284. A desk  */
 /* under the safe holds 3 lit kawaii candles (640,296) (715,296)       */
-/* (790,296). CODE = 4 frames, 3 candles → "43".                       */
+/* (790,296) drawn in a front overlay above the door. CODE = "43".     */
 /* INTERACTION: press 4 → LCD shows «۴»/"4" (onProgress .5); press 3   */
 /* → door swings open (rotateY), golden medal glows, chime→fanfare →   */
 /* onSolved ~2s. Wrong 2-digit combo → LCD shakes, sfx.fail,           */
@@ -194,48 +194,18 @@ export default function Level404({ lang, solved, onSolved, onMistake, onProgress
               </g>
             ))}
           </g>
-          {/* the safe (door is an HTML overlay above) */}
-          <rect x="636" y="42" width="228" height="260" rx="20" fill="#9FB2BC" stroke="#5D4037" strokeWidth="5" />
-          <circle cx="654" cy="60" r="5" fill="#607D8B" />
-          <circle cx="846" cy="60" r="5" fill="#607D8B" />
-          <circle cx="654" cy="284" r="5" fill="#607D8B" />
-          <circle cx="846" cy="284" r="5" fill="#607D8B" />
-          <rect x="656" y="54" width="188" height="236" rx="12" fill="#4A3660" stroke="#372A50" strokeWidth="3" />
-          <rect x="664" y="218" width="172" height="10" rx="4" fill="#372A50" />
-          {/* desk with three lit candles */}
+          {/* the safe, nudged lower so it sits on the desk (door is an HTML overlay above) */}
+          <rect x="636" y="52" width="228" height="260" rx="20" fill="#9FB2BC" stroke="#5D4037" strokeWidth="5" />
+          <circle cx="654" cy="70" r="5" fill="#607D8B" />
+          <circle cx="846" cy="70" r="5" fill="#607D8B" />
+          <circle cx="654" cy="294" r="5" fill="#607D8B" />
+          <circle cx="846" cy="294" r="5" fill="#607D8B" />
+          <rect x="656" y="64" width="188" height="236" rx="12" fill="#4A3660" stroke="#372A50" strokeWidth="3" />
+          <rect x="664" y="228" width="172" height="10" rx="4" fill="#372A50" />
+          {/* desk (candles are rendered in a front overlay above the door) */}
           <rect x="560" y="296" width="310" height="22" rx="9" fill="#8D6E63" stroke="#5D4037" strokeWidth="4" />
           <rect x="584" y="318" width="18" height="110" rx="5" fill="#6D4C41" stroke="#5D4037" strokeWidth="3" />
           <rect x="828" y="318" width="18" height="110" rx="5" fill="#6D4C41" stroke="#5D4037" strokeWidth="3" />
-          <g>
-            <circle cx="640" cy="246" r="20" fill="#FFB74D" style={{ animation: "l404-glow 1.3s ease-in-out infinite" }} />
-            <rect x="629" y="258" width="22" height="38" rx="5" fill="#FFF3D6" stroke="#E0C48F" strokeWidth="3" />
-            <line x1="640" y1="252" x2="640" y2="258" stroke="#8D6E63" strokeWidth="2.5" strokeLinecap="round" />
-            <ellipse cx="640" cy="246" rx="6" ry="10" fill="#FFB74D" />
-            <ellipse cx="640" cy="248" rx="3" ry="5.5" fill="#FFE082" />
-            <circle cx="636" cy="282" r="1.8" fill="#4E342E" />
-            <circle cx="644" cy="282" r="1.8" fill="#4E342E" />
-            <path d="M 637 287 Q 640 290 643 287" stroke="#4E342E" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-          </g>
-          <g>
-            <circle cx="715" cy="238" r="20" fill="#FFB74D" style={{ animation: "l404-glow 1.3s .3s ease-in-out infinite" }} />
-            <rect x="704" y="250" width="22" height="46" rx="5" fill="#FFF3D6" stroke="#E0C48F" strokeWidth="3" />
-            <line x1="715" y1="244" x2="715" y2="250" stroke="#8D6E63" strokeWidth="2.5" strokeLinecap="round" />
-            <ellipse cx="715" cy="238" rx="6" ry="10" fill="#FFB74D" />
-            <ellipse cx="715" cy="240" rx="3" ry="5.5" fill="#FFE082" />
-            <circle cx="711" cy="278" r="1.8" fill="#4E342E" />
-            <circle cx="719" cy="278" r="1.8" fill="#4E342E" />
-            <path d="M 712 283 Q 715 286 718 283" stroke="#4E342E" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-          </g>
-          <g>
-            <circle cx="790" cy="242" r="20" fill="#FFB74D" style={{ animation: "l404-glow 1.3s .6s ease-in-out infinite" }} />
-            <rect x="779" y="254" width="22" height="42" rx="5" fill="#FFF3D6" stroke="#E0C48F" strokeWidth="3" />
-            <line x1="790" y1="248" x2="790" y2="254" stroke="#8D6E63" strokeWidth="2.5" strokeLinecap="round" />
-            <ellipse cx="790" cy="242" rx="6" ry="10" fill="#FFB74D" />
-            <ellipse cx="790" cy="244" rx="3" ry="5.5" fill="#FFE082" />
-            <circle cx="786" cy="280" r="1.8" fill="#4E342E" />
-            <circle cx="794" cy="280" r="1.8" fill="#4E342E" />
-            <path d="M 787 285 Q 790 288 793 285" stroke="#4E342E" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-          </g>
         </svg>
       </div>
 
@@ -261,7 +231,7 @@ export default function Level404({ lang, solved, onSolved, onMistake, onProgress
 
       {/* golden medal revealed inside the safe */}
       {doorOpen && (
-        <div className="pointer-events-none absolute" style={{ left: `${pctX(750)}%`, top: `${pctY(182)}%`, width: "12%", minWidth: 84, transform: "translate(-50%, -50%)", zIndex: 12 }} aria-hidden>
+        <div className="pointer-events-none absolute" style={{ left: `${pctX(750)}%`, top: `${pctY(192)}%`, width: "12%", minWidth: 84, transform: "translate(-50%, -50%)", zIndex: 12 }} aria-hidden>
           <div style={{ animation: "pop-in .5s ease both" }}>
             <div style={{ animation: "l404-medal 1.6s ease-in-out infinite" }}>
               <MedalArt />
@@ -271,7 +241,7 @@ export default function Level404({ lang, solved, onSolved, onMistake, onProgress
       )}
 
       {/* safe door — carries the LCD + keypad, swings open on the right code */}
-      <div className="absolute" style={{ left: `${pctX(750)}%`, top: `${pctY(173)}%`, width: "21.3%", minWidth: 170, height: "42.4%", minHeight: 150, transform: "translate(-50%, -50%)", perspective: 700, zIndex: 20 }}>
+      <div className="absolute" style={{ left: `${pctX(750)}%`, top: `${pctY(183)}%`, width: "21.3%", minWidth: 170, height: "42.4%", minHeight: 150, transform: "translate(-50%, -50%)", perspective: 700, zIndex: 20 }}>
         <div className="relative h-full w-full" style={{ transformOrigin: "left center", transform: doorOpen ? "rotateY(-106deg)" : "rotateY(0deg)", transition: "transform 1.1s cubic-bezier(.4,0,.2,1)", transformStyle: "preserve-3d" }}>
           <div className="relative h-full w-full" style={{ background: "#B7C6D1", border: "4px solid #607D8B", borderRadius: 14, boxShadow: "0 4px 10px rgba(0,0,0,.25)" }}>
             {[32, 56, 80].map((t) => (
@@ -334,6 +304,42 @@ export default function Level404({ lang, solved, onSolved, onMistake, onProgress
             )}
           </div>
         </div>
+      </div>
+
+      {/* three lit candles — front overlay so they stay fully visible in front of the closed door */}
+      <div className="pointer-events-none absolute" style={{ left: "2%", right: "2%", top: "2%", bottom: "16%", zIndex: 21 }} aria-hidden>
+        <svg viewBox="0 0 900 460" preserveAspectRatio="none" className="absolute inset-0 h-full w-full">
+          <g>
+            <circle cx="640" cy="246" r="20" fill="#FFB74D" style={{ animation: "l404-glow 1.3s ease-in-out infinite" }} />
+            <rect x="629" y="258" width="22" height="38" rx="5" fill="#FFF3D6" stroke="#E0C48F" strokeWidth="3" />
+            <line x1="640" y1="252" x2="640" y2="258" stroke="#8D6E63" strokeWidth="2.5" strokeLinecap="round" />
+            <ellipse cx="640" cy="246" rx="6" ry="10" fill="#FFB74D" />
+            <ellipse cx="640" cy="248" rx="3" ry="5.5" fill="#FFE082" />
+            <circle cx="636" cy="282" r="1.8" fill="#4E342E" />
+            <circle cx="644" cy="282" r="1.8" fill="#4E342E" />
+            <path d="M 637 287 Q 640 290 643 287" stroke="#4E342E" strokeWidth="1.8" fill="none" strokeLinecap="round" />
+          </g>
+          <g>
+            <circle cx="715" cy="238" r="20" fill="#FFB74D" style={{ animation: "l404-glow 1.3s .3s ease-in-out infinite" }} />
+            <rect x="704" y="250" width="22" height="46" rx="5" fill="#FFF3D6" stroke="#E0C48F" strokeWidth="3" />
+            <line x1="715" y1="244" x2="715" y2="250" stroke="#8D6E63" strokeWidth="2.5" strokeLinecap="round" />
+            <ellipse cx="715" cy="238" rx="6" ry="10" fill="#FFB74D" />
+            <ellipse cx="715" cy="240" rx="3" ry="5.5" fill="#FFE082" />
+            <circle cx="711" cy="278" r="1.8" fill="#4E342E" />
+            <circle cx="719" cy="278" r="1.8" fill="#4E342E" />
+            <path d="M 712 283 Q 715 286 718 283" stroke="#4E342E" strokeWidth="1.8" fill="none" strokeLinecap="round" />
+          </g>
+          <g>
+            <circle cx="790" cy="242" r="20" fill="#FFB74D" style={{ animation: "l404-glow 1.3s .6s ease-in-out infinite" }} />
+            <rect x="779" y="254" width="22" height="42" rx="5" fill="#FFF3D6" stroke="#E0C48F" strokeWidth="3" />
+            <line x1="790" y1="248" x2="790" y2="254" stroke="#8D6E63" strokeWidth="2.5" strokeLinecap="round" />
+            <ellipse cx="790" cy="242" rx="6" ry="10" fill="#FFB74D" />
+            <ellipse cx="790" cy="244" rx="3" ry="5.5" fill="#FFE082" />
+            <circle cx="786" cy="280" r="1.8" fill="#4E342E" />
+            <circle cx="794" cy="280" r="1.8" fill="#4E342E" />
+            <path d="M 787 285 Q 790 288 793 285" stroke="#4E342E" strokeWidth="1.8" fill="none" strokeLinecap="round" />
+          </g>
+        </svg>
       </div>
 
       {/* celebration */}

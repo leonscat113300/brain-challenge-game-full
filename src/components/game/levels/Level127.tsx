@@ -126,18 +126,31 @@ function CanSvg() {
 function BushSvg() {
   return (
     <svg viewBox="0 0 340 220" className="block h-auto w-full" aria-hidden>
-      {/* foliage cluster */}
-      <circle cx="70" cy="56" r="52" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="4" />
-      <circle cx="172" cy="58" r="54" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="4" />
-      <circle cx="272" cy="62" r="50" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="4" />
-      <circle cx="120" cy="112" r="60" fill="#2E7D32" stroke="#3B2E5A" strokeWidth="4" />
-      <circle cx="225" cy="114" r="58" fill="#2E7D32" stroke="#3B2E5A" strokeWidth="4" />
-      <circle cx="170" cy="152" r="64" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="4" />
-      <circle cx="45" cy="132" r="48" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="4" />
-      <circle cx="295" cy="134" r="46" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="4" />
+      {/* fuller foliage: one clean silhouette outline */}
+      <path
+        d="M30 206 Q4 186 14 150 Q18 112 54 98 Q54 52 100 44 Q118 8 166 16 Q214 4 246 36 Q300 30 312 76 Q330 108 314 144 Q322 184 282 198 Q240 214 192 206 Q140 216 96 208 Q56 214 30 206 Z"
+        fill="#4CAF50"
+        stroke="#3B2E5A"
+        strokeWidth="4.5"
+        strokeLinejoin="round"
+      />
+      {/* shaded leaf clusters for depth */}
+      <circle cx="106" cy="120" r="46" fill="#2E7D32" />
+      <circle cx="242" cy="122" r="44" fill="#2E7D32" />
+      <circle cx="170" cy="92" r="38" fill="#57B257" />
+      <circle cx="60" cy="150" r="34" fill="#57B257" />
+      <circle cx="280" cy="150" r="32" fill="#57B257" />
+      {/* leaf veining */}
+      <path
+        d="M62 152 Q86 134 112 140 M206 168 Q232 148 258 154 M148 122 Q168 106 190 112"
+        fill="none"
+        stroke="#2E7D32"
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
       {/* leaves flanking the star's peeking gap */}
-      <ellipse cx="92" cy="18" rx="24" ry="10" fill="#2E7D32" stroke="#3B2E5A" strokeWidth="3" transform="rotate(-24 92 18)" />
-      <ellipse cx="205" cy="16" rx="24" ry="10" fill="#2E7D32" stroke="#3B2E5A" strokeWidth="3" transform="rotate(22 205 16)" />
+      <ellipse cx="96" cy="40" rx="24" ry="10" fill="#2E7D32" stroke="#3B2E5A" strokeWidth="3" transform="rotate(-24 96 40)" />
+      <ellipse cx="206" cy="36" rx="24" ry="10" fill="#2E7D32" stroke="#3B2E5A" strokeWidth="3" transform="rotate(22 206 36)" />
       {/* berries */}
       <circle cx="120" cy="150" r="8" fill="#FF6B81" stroke="#3B2E5A" strokeWidth="2.6" />
       <circle cx="230" cy="92" r="8" fill="#FF6B81" stroke="#3B2E5A" strokeWidth="2.6" />
@@ -149,20 +162,34 @@ function BushSvg() {
 
 function SnailSvg() {
   return (
-    <svg viewBox="0 0 110 92" className="block h-auto w-full" aria-hidden>
-      {/* eye stalks */}
-      <path d="M26 52 L20 34 M40 50 L44 33" fill="none" stroke="#3B2E5A" strokeWidth="4" strokeLinecap="round" />
-      <circle cx="19" cy="29" r="6.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" />
-      <circle cx="45" cy="28" r="6.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" />
-      <circle cx="19" cy="29" r="2.4" fill="#3B2E5A" />
-      <circle cx="45" cy="28" r="2.4" fill="#3B2E5A" />
-      {/* body */}
-      <path d="M10 62 Q6 46 24 46 Q34 47 42 54 L78 58 Q98 62 98 76 Q98 86 86 86 L22 86 Q10 84 10 62 Z" fill="#FFB3C1" stroke="#3B2E5A" strokeWidth="4" strokeLinejoin="round" />
-      {/* shell */}
-      <circle cx="68" cy="46" r="30" fill="#E8A81C" stroke="#3B2E5A" strokeWidth="4.5" />
-      <path d="M68 46 Q68 32 82 36 Q94 41 88 55 Q80 68 64 62 Q52 56 58 44 Q62 36 70 40" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
-      {/* smile */}
-      <path d="M22 66 Q28 70 34 66" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+    <svg viewBox="0 0 116 96" className="block h-auto w-full" aria-hidden>
+      {/* eye stalks with rounded tips */}
+      <path d="M30 34 Q26 22 22 16" fill="none" stroke="#3B2E5A" strokeWidth="4" strokeLinecap="round" />
+      <path d="M42 32 Q46 20 50 14" fill="none" stroke="#3B2E5A" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="21" cy="13" r="6.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" />
+      <circle cx="51" cy="11" r="6.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" />
+      <circle cx="21" cy="13" r="2.4" fill="#3B2E5A" />
+      <circle cx="51" cy="11" r="2.4" fill="#3B2E5A" />
+      {/* body: neck, head and foot in one smooth shape */}
+      <path
+        d="M14 88 Q10 88 10 80 Q10 72 18 70 L22 70 Q20 56 22 46 Q24 32 34 30 Q46 28 46 40 Q46 50 38 56 Q44 62 54 64 L92 66 Q104 66 104 76 Q104 88 92 88 Z"
+        fill="#FFB3C1"
+        stroke="#3B2E5A"
+        strokeWidth="4"
+        strokeLinejoin="round"
+      />
+      {/* face */}
+      <path d="M26 48 Q31 52 36 48" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+      <circle cx="24" cy="44" r="2.6" fill="#FF9FB2" opacity="0.9" />
+      {/* complete spiral shell */}
+      <circle cx="74" cy="50" r="30" fill="#E8A81C" stroke="#3B2E5A" strokeWidth="4.5" />
+      <path
+        d="M100 50 C98 64 86 72 72 70 C58 68 52 56 56 46 C60 36 72 34 80 40 C86 44 86 52 80 55"
+        fill="none"
+        stroke="#3B2E5A"
+        strokeWidth="3.4"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }

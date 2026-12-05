@@ -102,14 +102,26 @@ export default function Level295({ lang, solved, onSolved, onMistake, onProgress
       {!riding && (
         <div className="pointer-events-none absolute" style={{ left: "7%", top: "36%", width: "15%" }} aria-hidden>
           <svg viewBox="0 0 80 110" className="block w-full" style={{ animation: "bob 1.8s ease-in-out infinite alternate" }}>
-            <circle cx="40" cy="24" r="15" fill="#FFCC80" stroke="#B07B3F" strokeWidth="3.5" />
-            <path d="M30 34 q10 8 20 0" fill="none" stroke="#8D5B2E" strokeWidth="5" />
-            <circle cx="34" cy="22" r="2.6" fill="#4E342E" />
-            <circle cx="46" cy="22" r="2.6" fill="#4E342E" />
-            <path d="M32 29 q8 -5 16 0" fill="none" stroke="#6D4C41" strokeWidth="2.5" strokeLinecap="round" />
-            <rect x="26" y="40" width="28" height="34" rx="10" fill="#4DB6AC" stroke="#2E8B84" strokeWidth="3.5" />
-            <rect x="28" y="74" width="9" height="26" rx="4" fill="#37474F" />
-            <rect x="43" y="74" width="9" height="26" rx="4" fill="#37474F" />
+            {/* head */}
+            <circle cx="40" cy="22" r="14" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="3.5" />
+            {/* face */}
+            <circle cx="34.5" cy="20" r="2.4" fill="#3B2E5A" />
+            <circle cx="45.5" cy="20" r="2.4" fill="#3B2E5A" />
+            <circle cx="29" cy="26" r="2.4" fill="#FF8A80" opacity="0.55" />
+            <circle cx="51" cy="26" r="2.4" fill="#FF8A80" opacity="0.55" />
+            <path d="M34 27 Q40 32.5 46 27" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+            {/* arms with hands */}
+            <path d="M27 46 Q16 51 13 61" fill="none" stroke="#2E8B84" strokeWidth="5.5" strokeLinecap="round" />
+            <path d="M53 46 Q64 51 67 61" fill="none" stroke="#2E8B84" strokeWidth="5.5" strokeLinecap="round" />
+            <circle cx="12.5" cy="63.5" r="3.6" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="2.4" />
+            <circle cx="67.5" cy="63.5" r="3.6" fill="#FFCC80" stroke="#3B2E5A" strokeWidth="2.4" />
+            {/* body */}
+            <rect x="25" y="38" width="30" height="36" rx="11" fill="#4DB6AC" stroke="#2E8B84" strokeWidth="3.5" />
+            {/* legs + feet */}
+            <rect x="28" y="72" width="9.5" height="27" rx="4.5" fill="#37474F" stroke="#263238" strokeWidth="2.5" />
+            <rect x="42.5" y="72" width="9.5" height="27" rx="4.5" fill="#37474F" stroke="#263238" strokeWidth="2.5" />
+            <ellipse cx="31" cy="101" rx="6.5" ry="3.2" fill="#263238" />
+            <ellipse cx="49" cy="101" rx="6.5" ry="3.2" fill="#263238" />
           </svg>
         </div>
       )}
@@ -164,28 +176,47 @@ function ChainSvg() {
 }
 
 function BikeSvg() {
+  const spokes = (cx: number, cy: number) =>
+    [0, 45, 90, 135].map((a) => {
+      const rad = (a * Math.PI) / 180;
+      const dx = Math.cos(rad) * 25;
+      const dy = Math.sin(rad) * 25;
+      return <line key={a} x1={cx - dx} y1={cy - dy} x2={cx + dx} y2={cy + dy} stroke="#90A4AE" strokeWidth="2.2" />;
+    });
   return (
     <svg viewBox="0 0 220 130" className="block w-full">
-      {/* rear wheel (left) */}
+      {/* rear wheel (left) — complete with spokes */}
       <circle cx="46" cy="92" r="30" fill="none" stroke="#455A64" strokeWidth="7" />
-      <circle cx="46" cy="92" r="9" fill="#B0BEC5" stroke="#455A64" strokeWidth="4" />
+      {spokes(46, 92)}
+      <circle cx="46" cy="92" r="8" fill="#B0BEC5" stroke="#455A64" strokeWidth="3" />
+      <circle cx="46" cy="92" r="2.2" fill="#455A64" />
       {/* front wheel (right) */}
       <circle cx="178" cy="92" r="30" fill="none" stroke="#455A64" strokeWidth="7" />
-      <circle cx="178" cy="92" r="9" fill="#B0BEC5" stroke="#455A64" strokeWidth="4" />
-      {/* frame */}
-      <path d="M46 92 L86 54 L146 92 L46 92" fill="none" stroke="#EF5350" strokeWidth="7" strokeLinecap="round" />
-      <path d="M86 54 L118 92 M86 54 L100 38" fill="none" stroke="#EF5350" strokeWidth="7" strokeLinecap="round" />
-      <path d="M100 38 L146 92" fill="none" stroke="#EF5350" strokeWidth="7" strokeLinecap="round" />
-      {/* handlebar + seat */}
-      <path d="M100 38 L92 24 L112 22" fill="none" stroke="#37474F" strokeWidth="6" strokeLinecap="round" />
-      <path d="M86 54 L78 40 L64 40" fill="none" stroke="#37474F" strokeWidth="6" strokeLinecap="round" />
-      <rect x="56" y="34" width="22" height="8" rx="4" fill="#5D4037" />
-      {/* rear gear */}
-      <circle cx="46" cy="92" r="15" fill="none" stroke="#546E7A" strokeWidth="4" strokeDasharray="4 4" />
-      {/* pedal + chainring */}
+      {spokes(178, 92)}
+      <circle cx="178" cy="92" r="8" fill="#B0BEC5" stroke="#455A64" strokeWidth="3" />
+      <circle cx="178" cy="92" r="2.2" fill="#455A64" />
+      {/* frame: rear triangle + top/down tubes */}
+      <path d="M46 92 L86 54 L80 40 Z" fill="none" stroke="#EF5350" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M80 40 L148 40" fill="none" stroke="#EF5350" strokeWidth="6" strokeLinecap="round" />
+      <path d="M152 50 L86 54" fill="none" stroke="#EF5350" strokeWidth="6" strokeLinecap="round" />
+      {/* fork + handlebar */}
+      <path d="M152 50 L178 92" fill="none" stroke="#37474F" strokeWidth="6" strokeLinecap="round" />
+      <path d="M148 40 L152 50" fill="none" stroke="#37474F" strokeWidth="8" strokeLinecap="round" />
+      <path d="M148 40 L145 28 L162 25" fill="none" stroke="#37474F" strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round" />
+      {/* seat */}
+      <rect x="66" y="30" width="26" height="9" rx="4.5" fill="#5D4037" stroke="#263238" strokeWidth="2.5" />
+      {/* crank + pedal */}
+      <path d="M86 54 L99 67" stroke="#37474F" strokeWidth="4.5" strokeLinecap="round" />
+      <rect x="93" y="64" width="13" height="5.5" rx="2.75" fill="#37474F" />
+      {/* chainring (connection point for the chain) */}
       <circle cx="86" cy="54" r="14" fill="none" stroke="#546E7A" strokeWidth="5" />
-      {/* basket */}
-      <path d="M150 62 L172 62 L168 80 L154 80 Z" fill="#C9A227" stroke="#8A6D1C" strokeWidth="3.5" />
+      <circle cx="86" cy="54" r="3.5" fill="#546E7A" />
+      {/* rear gear (chain drop target) */}
+      <circle cx="46" cy="92" r="15" fill="none" stroke="#546E7A" strokeWidth="4" strokeDasharray="4 4" />
+      {/* basket hanging from the handlebar */}
+      <path d="M157 26 L154 43 M164 26 L168 43" stroke="#8A6D1C" strokeWidth="2.5" strokeLinecap="round" />
+      <path d="M150 43 L174 43 L169 63 L155 63 Z" fill="#C9A227" stroke="#8A6D1C" strokeWidth="3.5" strokeLinejoin="round" />
+      <path d="M153 50 L171 50 M156 57 L168 57" stroke="#8A6D1C" strokeWidth="2" opacity="0.6" />
     </svg>
   );
 }

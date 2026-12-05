@@ -14,18 +14,27 @@ import { Scene, sfx } from "./shared";
 /* ------------------------------------------------------------------ */
 
 function GearSvg({ spin }: { spin: boolean }) {
-  const teeth = Array.from({ length: 8 }, (_, i) => {
-    const a = (i * Math.PI) / 4;
-    return { x: 40 + 34 * Math.cos(a), y: 40 + 34 * Math.sin(a) };
-  });
   return (
-    <svg viewBox="0 0 80 80" className="block w-full" aria-hidden>
+    <svg viewBox="0 0 80 80" width="80" height="80" className="block" aria-hidden>
       <g style={spin ? { animation: "spin 2.4s linear infinite", transformOrigin: "40px 40px" } : undefined}>
-        {teeth.map((t, i) => (
-          <circle key={i} cx={t.x} cy={t.y} r="7" fill="#FFD154" stroke="#3B2E5A" strokeWidth="2.6" />
+        {/* 8 uniform teeth, drawn under the body so the joints stay clean */}
+        {Array.from({ length: 8 }, (_, i) => (
+          <rect
+            key={i}
+            x="36"
+            y="5"
+            width="8"
+            height="15"
+            rx="3"
+            fill="#FFD154"
+            stroke="#3B2E5A"
+            strokeWidth="2.6"
+            transform={`rotate(${i * 45} 40 40)`}
+          />
         ))}
-        <circle cx="40" cy="40" r="27" fill="#FFD154" stroke="#3B2E5A" strokeWidth="3" />
+        <circle cx="40" cy="40" r="26" fill="#FFD154" stroke="#3B2E5A" strokeWidth="3" />
         <circle cx="40" cy="40" r="10" fill="#FFF8F0" stroke="#3B2E5A" strokeWidth="2.8" />
+        <circle cx="40" cy="40" r="3.2" fill="#FFD154" stroke="#3B2E5A" strokeWidth="2" />
       </g>
     </svg>
   );
@@ -109,7 +118,7 @@ export default function Level212({ lang, solved, onSolved, onMistake, onProgress
           </text>
           {/* gears */}
           <g transform="translate(196 40) scale(0.62)"><GearSvg spin={running} /></g>
-          <g transform="translate(240 78) scale(0.5)"><GearSvg spin={running} /></g>
+          <g transform="translate(232 74) scale(0.5)"><GearSvg spin={running} /></g>
           {/* conveyor belt */}
           <rect x="40" y="150" width="220" height="18" rx="9" fill="#90A4AE" stroke="#3B2E5A" strokeWidth="3" />
           {[0, 1, 2, 3, 4, 5].map((i) => (

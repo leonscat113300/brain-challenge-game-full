@@ -8,8 +8,8 @@ import { num } from "@/lib/game/utils";
 /* ------------------------------------------------------------------ */
 /* Level 516 — The Tickle Machine («قلقلک‌دستگاه»). World 54 workshop: */
 /* a cute character sits on a spring chair inside a wooden machine     */
-/* frame (center ~450,240); tickle feathers rest near its feet and a   */
-/* giggle-meter gauge (130,110) tracks 0..100%. A big red shake-handle */
+/* frame (center ~450,238); tickle feathers rest near its feet and a   */
+/* giggle-meter gauge (178,44) tracks 0..100%. A big red shake-handle  */
 /* (450,356) and the machine's base plinth are grabbable. MECHANIC:    */
 /* POINTER-DRAG OSCILLATION with velocity-based energy (dedup: NO      */
 /* useShake / devicemotion like L8/78/218, no magnifier). Each fast    */
@@ -248,8 +248,8 @@ export default function Level516({ lang, solved, onSolved, onMistake, onProgress
           </svg>
         </div>
 
-        {/* giggle-meter gauge */}
-        <div className="absolute" style={{ left: `${pctX(130)}%`, top: `${pctY(110)}%`, width: "25%", minWidth: 195, aspectRatio: "200 / 130", transform: "translate(-50%, -50%)", zIndex: 18, filter: "drop-shadow(0 4px 6px rgba(80,50,15,.25))" }}>
+        {/* giggle-meter gauge (fully above the machine frame, never clipped) */}
+        <div className="absolute" style={{ left: `${pctX(178)}%`, top: `${pctY(44)}%`, width: "35%", minWidth: 130, aspectRatio: "200 / 130", transform: "translate(-50%, -50%)", zIndex: 18, filter: "drop-shadow(0 4px 6px rgba(80,50,15,.25))" }}>
           <svg viewBox="0 0 200 130" className="block h-full w-full" aria-hidden>
             <rect x="4" y="4" width="192" height="122" rx="18" fill="#F7E7C5" stroke="#8C5A2B" strokeWidth="5" />
             <path d="M 38 104 A 62 62 0 0 1 162 104" fill="none" stroke="#E3CFA4" strokeWidth="14" strokeLinecap="round" />
@@ -270,7 +270,7 @@ export default function Level516({ lang, solved, onSolved, onMistake, onProgress
           className="absolute"
           style={{
             left: `${pctX(450)}%`,
-            top: `${pctY(222)}%`,
+            top: `${pctY(238)}%`,
             width: "36%",
             minWidth: 310,
             aspectRatio: "330 / 290",

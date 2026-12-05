@@ -13,15 +13,15 @@ import { Pulse, Scene, sfx, useDragMove } from "./shared";
 function DogSvg({ happy, className, style }: { happy: boolean; className?: string; style?: React.CSSProperties }) {
   return (
     <svg viewBox="0 0 230 175" className={className} style={style} aria-hidden>
-      {/* wagging curled tail */}
+      {/* wagging curled tail — rooted behind the haunch so it grows out of the body */}
       <motion.g
         animate={happy ? { rotate: 0 } : { rotate: [-9, 9] }}
         transition={happy ? { duration: 0.2 } : { duration: 0.4, repeat: Infinity, repeatType: "mirror" }}
-        style={{ transformOrigin: "44px 88px" }}
+        style={{ transformOrigin: "68px 100px" }}
       >
-        <path d="M46 92 Q16 84 22 50 Q26 34 44 38" stroke="#3B2E5A" strokeWidth="14" fill="none" strokeLinecap="round" />
-        <path d="M46 92 Q19 85 25 53 Q29 40 43 43" stroke="#C98A4B" strokeWidth="8" fill="none" strokeLinecap="round" />
-        <path d="M40 42 Q46 36 50 42" stroke="#E3B57E" strokeWidth="6" fill="none" strokeLinecap="round" />
+        <path d="M70 102 Q34 94 24 58 Q22 38 44 40" stroke="#3B2E5A" strokeWidth="14" fill="none" strokeLinecap="round" />
+        <path d="M70 102 Q38 95 28 60 Q26 42 43 44" stroke="#C98A4B" strokeWidth="8" fill="none" strokeLinecap="round" />
+        <path d="M40 44 Q46 38 50 44" stroke="#E3B57E" strokeWidth="6" fill="none" strokeLinecap="round" />
       </motion.g>
 
       {/* back haunch + back leg */}

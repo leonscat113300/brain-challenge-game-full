@@ -259,13 +259,13 @@ export default function Level546({ lang, solved, onSolved, onMistake, onProgress
           )}
           {/* legend */}
           <g>
-            <rect x="640" y="60" width="220" height="64" rx="14" fill="#FFFDF5" stroke="#C9C39B" strokeWidth="3" />
-            <rect x="656" y="76" width="46" height="22" rx="6" fill="#C9A227" stroke="#827717" strokeWidth="2.5" />
-            <rect x="680" y="76" width="2" height="22" fill="#827717" />
-            <text x="716" y="93" fontSize="11" fontWeight="900" fill="#5a5233" textAnchor="middle">
+            <rect x="630" y="56" width="244" height="72" rx="14" fill="#FFFDF5" stroke="#C9C39B" strokeWidth="3" />
+            <rect x="646" y="74" width="46" height="22" rx="6" fill="#C9A227" stroke="#827717" strokeWidth="2.5" />
+            <rect x="668" y="74" width="2" height="22" fill="#827717" />
+            <text x="766" y="92" fontSize="13" fontWeight="900" fill="#5a5233" textAnchor="middle">
               {fa ? "۱ روشن + ۱ تیره" : "1 light + 1 dark"}
             </text>
-            <text x="750" y="112" fontSize="10" fontWeight="900" fill="#8B8055" textAnchor="middle">
+            <text x="766" y="114" fontSize="12" fontWeight="900" fill="#6B5E33" textAnchor="middle">
               {fa ? "دومینوها جفتِ رنگ می‌خواهند!" : "dominoes need color pairs!"}
             </text>
           </g>

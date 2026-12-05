@@ -32,25 +32,56 @@ function PaperSvg({ stamped }: { stamped: boolean }) {
 function TeacherSvg({ happy }: { happy: boolean }) {
   return (
     <svg viewBox="0 0 70 100" className="block w-full" aria-hidden>
-      <rect x="26" y="80" width="8" height="18" rx="4" fill="#3B2E5A" opacity="0.2" />
-      <rect x="40" y="80" width="8" height="18" rx="4" fill="#3B2E5A" opacity="0.2" />
-      <rect x="18" y="50" width="34" height="34" rx="13" fill="#7B1FA2" stroke="#3B2E5A" strokeWidth="3" />
-      <circle cx="35" cy="28" r="16" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="3" />
-      <path d="M19 22 Q22 8 35 8 Q48 8 51 22 L51 32 Q44 22 35 22 Q26 22 19 32 Z" fill="#5B3A1E" />
+      {/* legs + shoes */}
+      <rect x="25" y="70" width="8" height="20" rx="4" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="2.6" />
+      <rect x="37" y="70" width="8" height="20" rx="4" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="2.6" />
+      <rect x="22.5" y="86" width="13" height="8" rx="4" fill="#3B2E5A" />
+      <rect x="34.5" y="86" width="13" height="8" rx="4" fill="#3B2E5A" />
+      {/* arms (sleeves behind the torso, skin hands) */}
       {happy ? (
         <>
-          <path d="M26 27 Q29 23 32 27" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
-          <path d="M38 27 Q41 23 44 27" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
-          <path d="M28 34 Q35 41 42 34" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+          <path d="M22 52 Q10 48 7 38" fill="none" stroke="#3B2E5A" strokeWidth="11" strokeLinecap="round" />
+          <path d="M22 52 Q10 48 7 38" fill="none" stroke="#7B1FA2" strokeWidth="6" strokeLinecap="round" />
+          <circle cx="7" cy="37" r="5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.4" />
+          <path d="M48 52 Q60 48 63 38" fill="none" stroke="#3B2E5A" strokeWidth="11" strokeLinecap="round" />
+          <path d="M48 52 Q60 48 63 38" fill="none" stroke="#7B1FA2" strokeWidth="6" strokeLinecap="round" />
+          <circle cx="63" cy="37" r="5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.4" />
         </>
       ) : (
         <>
-          <circle cx="28" cy="27" r="2.5" fill="#3B2E5A" />
-          <circle cx="42" cy="27" r="2.5" fill="#3B2E5A" />
-          <circle cx="21" cy="23" r="6.5" fill="none" stroke="#3B2E5A" strokeWidth="2.4" />
-          <circle cx="49" cy="23" r="6.5" fill="none" stroke="#3B2E5A" strokeWidth="2.4" />
-          <path d="M27.5 23 L20 18 M42.5 23 L50 18" stroke="#3B2E5A" strokeWidth="2.2" />
-          <path d="M28 37 L42 37" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+          <path d="M22 52 Q12 60 10 70" fill="none" stroke="#3B2E5A" strokeWidth="11" strokeLinecap="round" />
+          <path d="M22 52 Q12 60 10 70" fill="none" stroke="#7B1FA2" strokeWidth="6" strokeLinecap="round" />
+          <circle cx="10" cy="70" r="5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.4" />
+          <path d="M48 52 Q58 60 60 70" fill="none" stroke="#3B2E5A" strokeWidth="11" strokeLinecap="round" />
+          <path d="M48 52 Q58 60 60 70" fill="none" stroke="#7B1FA2" strokeWidth="6" strokeLinecap="round" />
+          <circle cx="60" cy="70" r="5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.4" />
+        </>
+      )}
+      {/* neck + torso */}
+      <rect x="31" y="36" width="8" height="10" rx="3" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.4" />
+      <rect x="17" y="44" width="36" height="34" rx="14" fill="#7B1FA2" stroke="#3B2E5A" strokeWidth="3" />
+      {/* head */}
+      <circle cx="35" cy="26" r="15" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="3" />
+      {/* hair: top arc, neat fringe, small bun */}
+      <path d="M20 26 A15 15 0 0 1 50 26 Q47 19 42 21 Q39 16 35 16.5 Q31 16 28 21 Q23 19 20 26 Z" fill="#5B3A1E" />
+      <circle cx="35" cy="8" r="5.5" fill="#5B3A1E" stroke="#3B2E5A" strokeWidth="2.4" />
+      {happy ? (
+        <>
+          <path d="M27 27 Q30 23 33 27" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M37 27 Q40 23 43 27" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M28 33 Q35 39.5 42 33" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+          <circle cx="22.5" cy="32" r="3" fill="#F4933F" opacity="0.45" />
+          <circle cx="47.5" cy="32" r="3" fill="#F4933F" opacity="0.45" />
+        </>
+      ) : (
+        <>
+          <circle cx="27" cy="27" r="5.5" fill="none" stroke="#3B2E5A" strokeWidth="2.4" />
+          <circle cx="43" cy="27" r="5.5" fill="none" stroke="#3B2E5A" strokeWidth="2.4" />
+          <path d="M32.5 27 L37.5 27 M21.5 27 L20 25 M48.5 27 L50 25" stroke="#3B2E5A" strokeWidth="2.2" strokeLinecap="round" />
+          <circle cx="27" cy="27" r="2.2" fill="#3B2E5A" />
+          <circle cx="43" cy="27" r="2.2" fill="#3B2E5A" />
+          <path d="M24 20.5 L31 22.5 M46 20.5 L39 22.5" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M29.5 37 L40.5 37" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
         </>
       )}
     </svg>
@@ -60,22 +91,54 @@ function TeacherSvg({ happy }: { happy: boolean }) {
 function SaynaSvg({ happy }: { happy: boolean }) {
   return (
     <svg viewBox="0 0 60 90" className="block w-full" aria-hidden>
-      <rect x="26" y="70" width="8" height="18" rx="4" fill="#3B2E5A" opacity="0.2" />
-      <rect x="15" y="44" width="30" height="32" rx="12" fill="#E15A74" stroke="#3B2E5A" strokeWidth="3" />
-      <circle cx="30" cy="22" r="14" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="3" />
-      <path d="M16 18 Q18 5 30 5 Q42 5 44 18 L44 30 Q40 22 30 22 Q24 22 16 30 Z" fill="#4A2E88" />
-      <path d="M14 26 L14 40" stroke="#4A2E88" strokeWidth="6" strokeLinecap="round" />
+      {/* ponytail (behind the head) + hair tie */}
+      <path d="M19 14 Q8 18 9.5 34 Q10 39 14.5 37 Q12.5 26 20 21 Z" fill="#4A2E88" stroke="#3B2E5A" strokeWidth="2.4" strokeLinejoin="round" />
+      {/* legs + shoes */}
+      <rect x="22.5" y="62" width="7" height="18" rx="3.5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.4" />
+      <rect x="30.5" y="62" width="7" height="18" rx="3.5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.4" />
+      <rect x="20.5" y="76" width="11" height="7.5" rx="3.75" fill="#3B2E5A" />
+      <rect x="28.5" y="76" width="11" height="7.5" rx="3.75" fill="#3B2E5A" />
+      {/* arms (sleeves behind the torso, skin hands) */}
       {happy ? (
         <>
-          <path d="M22 21 Q25 17 28 21" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
-          <path d="M32 21 Q35 17 38 21" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
-          <path d="M24 27 Q30 33 36 27" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+          <path d="M20 46 Q12 40 9.5 31.5" fill="none" stroke="#3B2E5A" strokeWidth="9.5" strokeLinecap="round" />
+          <path d="M20 46 Q12 40 9.5 31.5" fill="none" stroke="#E15A74" strokeWidth="5" strokeLinecap="round" />
+          <circle cx="9.5" cy="31" r="4.5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.2" />
+          <path d="M40 46 Q48 40 50.5 31.5" fill="none" stroke="#3B2E5A" strokeWidth="9.5" strokeLinecap="round" />
+          <path d="M40 46 Q48 40 50.5 31.5" fill="none" stroke="#E15A74" strokeWidth="5" strokeLinecap="round" />
+          <circle cx="50.5" cy="31" r="4.5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.2" />
         </>
       ) : (
         <>
-          <circle cx="24" cy="21" r="2.4" fill="#3B2E5A" />
-          <circle cx="36" cy="21" r="2.4" fill="#3B2E5A" />
-          <path d="M26 28 Q30 24 34 28" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M20 47 Q12 54 10 62" fill="none" stroke="#3B2E5A" strokeWidth="9.5" strokeLinecap="round" />
+          <path d="M20 47 Q12 54 10 62" fill="none" stroke="#E15A74" strokeWidth="5" strokeLinecap="round" />
+          <circle cx="10" cy="62" r="4.5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.2" />
+          <path d="M40 47 Q48 54 50 62" fill="none" stroke="#3B2E5A" strokeWidth="9.5" strokeLinecap="round" />
+          <path d="M40 47 Q48 54 50 62" fill="none" stroke="#E15A74" strokeWidth="5" strokeLinecap="round" />
+          <circle cx="50" cy="62" r="4.5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.2" />
+        </>
+      )}
+      {/* neck + torso */}
+      <rect x="27" y="29" width="6" height="11" rx="2.5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="2.2" />
+      <rect x="17" y="38" width="26" height="30" rx="11" fill="#E15A74" stroke="#3B2E5A" strokeWidth="3" />
+      {/* head */}
+      <circle cx="30" cy="21" r="12.5" fill="#F6C79A" stroke="#3B2E5A" strokeWidth="3" />
+      {/* hair: top arc + fringe */}
+      <path d="M17.5 21 A12.5 12.5 0 0 1 42.5 21 Q40 15 36 17 Q33 12.5 30 13 Q27 12.5 24 17 Q20 15 17.5 21 Z" fill="#4A2E88" />
+      <circle cx="17.5" cy="15.5" r="2.4" fill="#FFD154" stroke="#3B2E5A" strokeWidth="1.8" />
+      {happy ? (
+        <>
+          <path d="M23 22 Q26 18 29 22" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M31 22 Q34 18 37 22" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          <path d="M25.5 27.5 Q30 32.5 34.5 27.5" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+          <circle cx="21.5" cy="26.5" r="2.4" fill="#F4933F" opacity="0.45" />
+          <circle cx="38.5" cy="26.5" r="2.4" fill="#F4933F" opacity="0.45" />
+        </>
+      ) : (
+        <>
+          <circle cx="24.5" cy="21.5" r="1.9" fill="#3B2E5A" />
+          <circle cx="35.5" cy="21.5" r="1.9" fill="#3B2E5A" />
+          <path d="M26.5 29 Q30 26 33.5 29" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
         </>
       )}
     </svg>

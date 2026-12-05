@@ -111,15 +111,32 @@ export default function Level282({ lang, solved, onSolved, onMistake, onProgress
               </g>
               <circle cx="60" cy="58" r="6.5" fill="#546E7A" stroke="#263238" strokeWidth="3" />
             </svg>
-            {/* car */}
+            {/* car — clean flat side view facing right */}
             <svg viewBox="0 0 150 84" className="block w-full" style={{ marginTop: "2%" }}>
-              <path d="M10 62 q4 -28 36 -30 l17 -15 q32 -6 62 0 l15 15 q28 4 30 28 l0 8 q-2 6 -8 6 l-130 0 q-9 0 -11 -6 z" fill={c.body} stroke={c.dark} strokeWidth="4.5" />
-              <rect x="62" y="21" width="46" height="17" rx="7" fill="#FFF7E8" stroke={c.dark} strokeWidth="3" />
-              <circle cx="40" cy="66" r="13" fill="#3B2E2A" stroke="#1E1A16" strokeWidth="3" />
-              <circle cx="112" cy="66" r="13" fill="#3B2E2A" stroke="#1E1A16" strokeWidth="3" />
-              <circle cx="40" cy="66" r="5" fill="#B0BEC5" />
-              <circle cx="112" cy="66" r="5" fill="#B0BEC5" />
-              <rect x="138" y="42" width="10" height="8" rx="3" fill="#FFD154" />
+              {/* body */}
+              <path
+                d="M20 62 L124 62 Q136 62 136 52 L136 47 Q136 40 124 38 L110 36 L101 23 Q99 18 92 18 L60 18 Q54 18 52 23 L45 36 L28 38 Q16 40 16 47 L16 54 Q16 62 20 62 Z"
+                fill={c.body}
+                stroke={c.dark}
+                strokeWidth="4.5"
+                strokeLinejoin="round"
+              />
+              {/* door line + handle */}
+              <path d="M72 35 L72 59" stroke={c.dark} strokeWidth="2.5" opacity="0.5" strokeLinecap="round" />
+              <rect x="76" y="40" width="9" height="3.5" rx="1.75" fill={c.dark} opacity="0.65" />
+              {/* windows (split by a pillar) */}
+              <rect x="56" y="23" width="13" height="12" rx="3" fill="#FFF7E8" stroke={c.dark} strokeWidth="3" />
+              <path d="M75 23 L95 23 L102 35 L75 35 Z" fill="#FFF7E8" stroke={c.dark} strokeWidth="3" strokeLinejoin="round" />
+              {/* headlight + taillight */}
+              <rect x="127" y="41" width="8" height="8" rx="3" fill="#FFD154" stroke={c.dark} strokeWidth="2.5" />
+              <rect x="16.5" y="41" width="6" height="8" rx="2.5" fill="#FF6B81" stroke={c.dark} strokeWidth="2.5" />
+              {/* complete wheels */}
+              <circle cx="44" cy="64" r="13" fill="#3B2E2A" stroke="#1E1A16" strokeWidth="3.5" />
+              <circle cx="112" cy="64" r="13" fill="#3B2E2A" stroke="#1E1A16" strokeWidth="3.5" />
+              <circle cx="44" cy="64" r="6" fill="#B0BEC5" stroke="#455A64" strokeWidth="2.5" />
+              <circle cx="112" cy="64" r="6" fill="#B0BEC5" stroke="#455A64" strokeWidth="2.5" />
+              <circle cx="44" cy="64" r="1.8" fill="#455A64" />
+              <circle cx="112" cy="64" r="1.8" fill="#455A64" />
               {pumped && i === 2 && <circle cx="16" cy="46" r="6" fill="#FFF7E8" style={{ animation: "breathe 1s ease-in-out infinite" }} />}
             </svg>
           </button>

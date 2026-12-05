@@ -68,34 +68,44 @@ function BridgeSvg({ filled }: { filled: [boolean, boolean] }) {
 function ElephantSvg({ happy, className = "" }: { happy: boolean; className?: string }) {
   return (
     <svg viewBox="0 0 170 130" className={className} aria-hidden>
-      {/* tail */}
-      <path d="M18 70 Q4 76 8 92" fill="none" stroke="#3B2E5A" strokeWidth="4.4" strokeLinecap="round" />
-      {/* far legs */}
-      <rect x="118" y="98" width="16" height="28" rx="7" fill="#A5B4C4" stroke="#3B2E5A" strokeWidth="3.6" />
-      <rect x="66" y="100" width="15" height="26" rx="7" fill="#A5B4C4" stroke="#3B2E5A" strokeWidth="3.6" />
+      {/* tail with tuft */}
+      <path d="M30 66 Q10 70 12 90" fill="none" stroke="#3B2E5A" strokeWidth="4.4" strokeLinecap="round" />
+      <path d="M12 90 L5 98 M12 90 L11 100 M12 90 L18 98" stroke="#3B2E5A" strokeWidth="3.2" strokeLinecap="round" />
+      {/* far legs (shaded, mid-stride) */}
+      <rect x="56" y="98" width="15" height="26" rx="7" fill="#A5B4C4" stroke="#3B2E5A" strokeWidth="3.6" />
+      <rect x="106" y="98" width="15" height="26" rx="7" fill="#A5B4C4" stroke="#3B2E5A" strokeWidth="3.6" />
       {/* body */}
-      <ellipse cx="88" cy="72" rx="60" ry="42" fill="#B9C6D6" stroke="#3B2E5A" strokeWidth="4.5" />
-      {/* near legs */}
-      <rect x="94" y="100" width="17" height="26" rx="7" fill="#B9C6D6" stroke="#3B2E5A" strokeWidth="3.8" />
-      <rect x="40" y="100" width="17" height="26" rx="7" fill="#B9C6D6" stroke="#3B2E5A" strokeWidth="3.8" />
-      {/* head on the right (walking right) */}
-      <circle cx="140" cy="58" r="30" fill="#B9C6D6" stroke="#3B2E5A" strokeWidth="4.5" />
-      {/* ear */}
-      <ellipse cx="124" cy="54" rx="16" ry="20" fill="#A5B4C4" stroke="#3B2E5A" strokeWidth="3.8" />
+      <ellipse cx="82" cy="72" rx="56" ry="42" fill="#B9C6D6" stroke="#3B2E5A" strokeWidth="4.5" />
+      {/* subtle belly shading */}
+      <ellipse cx="78" cy="86" rx="34" ry="17" fill="#CFDAE5" />
+      {/* near legs with toenails */}
+      <rect x="36" y="96" width="17" height="30" rx="8" fill="#B9C6D6" stroke="#3B2E5A" strokeWidth="3.8" />
+      <rect x="94" y="96" width="17" height="30" rx="8" fill="#B9C6D6" stroke="#3B2E5A" strokeWidth="3.8" />
+      <ellipse cx="41" cy="122.5" rx="3.8" ry="3" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="1.8" />
+      <ellipse cx="48" cy="122.5" rx="3.8" ry="3" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="1.8" />
+      <ellipse cx="99" cy="122.5" rx="3.8" ry="3" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="1.8" />
+      <ellipse cx="106" cy="122.5" rx="3.8" ry="3" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="1.8" />
+      {/* head (walking right) */}
+      <circle cx="140" cy="56" r="30" fill="#B9C6D6" stroke="#3B2E5A" strokeWidth="4.5" />
+      {/* ear with inner shading */}
+      <ellipse cx="118" cy="52" rx="17" ry="23" fill="#A5B4C4" stroke="#3B2E5A" strokeWidth="3.8" />
+      <ellipse cx="120" cy="54" rx="10" ry="15" fill="#9FB2C4" opacity="0.85" />
       {/* trunk reaching toward the apple */}
-      <path d="M162 62 Q176 66 176 82 Q176 96 166 100" fill="none" stroke="#3B2E5A" strokeWidth="12" strokeLinecap="round" />
-      <path d="M162 62 Q176 66 176 82 Q176 96 166 100" fill="none" stroke="#B9C6D6" strokeWidth="7" strokeLinecap="round" />
+      <path d="M150 62 Q162 66 161 82 Q160 95 152 100" fill="none" stroke="#3B2E5A" strokeWidth="12.5" strokeLinecap="round" />
+      <path d="M150 62 Q162 66 161 82 Q160 95 152 100" fill="none" stroke="#B9C6D6" strokeWidth="7.4" strokeLinecap="round" />
+      {/* trunk wrinkles */}
+      <path d="M156 72 Q160 74 164 72 M156 86 Q160 88 164 86" fill="none" stroke="#93A7BB" strokeWidth="2.2" strokeLinecap="round" />
       {/* face */}
       {happy ? (
-        <path d="M138 44 Q144 38 150 44" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
+        <path d="M139 47 Q145 41 151 47" fill="none" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
       ) : (
         <>
-          <circle cx="144" cy="44" r="5.5" fill="#3B2E5A" />
-          <circle cx="146" cy="42" r="1.8" fill="#FAFAFA" />
-          <path d="M136 33 Q144 29 152 33" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
+          <circle cx="146" cy="46" r="5.5" fill="#3B2E5A" />
+          <circle cx="148" cy="44" r="1.8" fill="#FAFAFA" />
+          <path d="M136 33 Q145 29 154 33" fill="none" stroke="#3B2E5A" strokeWidth="2.6" strokeLinecap="round" />
         </>
       )}
-      <circle cx="150" cy="56" r="4" fill="#FF9FB2" opacity="0.8" />
+      <circle cx="133" cy="62" r="4.5" fill="#FF9FB2" opacity="0.8" />
     </svg>
   );
 }

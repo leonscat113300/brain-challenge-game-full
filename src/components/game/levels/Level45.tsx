@@ -1,13 +1,13 @@
 "use client";
 
 import React, { useState } from "react";
-import type { Lang, LevelProps } from "@/lib/game/types";
+import type { LevelProps } from "@/lib/game/types";
 import { Scene, Pulse, sfx } from "./shared";
 import { num } from "@/lib/game/utils";
 
 /* ------------------------------------------------------------------ */
-/* Level 45 — Open the code lock: tap the numbered tags in ascending   */
-/* order (1, 2, 3, 4) to crack the chest.                              */
+/* Level 45 — Open the code lock: count the green dots under each toy   */
+/* and tap the toys smallest-to-largest: ball 2, hat 3, cup 4, sun 5.   */
 /* ------------------------------------------------------------------ */
 
 function SunSvg({ className, style }: { className?: string; style?: React.CSSProperties }) {
@@ -70,12 +70,12 @@ function StarBurst({ className, style }: { className?: string; style?: React.CSS
   );
 }
 
-/* a toy with its numbered tag badge */
+/* a toy with its count markers: the secret code is how many green dots
+   sit under each toy — no printed numbers, the player must count */
 function TaggedObject({
-  n, lang, used, hintActive, anim, pos, label, onPick, children,
+  n, used, hintActive, anim, pos, label, onPick, children,
 }: {
   n: number;
-  lang: Lang;
   used: boolean;
   hintActive: boolean;
   anim: string;
@@ -95,9 +95,11 @@ function TaggedObject({
           style={{ animation: used ? undefined : anim }}
         >
           {children}
-          <span className="absolute -top-2 -end-2 w-9 h-9 grid place-items-center rounded-full bg-[#FFD154] border-[3px] border-[#3B2E5A] font-extrabold text-[#3B2E5A] text-lg shadow-[0_2px_0_rgba(59,46,90,0.3)]">
-            {num(n, lang)}
-          </span>
+          <div className="mt-1 flex justify-center gap-[3px]" aria-hidden>
+            {Array.from({ length: n }).map((_, i) => (
+              <span key={i} className="h-2.5 w-2.5 rounded-full border-2 border-[#3B2E5A] bg-[#4CAF50]" />
+            ))}
+          </div>
         </button>
       </Pulse>
     </div>
@@ -105,6 +107,10 @@ function TaggedObject({
 }
 
 const CONFETTI = ["#FFD154", "#FF6B81", "#1EC8CF", "#4CAF50", "#6C4AB6"];
+
+/* the secret code = each toy's dot count, entered smallest to largest:
+   ball 2 → hat 3 → cup 4 → sun 5 (deducible by counting the dots) */
+const CODE = [2, 3, 4, 5];
 
 export default function Level45({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const [entered, setEntered] = useState<number[]>([]);
@@ -115,13 +121,13 @@ export default function Level45({ lang, solved, onSolved, onMistake, onProgress,
 
   const tapTag = (n: number) => {
     if (solved || done) return;
-    const expected = entered.length + 1;
+    const expected = CODE[entered.length];
     if (n !== expected) {
       setEntered([]);
       setFlash(true);
       setShakeKey((k) => k + 1);
       sfx.shake();
-      onMistake({ fa: "از کوچک به بزرگ مرتب کن!", en: "Order them small to big!" });
+      onMistake({ fa: "نقطه‌ها رو بشمار و از کوچک به بزرگ بزن!", en: "Count the dots and tap them smallest to largest!" });
       window.setTimeout(() => setFlash(false), 700);
       return;
     }
@@ -129,7 +135,7 @@ export default function Level45({ lang, solved, onSolved, onMistake, onProgress,
     setEntered(next);
     sfx.pop();
     onProgress(0.25 * next.length);
-    if (next.length === 4) {
+    if (next.length === CODE.length) {
       setDone(true);
       onProgress(1);
       window.setTimeout(() => {
@@ -142,7 +148,7 @@ export default function Level45({ lang, solved, onSolved, onMistake, onProgress,
     }
   };
 
-  const slots = [1, 2, 3, 4].map((i) => entered[i - 1] ?? null);
+  const slots = CODE.map((_, i) => entered[i] ?? null);
   const hintFor = (step: number) => hintPulse > 0 && !done && entered.length === step;
 
   return (
@@ -154,17 +160,18 @@ export default function Level45({ lang, solved, onSolved, onMistake, onProgress,
         aria-hidden
       />
 
-      {/* tagged toys scattered around (sun=3, ball=1, hat=4, cup=2) */}
-      <TaggedObject n={3} lang={lang} used={entered.includes(3)} hintActive={hintFor(2)} anim="bob 3s ease-in-out infinite" pos="top-[5%] start-[6%] w-[19%]" label={lang === "fa" ? "خورشید، عدد ۳" : "sun, number 3"} onPick={() => tapTag(3)}>
+      {/* tagged toys scattered around — the code is each toy's dot count:
+          sun=5, ball=2, hat=3, cup=4 (tap smallest to largest) */}
+      <TaggedObject n={5} used={entered.includes(5)} hintActive={hintFor(3)} anim="bob 3s ease-in-out infinite" pos="top-[5%] start-[6%] w-[19%]" label={lang === "fa" ? "خورشید، ۵ نقطه" : "sun, 5 dots"} onPick={() => tapTag(5)}>
         <SunSvg className="w-full h-auto" />
       </TaggedObject>
-      <TaggedObject n={1} lang={lang} used={entered.includes(1)} hintActive={hintFor(0)} anim="wobble 3.4s ease-in-out infinite" pos="top-[6%] end-[7%] w-[19%]" label={lang === "fa" ? "توپ، عدد ۱" : "ball, number 1"} onPick={() => tapTag(1)}>
+      <TaggedObject n={2} used={entered.includes(2)} hintActive={hintFor(0)} anim="wobble 3.4s ease-in-out infinite" pos="top-[6%] end-[7%] w-[19%]" label={lang === "fa" ? "توپ، ۲ نقطه" : "ball, 2 dots"} onPick={() => tapTag(2)}>
         <BallSvg className="w-full h-auto" />
       </TaggedObject>
-      <TaggedObject n={4} lang={lang} used={entered.includes(4)} hintActive={hintFor(3)} anim="breathe 3.2s ease-in-out infinite" pos="top-[38%] start-[10%] w-[19%]" label={lang === "fa" ? "کلاه، عدد ۴" : "hat, number 4"} onPick={() => tapTag(4)}>
+      <TaggedObject n={3} used={entered.includes(3)} hintActive={hintFor(1)} anim="breathe 3.2s ease-in-out infinite" pos="top-[38%] start-[10%] w-[19%]" label={lang === "fa" ? "کلاه، ۳ نقطه" : "hat, 3 dots"} onPick={() => tapTag(3)}>
         <HatSvg className="w-full h-auto" />
       </TaggedObject>
-      <TaggedObject n={2} lang={lang} used={entered.includes(2)} hintActive={hintFor(1)} anim="bob 2.8s ease-in-out infinite" pos="top-[40%] end-[9%] w-[20%]" label={lang === "fa" ? "لیوان، عدد ۲" : "cup, number 2"} onPick={() => tapTag(2)}>
+      <TaggedObject n={4} used={entered.includes(4)} hintActive={hintFor(2)} anim="bob 2.8s ease-in-out infinite" pos="top-[40%] end-[9%] w-[20%]" label={lang === "fa" ? "لیوان، ۴ نقطه" : "cup, 4 dots"} onPick={() => tapTag(4)}>
         <CupSvg className="w-full h-auto" />
       </TaggedObject>
 
@@ -207,6 +214,13 @@ export default function Level45({ lang, solved, onSolved, onMistake, onProgress,
                   {v !== null ? num(v, lang) : ""}
                 </div>
               ))}
+            </div>
+            {/* the rule is written right on the lock: count and go ascending */}
+            <div className="mt-[3%] flex items-center justify-center gap-1.5 text-[10px] font-extrabold text-[#FFD154]/90">
+              <svg viewBox="0 0 12 14" className="h-3 w-3" aria-hidden>
+                <path d="M6 12 V3 M2.5 6 L6 2.5 L9.5 6" stroke="#FFD154" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+              {lang === "fa" ? "از کوچک به بزرگ" : "smallest → largest"}
             </div>
           </div>
           {/* treasure glow when open */}

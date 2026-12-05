@@ -90,7 +90,7 @@ export default function Level275({ lang, solved, onSolved, onMistake, onProgress
       <div ref={bayRef} className="absolute" style={{ left: "66%", top: "64%", width: "22%", height: "26%" }} aria-hidden>
         <svg viewBox="0 0 150 90" className="block h-full w-full">
           <rect x="4" y="4" width="142" height="82" rx="10" fill="none" stroke="#FFF7E8" strokeWidth="5" strokeDasharray="12 9" />
-          <text x="26" y="58" fontSize="42" fontWeight="900" fill="#FFF7E8" opacity="0.95">P</text>
+          <text x="75" y="59" textAnchor="middle" fontSize="42" fontWeight="900" fill="#FFF7E8" opacity="0.95">P</text>
         </svg>
       </div>
 

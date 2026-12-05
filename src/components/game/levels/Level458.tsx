@@ -10,9 +10,9 @@ import { num } from "@/lib/game/utils";
 /* «کدام دروازه به آینده می‌رود؟» — compare the current room with the   */
 /* mini-room portholes on each gate and open the one showing the       */
 /* future. Mechanic: Future-State Gate Peek (medium).                  */
-/* SCENE: current room panel on the LEFT (180,250, w 30%): potted      */
+/* SCENE: current room panel on the LEFT (180,269, w 30%): potted      */
 /* plant, wall clock with year tag 1403 (num()), a leaning broom, a    */
-/* small TV. THREE glowing gates on the right (520/650/780, y 250,     */
+/* small TV. THREE glowing gates on the right (520/650/780, y 275,     */
 /* w 16%): each has a round porthole showing a MINI room — gate1 past  */
 /* (wilted plant, year 1390, dust), gate2 present (same as current     */
 /* room), gate3 FUTURE (lush plant, year 1450, cute sweeping robot,    */
@@ -22,7 +22,7 @@ import { num } from "@/lib/game/utils";
 /* Tapping a gate's porthole = tapping the gate (same handler).        */
 /* MISTAKE PATHS: gate1 / gate2 taps (rate-limited).                   */
 /* hintPulse: the three gate windows keep pulsing until solved.        */
-/* KEY LAYOUT: room (180,250) w 30%; gates (520,250)/(650,250)/(780,250)*/
+/* KEY LAYOUT: room (180,269) w 30%; gates (520,275)/(650,275)/(780,275)*/
 /* w 16% each (viewBox 150x190).                                       */
 /* ------------------------------------------------------------------ */
 
@@ -207,7 +207,7 @@ function Gate({
       className="absolute block border-0 bg-transparent p-0"
       style={{
         left: `${pctX(era === 0 ? 520 : era === 1 ? 650 : 780)}%`,
-        top: `${pctY(250)}%`,
+        top: `${pctY(275)}%`,
         width: "16%",
         minWidth: 118,
         aspectRatio: "150 / 190",
@@ -256,8 +256,9 @@ function Gate({
             <MiniRoom era={era} />
           </g>
         </g>
-        {/* year tag under the porthole */}
-        <text x="75" y="73" textAnchor="middle" fill="#C62828" fontSize="13" fontWeight={800} style={{ direction: "ltr" }}>
+        {/* year tag under the porthole — white plate keeps the years clear + readable */}
+        <rect x="45" y="60" width="60" height="19" rx="9" fill="#FFFDF5" stroke={frameDark} strokeWidth="2.5" />
+        <text x="75" y="74.5" textAnchor="middle" fill="#C62828" fontSize="16" fontWeight={800} style={{ direction: "ltr" }}>
           {yearDigits(year, lang)}
         </text>
       </svg>
@@ -371,7 +372,7 @@ export default function Level458({ lang, solved, onSolved, onMistake, onProgress
       </div>
 
       {/* current room panel (left) */}
-      <div className="absolute" style={{ left: `${pctX(180)}%`, top: `${pctY(250)}%`, width: "30%", minWidth: 230, aspectRatio: "270 / 170", transform: "translate(-50%, -50%)", zIndex: 10 }}>
+      <div className="absolute" style={{ left: `${pctX(180)}%`, top: `${pctY(269)}%`, width: "30%", minWidth: 230, aspectRatio: "270 / 170", transform: "translate(-50%, -50%)", zIndex: 10 }}>
         <RoomPanel lang={lang} />
       </div>
 

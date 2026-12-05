@@ -11,8 +11,8 @@ import { Scene, sfx } from "./shared";
 /* "Pick the stopped clock that matches the reported time."            */
 /* Mechanic: Stopped Clock Time Match (easy). A hallway with cream     */
 /* walls + wood floor: TOP-CENTER a cork report board (x 318-582,      */
-/* y 44-148, gold pins) showing «گزارش: ساعت ۵:۰۰» / "Report: 5:00"    */
-/* plus big 5:00 digits. WALL: three big stopped clocks (r ≈ 85) at    */
+/* y 44-148, gold pins) showing big 5:00 digits («۵:۰۰» / "5:00").     */
+/* WALL: three big stopped clocks (r ≈ 85) at    */
 /* (180,250), (450,250), (720,250): Clock A shows 7:30 (hour 225°,     */
 /* minute 180°), Clock B shows 2:15 (hour 67.5°, minute 90°), Clock C  */
 /* shows 5:00 (hour 150°, minute 0° — the match). Tapping clock C →    */
@@ -27,7 +27,6 @@ import { Scene, sfx } from "./shared";
 
 const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
-const CAPTION_STYLE: React.CSSProperties = { textShadow: "0 1px 3px rgba(255,255,255,.65)" };
 const CONFETTI_COLORS = ["#FFD54F", "#7FCB8F", "#F48FB1", "#E8A26B"];
 const CORRECT = 2;
 
@@ -184,9 +183,6 @@ export default function Level409({ lang, solved, onSolved, onMistake, onProgress
         }}
         aria-hidden
       >
-        <p className="text-center text-[.92rem] font-black text-[#4A3660]" style={{ margin: 0, ...CAPTION_STYLE }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "گزارش: ساعت ۵:۰۰" : "Report: 5:00"}
-        </p>
         <p className="text-center font-black text-[#6D4C41]" style={{ margin: 0, fontSize: "1.65rem", lineHeight: 1.15, letterSpacing: "1px" }} dir="ltr">
           {fa ? "۵:۰۰" : "5:00"}
         </p>

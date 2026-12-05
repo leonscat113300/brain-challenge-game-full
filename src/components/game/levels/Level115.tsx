@@ -7,7 +7,9 @@ import { Scene, Pulse, sfx } from "./shared";
 
 /* ------------------------------------------------------------------ */
 /* Level 115 — «مسیر زنبور» / The Bee's Path: guide the bee across a   */
-/* 5×5 grid from its hive corner to the flower, avoiding spider webs.  */
+/* 5×5 grid from its hive corner to the big flower, avoiding spider    */
+/* webs. The bee must first sip the little orange flower in the        */
+/* bottom-right corner — the big flower stays closed until then.       */
 /* Tap adjacent cells to build the path; tap the bee to backtrack.     */
 /* ------------------------------------------------------------------ */
 
@@ -25,6 +27,7 @@ const WEBS: Array<[number, number]> = [
 ];
 const START: Cell = { r: 4, c: 0 };
 const GOAL: Cell = { r: 0, c: 4 };
+const NECTAR: Cell = { r: 4, c: 4 }; // little flower: a required nectar stop before home
 const ROWS = [0, 1, 2, 3, 4];
 const COLS = [0, 1, 2, 3, 4];
 
@@ -61,6 +64,22 @@ function FlowerSvg() {
   );
 }
 
+function NectarSvg({ collected }: { collected: boolean }) {
+  return (
+    <svg viewBox="0 0 70 74" className="h-auto w-full" aria-hidden style={{ opacity: collected ? 0.45 : 1 }}>
+      {/* stem + leaf */}
+      <path d="M35 46 L35 66" stroke="#3B2E5A" strokeWidth="3.4" strokeLinecap="round" />
+      <ellipse cx="19" cy="58" rx="8" ry="4.5" fill="#4CAF50" stroke="#3B2E5A" strokeWidth="2.6" transform="rotate(24 19 58)" />
+      {/* 6 orange petals */}
+      {[0, 60, 120, 180, 240, 300].map((a) => (
+        <ellipse key={a} cx="35" cy="15" rx="8" ry="11.5" fill="#F4933F" stroke="#3B2E5A" strokeWidth="3" transform={`rotate(${a} 35 34)`} />
+      ))}
+      {/* yellow center */}
+      <circle cx="35" cy="34" r="9" fill="#FFD154" stroke="#3B2E5A" strokeWidth="3" />
+    </svg>
+  );
+}
+
 function BeeSvg() {
   return (
     <svg viewBox="0 0 72 64" className="h-auto w-full" aria-hidden>
@@ -90,6 +109,7 @@ function BeeSvg() {
 export default function Level115({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const [path, setPath] = useState<Cell[]>([START]);
   const [won, setWon] = useState(false);
+  const [nectar, setNectar] = useState(false);
   const [hearts, setHearts] = useState(false);
   const [shake, setShake] = useState<{ r: number; c: number; k: number } | null>(null);
   const [wiggle, setWiggle] = useState<{ r: number; c: number; k: number } | null>(null);
@@ -136,10 +156,21 @@ export default function Level115({ lang, solved, onSolved, onMistake, onProgress
         setWiggle((w) => ({ r, c, k: (w && w.r === r && w.c === c ? w.k : 0) + 1 }));
         return;
       }
+      if (r === GOAL.r && c === GOAL.c && !nectar) {
+        /* the big flower stays closed until the bee has sipped the little one */
+        setWiggle((w) => ({ r, c, k: (w && w.r === r && w.c === c ? w.k : 0) + 1 }));
+        sfx.boing();
+        onMistake({ fa: "زنبور باید اول شهد گل کوچک را بخورد!", en: "The bee must sip the little flower first!" });
+        return;
+      }
       const next = [...path, { r, c }];
       setPath(next);
       sfx.pop();
-      onProgress(Math.min(0.85, next.length / 9));
+      if (r === NECTAR.r && c === NECTAR.c) {
+        setNectar(true);
+        sfx.sparkle();
+      }
+      onProgress(Math.min(0.85, next.length / 17));
       if (r === GOAL.r && c === GOAL.c) {
         setWon(true);
         setHearts(true);
@@ -148,13 +179,14 @@ export default function Level115({ lang, solved, onSolved, onMistake, onProgress
         timers.current.push(setTimeout(finish, 1200));
       }
     },
-    [solved, won, path, onMistake, onProgress, finish]
+    [solved, won, path, nectar, onMistake, onProgress, finish]
   );
 
   const reset = useCallback(() => {
     if (solved || won) return;
     sfx.whoosh();
     setPath([START]);
+    setNectar(false);
   }, [solved, won]);
 
   return (
@@ -218,6 +250,7 @@ export default function Level115({ lang, solved, onSolved, onMistake, onProgress
         <div className="grid w-[min(86%,320px)] grid-cols-5 gap-[6px]">
           {ROWS.flatMap((r) => COLS.map((c) => ({ r, c }))).map(({ r, c }) => {
             const goal = r === GOAL.r && c === GOAL.c;
+            const nectarCell = r === NECTAR.r && c === NECTAR.c;
             const idx = path.findIndex((p) => p.r === r && p.c === c);
             const inPath = idx >= 0;
             const isHead = idx === path.length - 1;
@@ -226,6 +259,7 @@ export default function Level115({ lang, solved, onSolved, onMistake, onProgress
             let label: string;
             if (isWeb(r, c)) label = lang === "fa" ? "تار عنکبوت" : "spider web";
             else if (goal) label = lang === "fa" ? "گل" : "flower";
+            else if (nectarCell) label = lang === "fa" ? "گل کوچک" : "little flower";
             else if (isHead) label = lang === "fa" ? "زنبور" : "bee";
             else label = lang === "fa" ? "خانه خالی" : "empty cell";
             return (
@@ -248,12 +282,22 @@ export default function Level115({ lang, solved, onSolved, onMistake, onProgress
                   </div>
                 )}
                 {goal && (
-                  <Pulse active={hintPulse > 0 && !solved && !won} className="flex h-full w-full items-center justify-center">
+                  <Pulse active={hintPulse > 0 && !solved && !won && nectar} className="flex h-full w-full items-center justify-center">
                     <div
                       className="flex w-[80%] items-center justify-center"
                       style={{ animation: won ? "wobble .6s ease-in-out, glow 1.4s ease-in-out infinite" : undefined }}
                     >
                       <FlowerSvg />
+                    </div>
+                  </Pulse>
+                )}
+                {nectarCell && (
+                  <Pulse active={hintPulse > 0 && !solved && !won && !nectar} className="flex h-full w-full items-center justify-center">
+                    <div
+                      className="flex w-[74%] items-center justify-center"
+                      style={{ animation: nectar ? "wobble .6s ease-in-out" : undefined }}
+                    >
+                      <NectarSvg collected={nectar} />
                     </div>
                   </Pulse>
                 )}

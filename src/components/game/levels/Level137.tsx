@@ -73,61 +73,111 @@ function SleeperSvg({
   sleeping: boolean;
   shake: boolean;
 }) {
-  const face = null;
   return (
-    <svg viewBox="0 0 110 100" className="block h-full w-full" aria-hidden style={{ animation: shake ? "shake-hard .45s ease-in-out" : undefined }}>
+    <svg viewBox="0 0 110 110" className="block h-full w-full" aria-hidden style={{ animation: shake ? "shake-hard .45s ease-in-out" : undefined }}>
       {kind === "cat" && (
         <g>
-          <ellipse cx="55" cy="68" rx="32" ry="26" fill="#FFB27A" stroke="#3B2E5A" strokeWidth="4.5" />
-          <circle cx="55" cy="38" r="22" fill="#FFC494" stroke="#3B2E5A" strokeWidth="4.5" />
-          <path d="M38 24 L42 8 L52 20 Z M72 20 L82 8 L86 24 Z" fill="#FFC494" stroke="#3B2E5A" strokeWidth="3.4" strokeLinejoin="round" />
+          {/* outlined tail */}
+          <path d="M86 78 Q104 72 98 52" fill="none" stroke="#3B2E5A" strokeWidth="7" strokeLinecap="round" />
+          <path d="M86 78 Q101 72 96 54" fill="none" stroke="#FFB27A" strokeWidth="3.2" strokeLinecap="round" />
+          {/* body + belly */}
+          <ellipse cx="55" cy="72" rx="30" ry="24" fill="#FFB27A" stroke="#3B2E5A" strokeWidth="4.5" />
+          <ellipse cx="55" cy="78" rx="17" ry="13" fill="#FFC494" />
+          {/* ears (behind head) */}
+          <path d="M34 26 L30 6 L50 18 Z" fill="#FFC494" stroke="#3B2E5A" strokeWidth="3.4" strokeLinejoin="round" />
+          <path d="M76 26 L80 6 L60 18 Z" fill="#FFC494" stroke="#3B2E5A" strokeWidth="3.4" strokeLinejoin="round" />
+          <path d="M37 20 L35 11 L45 17 Z" fill="#FF6B81" opacity="0.5" />
+          <path d="M73 20 L75 11 L65 17 Z" fill="#FF6B81" opacity="0.5" />
+          {/* head */}
+          <circle cx="55" cy="40" r="21" fill="#FFC494" stroke="#3B2E5A" strokeWidth="4.5" />
+          {/* paws */}
+          <ellipse cx="40" cy="94" rx="7" ry="4" fill="#FFC494" stroke="#3B2E5A" strokeWidth="3" />
+          <ellipse cx="70" cy="94" rx="7" ry="4" fill="#FFC494" stroke="#3B2E5A" strokeWidth="3" />
+          {/* face */}
           {sleeping ? (
             <>
-              <path d="M44 36 Q49 41 54 36" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
-              <path d="M60 36 Q65 41 70 36" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+              <path d="M42 38 Q47 43 52 38" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+              <path d="M58 38 Q63 43 68 38" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
             </>
           ) : (
             <>
-              <circle cx="47" cy="36" r="3.4" fill="#3B2E5A" />
-              <circle cx="65" cy="36" r="3.4" fill="#3B2E5A" />
+              <circle cx="47" cy="38" r="3.4" fill="#3B2E5A" />
+              <circle cx="63" cy="38" r="3.4" fill="#3B2E5A" />
             </>
           )}
-          <path d="M50 46 Q55 50 60 46" fill="none" stroke="#3B2E5A" strokeWidth="2.8" strokeLinecap="round" />
-          <path d="M88 78 Q102 72 98 58" fill="none" stroke="#3B2E5A" strokeWidth="4.5" strokeLinecap="round" />
+          <path d="M52 46 L58 46 L55 49.5 Z" fill="#FF6B81" stroke="#3B2E5A" strokeWidth="1.8" strokeLinejoin="round" />
+          <path d="M50 53 Q52.5 55.5 55 53 Q57.5 55.5 60 53" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          {/* whiskers */}
+          <path d="M36 42 L26 40 M36 47 L27 48" stroke="#3B2E5A" strokeWidth="2.2" strokeLinecap="round" />
+          <path d="M74 42 L84 40 M74 47 L83 48" stroke="#3B2E5A" strokeWidth="2.2" strokeLinecap="round" />
         </g>
       )}
       {kind === "rabbit" && (
         <g>
-          <ellipse cx="44" cy="24" rx="9" ry="24" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4" transform="rotate(-8 44 24)" />
-          <ellipse cx="64" cy="24" rx="9" ry="24" fill="#FFE9EF" stroke="#3B2E5A" strokeWidth="4" transform="rotate(10 64 24)" />
-          <circle cx="54" cy="56" r="24" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4.5" />
+          {/* ears with pink inner */}
+          <ellipse cx="44" cy="28" rx="10" ry="25" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4" transform="rotate(-10 44 28)" />
+          <ellipse cx="44" cy="28" rx="4.5" ry="16" fill="#FFB3C1" opacity="0.75" transform="rotate(-10 44 28)" />
+          <ellipse cx="66" cy="28" rx="10" ry="25" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4" transform="rotate(12 66 28)" />
+          <ellipse cx="66" cy="28" rx="4.5" ry="16" fill="#FFB3C1" opacity="0.75" transform="rotate(12 66 28)" />
+          {/* tail puff (behind body) */}
+          <circle cx="84" cy="92" r="8" fill="#DCDCE6" stroke="#3B2E5A" strokeWidth="3" />
+          {/* body */}
+          <ellipse cx="55" cy="90" rx="25" ry="18" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4.5" />
+          {/* head */}
+          <circle cx="55" cy="60" r="22" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="4.5" />
+          {/* paws */}
+          <ellipse cx="43" cy="104" rx="6.5" ry="3.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" />
+          <ellipse cx="67" cy="104" rx="6.5" ry="3.5" fill="#FAFAFA" stroke="#3B2E5A" strokeWidth="3" />
+          {/* face */}
           {sleeping ? (
             <>
-              <path d="M44 52 Q49 57 54 52" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
-              <path d="M58 52 Q63 57 68 52" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+              <path d="M42 56 Q47 61 52 56" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+              <path d="M58 56 Q63 61 68 56" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
             </>
           ) : (
             <>
-              <circle cx="46" cy="52" r="3.4" fill="#3B2E5A" />
-              <circle cx="62" cy="52" r="3.4" fill="#3B2E5A" />
+              <circle cx="47" cy="56" r="3.4" fill="#3B2E5A" />
+              <circle cx="63" cy="56" r="3.4" fill="#3B2E5A" />
             </>
           )}
-          <path d="M50 64 Q54 68 58 64" fill="none" stroke="#3B2E5A" strokeWidth="2.8" strokeLinecap="round" />
+          <path d="M51 64 L59 64 L55 69 Z" fill="#FF6B81" stroke="#3B2E5A" strokeWidth="1.8" strokeLinejoin="round" />
+          <path d="M49 73 Q51.5 75.5 55 73 Q58.5 75.5 61 73" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          {/* whiskers */}
+          <path d="M34 62 L24 60 M34 67 L25 69" stroke="#3B2E5A" strokeWidth="2.2" strokeLinecap="round" />
+          <path d="M76 62 L86 60 M76 67 L85 69" stroke="#3B2E5A" strokeWidth="2.2" strokeLinecap="round" />
         </g>
       )}
       {kind === "hedgehog" && (
         <g>
-          <path d="M22 70 Q28 34 62 32 Q92 32 96 66 Q96 74 88 76 L30 76 Q22 76 22 70 Z" fill="#B98A5E" stroke="#3B2E5A" strokeWidth="4.5" strokeLinejoin="round" />
-          <path d="M34 44 L44 38 M52 36 L58 30 M72 36 L78 32 M84 44 L92 42" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
-          <circle cx="84" cy="60" r="16" fill="#E8C9A0" stroke="#3B2E5A" strokeWidth="4" />
+          {/* spiky quill coat */}
+          <path
+            d="M16 84 Q12 66 22 52 L16 38 L32 46 L36 28 L50 42 L58 22 L68 40 L80 26 L86 44 L100 38 L94 54 Q102 68 96 84 Q96 90 88 90 L24 90 Q16 90 16 84 Z"
+            fill="#B98A5E"
+            stroke="#3B2E5A"
+            strokeWidth="4.5"
+            strokeLinejoin="round"
+          />
+          {/* quill strokes */}
+          <path d="M38 54 L46 44 M56 50 L62 40 M74 52 L82 44" stroke="#8C5A2B" strokeWidth="3" strokeLinecap="round" />
+          {/* feet */}
+          <ellipse cx="42" cy="96" rx="7" ry="4" fill="#E8C9A0" stroke="#3B2E5A" strokeWidth="3" />
+          <ellipse cx="62" cy="96" rx="7" ry="4" fill="#E8C9A0" stroke="#3B2E5A" strokeWidth="3" />
+          {/* face */}
+          <ellipse cx="76" cy="66" rx="20" ry="18" fill="#E8C9A0" stroke="#3B2E5A" strokeWidth="4" />
           {sleeping ? (
-            <path d="M78 58 Q82 62 86 58" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+            <>
+              <path d="M62 62 Q66 66 70 62" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+              <path d="M76 62 Q80 66 84 62" fill="none" stroke="#3B2E5A" strokeWidth="3" strokeLinecap="round" />
+            </>
           ) : (
-            <circle cx="82" cy="58" r="3.4" fill="#3B2E5A" />
+            <>
+              <circle cx="66" cy="61" r="3.2" fill="#3B2E5A" />
+              <circle cx="80" cy="61" r="3.2" fill="#3B2E5A" />
+            </>
           )}
-          <circle cx="90" cy="58" r="3.4" fill="#3B2E5A" opacity={sleeping ? 0.25 : 1} />
-          <circle cx="90" cy="66" r="3" fill="#3B2E5A" />
-          {face}
+          <circle cx="92" cy="64" r="3.6" fill="#3B2E5A" />
+          <path d="M84 74 Q88 77 92 74" fill="none" stroke="#3B2E5A" strokeWidth="2.4" strokeLinecap="round" />
+          <circle cx="60" cy="70" r="3.5" fill="#FFB3C1" opacity="0.7" />
         </g>
       )}
     </svg>

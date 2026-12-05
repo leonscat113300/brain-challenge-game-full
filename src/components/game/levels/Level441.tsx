@@ -37,13 +37,35 @@ const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#8D6E63", "#7CB56B"];
 
+function LeafArt() {
+  /* one cute flat leaf: complete pointed shape, clean outline, edge shading + vein */
+  return (
+    <g>
+      <path
+        d="M 0 0 C -10.5 -9 -12.5 -23 0 -36 C 12.5 -23 10.5 -9 0 0 Z"
+        fill="#7CB56B"
+        stroke="#5E9150"
+        strokeWidth="2.6"
+        strokeLinejoin="round"
+      />
+      <path d="M 0 -2 C -8 -10 -9 -20 -1.5 -31 C -6.5 -21 -6 -12 0 -2 Z" fill="#6AA65C" />
+      <path d="M 0 -5 L 0 -29" fill="none" stroke="#5E9150" strokeWidth="1.8" strokeLinecap="round" opacity="0.6" />
+    </g>
+  );
+}
+
 function PlantArt() {
   return (
-    <svg viewBox="0 0 60 70" className="block h-full w-full" aria-hidden>
-      <g fill="#7CB56B" stroke="#5E9150" strokeWidth="2.5">
-        <ellipse cx="30" cy="18" rx="11" ry="14" />
-        <ellipse cx="15" cy="28" rx="8" ry="11" transform="rotate(-25 15 28)" />
-        <ellipse cx="45" cy="28" rx="8" ry="11" transform="rotate(25 45 28)" />
+    <svg width={60} height={70} viewBox="0 0 60 70" className="block" aria-hidden>
+      {/* three lush leaves (left, right, center) */}
+      <g transform="translate(26 47) rotate(-36) scale(0.8)">
+        <LeafArt />
+      </g>
+      <g transform="translate(34 47) rotate(36) scale(0.8)">
+        <LeafArt />
+      </g>
+      <g transform="translate(30 47)">
+        <LeafArt />
       </g>
       <path d="M 18 44 L 42 44 L 38 66 L 22 66 Z" fill="#C98A65" stroke="#9C6B4A" strokeWidth="2.5" />
     </svg>

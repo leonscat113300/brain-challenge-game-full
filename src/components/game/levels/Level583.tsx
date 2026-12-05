@@ -138,16 +138,26 @@ function tileArt(i: number): React.ReactNode {
     );
   }
   if (i === 5) {
-    // snail — spiral shell, eye stalks on the LEFT (asymmetric)
+    // snail — true spiral shell, smooth body, eye-stalk antennae on the LEFT (asymmetric)
     return (
       <g>
-        <path d="M18,74 L18,64 Q24,58 32,62 L74,62 Q84,62 84,70 Q84,76 76,76 L24,76 Z" fill="#9CCC65" stroke="#689F38" strokeWidth="3" strokeLinejoin="round" />
-        <circle cx="34" cy="40" r="21" fill="#E0A62B" stroke="#A9713B" strokeWidth="3.5" />
-        <path d="M34,40 m0,-13 a13,13 0 0 1 11,6.5 a13,13 0 0 1 -1,14 a13,13 0 0 1 -14,5 a13,13 0 0 1 -8,-11" fill="none" stroke="#A9713B" strokeWidth="3" strokeLinecap="round" />
-        <path d="M20,62 Q14,52 16,42" fill="none" stroke="#689F38" strokeWidth="4" strokeLinecap="round" />
-        <path d="M28,62 Q26,52 30,44" fill="none" stroke="#689F38" strokeWidth="4" strokeLinecap="round" />
-        <circle cx="15" cy="40" r="4" fill="#2E1A12" />
-        <circle cx="30" cy="42" r="4" fill="#2E1A12" />
+        {/* foot */}
+        <path d="M 26,62 L 80,62 Q 90,62 90,70 Q 90,78 80,78 L 26,78 Q 16,78 16,70 Q 16,62 26,62 Z" fill="#9CCC65" stroke="#689F38" strokeWidth="3" strokeLinejoin="round" />
+        {/* antennae with rounded tip-eyes */}
+        <path d="M 20,36 Q 14,26 12,19" fill="none" stroke="#689F38" strokeWidth="4" strokeLinecap="round" />
+        <path d="M 32,34 Q 32,23 28,16" fill="none" stroke="#689F38" strokeWidth="4" strokeLinecap="round" />
+        <circle cx="12" cy="17" r="4.5" fill="#2E1A12" stroke="#689F38" strokeWidth="1.5" />
+        <circle cx="28" cy="14" r="4.5" fill="#2E1A12" stroke="#689F38" strokeWidth="1.5" />
+        <circle cx="13.5" cy="15.5" r="1.3" fill="#FFF" />
+        <circle cx="29.5" cy="12.5" r="1.3" fill="#FFF" />
+        {/* shell with true inward spiral */}
+        <circle cx="62" cy="44" r="23" fill="#E0A62B" stroke="#A9713B" strokeWidth="3.5" />
+        <path d="M 40,44 A 19.5,19.5 0 0 1 79,44 A 14.5,14.5 0 0 1 50,44 A 10,10 0 0 1 70,44 A 6.5,6.5 0 0 1 57,44 A 4,4 0 0 1 65,44" fill="none" stroke="#A9713B" strokeWidth="3" strokeLinecap="round" />
+        {/* head */}
+        <circle cx="26" cy="46" r="16" fill="#9CCC65" stroke="#689F38" strokeWidth="3" />
+        {/* smile + blush */}
+        <path d="M 19,50 Q 24,55 29,50" fill="none" stroke="#5E3A1C" strokeWidth="2.5" strokeLinecap="round" />
+        <circle cx="15" cy="47" r="3" fill="#F2A9A0" opacity="0.7" />
       </g>
     );
   }

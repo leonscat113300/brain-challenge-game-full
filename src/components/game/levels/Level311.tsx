@@ -6,14 +6,14 @@ import { Scene, sfx, useDragMove, overElement, type DragState } from "./shared";
 
 /* ------------------------------------------------------------------ */
 /* Level 311 — The Alien Message. DOCX: پیام بیگانگان رمزگذاری شده        */
-/* است / نمادهای روی صفحه را با جدول رمز کنار دستگاه تطبیق بده.          */
+/* است / نمادهای روی صفحه را با برچسب‌های هم‌شکل تطبیق بده.               */
 /* (رمزگشایی) The alien screen shows three glyphs in order: moon,      */
-/* star, comet. The code table beside the device translates each glyph */
-/* into an object tag. Drag the star/moon/comet tags into the three    */
-/* slots under the screen in glyph order; all correct → screen decodes */
-/* with a friendly alien → win. Wrong slot → teaching mistake.          */
-/* Differs from L271 (letter match) and L312 (color keypad): a legend-  */
-/* based translation mapping with draggable token slots.                */
+/* star, comet — each glyph is the same shape as its matching object.   */
+/* Drag the star/moon/comet tags (labeled with their names) into the    */
+/* three slots under the screen in glyph order; all correct → screen    */
+/* decodes with a friendly alien → win. Wrong slot → teaching mistake.  */
+/* Differs from L271 (letter match) and L312 (color keypad): shape-     */
+/* matching translation mapping with draggable token slots.             */
 /* ------------------------------------------------------------------ */
 
 type TagKind = "moon" | "star" | "comet";
@@ -115,8 +115,8 @@ export default function Level311({ lang, solved, onSolved, onMistake, onProgress
       sfx.fail();
       api.reset();
       onMistake({
-        fa: "جدول رمز را نگاه کن؛ این خانه نماد دیگری می‌خواهد!",
-        en: "Check the code table; this slot needs a different glyph!",
+        fa: "به شکل نماد دقت کن؛ این خانه نماد دیگری می‌خواهد!",
+        en: "Look at the glyph shape; this slot needs a different one!",
       });
       return;
     }
@@ -168,8 +168,9 @@ export default function Level311({ lang, solved, onSolved, onMistake, onProgress
         </svg>
       ))}
 
-      {/* alien device */}
-      <div className="absolute" style={{ left: "4%", top: "6%", width: "50%", height: "66%", background: "#33295A", borderRadius: 18, border: "4px solid #7E57C2", boxShadow: "0 6px 0 rgba(0,0,0,0.25)" }}>
+      {/* alien device (fills the row since the old legend table was removed —
+          glyphs and tags share the same shapes, so matching needs no table) */}
+      <div className="absolute" style={{ left: "4%", top: "6%", width: "92%", height: "66%", background: "#33295A", borderRadius: 18, border: "4px solid #7E57C2", boxShadow: "0 6px 0 rgba(0,0,0,0.25)" }}>
         {/* screen */}
         <div
           className="absolute"
@@ -233,31 +234,6 @@ export default function Level311({ lang, solved, onSolved, onMistake, onProgress
                   <TagIcon kind={filled[i]!} />
                 </div>
               )}
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* code table */}
-      <div className="absolute" style={{ left: "58%", top: "6%", width: "38%", height: "66%", background: "#FFF8E6", borderRadius: 18, border: "4px solid #8A6D1C" }}>
-        <p className="px-3 pt-2 text-center text-xs font-black" style={{ color: "#4A3660" }} aria-hidden>
-          {fa ? "جدول رمز" : "Code Table"}
-        </p>
-        <div className="flex flex-col justify-center gap-1 px-3" style={{ height: "78%" }}>
-          {(["moon", "star", "comet"] as TagKind[]).map((k) => (
-            <div key={k} className="flex items-center gap-2" style={{ background: "#FFF", borderRadius: 10, border: "2px solid #E6B84C", padding: "3% 5%" }}>
-              <div style={{ width: "20%" }} aria-hidden>
-                <Glyph kind={k} />
-              </div>
-              <span className="text-sm font-black" style={{ color: "#8A6D1C" }} aria-hidden>
-                =
-              </span>
-              <div style={{ width: "20%" }} aria-hidden>
-                <TagIcon kind={k} />
-              </div>
-              <span className="text-[11px] font-black" style={{ color: "#4A3660" }} aria-hidden>
-                {fa ? TAG_LABEL[k].fa : TAG_LABEL[k].en}
-              </span>
             </div>
           ))}
         </div>

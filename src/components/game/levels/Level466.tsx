@@ -14,7 +14,7 @@ import { Scene, sfx } from "./shared";
 /* grain loop), bottom pile. Valve wheel AT THE NECK (450,222): small  */
 /* round wheel with cross handle + urgent red glow. Header text        */
 /* (450,62): «اینجا ۱ دقیقه = ۱ ساعت!» warning color. Speed gauge      */
-/* right side (750,225): needle pointing at red zone; labels           */
+/* right side (750,238): needle pointing at red zone; labels           */
 /* «تند»/"FAST" top, «آرام»/"CALM" bottom (green zone).                */
 /* INTERACTION: tap valve wheel → taps+1 (max 3): stream shrinks (CSS  */
 /* scaleX/opacity), needle animates toward green, sfx.click,           */
@@ -24,7 +24,7 @@ import { Scene, sfx } from "./shared";
 /* «دریچهٔ گردن را بزن، نه بدنه را!» + onMistake (rate-limited).        */
 /* hintPulse: 1→glow header text; 2→glow valve wheel; 3→valve pulse +  */
 /* gauge glow.                                                         */
-/* KEY LAYOUT: hourglass (450,225), valve (450,222), gauge (750,225),  */
+/* KEY LAYOUT: hourglass (450,225), valve (450,222), gauge (750,238),  */
 /* header (450,62).                                                    */
 /* ------------------------------------------------------------------ */
 
@@ -202,9 +202,9 @@ export default function Level466({ lang, solved, onSolved, onMistake, onProgress
         aria-label={fa ? "نشانگر سرعت" : "speed gauge"}
         style={{
           left: `${pctX(750)}%`,
-          top: `${pctY(225)}%`,
-          width: "10%",
-          minWidth: 84,
+          top: `${pctY(238)}%`,
+          width: "9%",
+          minWidth: 78,
           transform: "translate(-50%, -50%)",
           zIndex: 16,
           animation: hlGauge ? `l466-hint 1.1s ease-in-out ${hintPulse}` : undefined,

@@ -6,14 +6,15 @@ import { Scene, sfx } from "./shared";
 
 /* ------------------------------------------------------------------ */
 /* Level 491 — The Darkness Gate («دروازهٔ تاریکی»). A space gate is    */
-/* hidden in a lit room (barely visible, opacity .14). Three ceiling   */
-/* lamps are controlled by a three-rocker wall switch panel; every     */
-/* switched-off lamp darkens the room (overlay +0.27), and with all    */
-/* three off the room goes nearly black, the gate starts glowing cyan  */
+/* hidden in a lit room (barely visible, opacity .14). Five ceiling    */
+/* lamps are controlled by a five-rocker wall switch panel; every      */
+/* switched-off lamp darkens the room (overlay +0.168), and with all   */
+/* five off the room goes nearly black, the gate starts glowing cyan   */
 /* and little sparkles gather around it.                               */
 /* Mechanic: Lights-Out Gate Reveal (easy).                            */
-/* SCENE: dusk-blue room (#1E2430); lamps at (230,95) (450,95)         */
-/* (670,95) w11%; switch panel at (450,392); outlined arch gate at     */
+/* SCENE: dusk-blue room (#1E2430); lamps at (115,95) (283,95)         */
+/* (451,95) (619,95) (787,95) w11%; switch panel at (450,392);         */
+/* outlined arch gate at                                               */
 /* (650,240) w16%; small waiting character at (300,330) w8%.           */
 /* INTERACTION: tap a rocker to toggle its lamp (switches stay live,   */
 /* lamps can be re-lit and the gate hides again). While dark, tapping  */
@@ -29,9 +30,11 @@ const pctX = (x: number) => (x / 900) * 96 + 2;
 const pctY = (y: number) => (y / 460) * 82 + 2;
 const CONFETTI_COLORS = ["#FFD154", "#F48FB1", "#CE93D8", "#7CB56B", "#90CAF9"];
 const LAMPS = [
-  { x: 230, y: 95 },
-  { x: 450, y: 95 },
-  { x: 670, y: 95 },
+  { x: 115, y: 95 },
+  { x: 283, y: 95 },
+  { x: 451, y: 95 },
+  { x: 619, y: 95 },
+  { x: 787, y: 95 },
 ];
 const GATE = { x: 650, y: 240 };
 const CHAR_HOME: [number, number] = [300, 330];
@@ -117,7 +120,7 @@ function Sparkle({ x, y, d }: { x: number; y: number; d: number }) {
 export default function Level491({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const fa = lang === "fa";
   const num = (n: number) => (fa ? String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[+d]) : String(n));
-  const [lampsOff, setLampsOff] = useState<boolean[]>(() => (solved ? [true, true, true] : [false, false, false]));
+  const [lampsOff, setLampsOff] = useState<boolean[]>(() => (solved ? [true, true, true, true, true] : [false, false, false, false, false]));
   const [gateOpen, setGateOpen] = useState(() => solved);
   const [charPos, setCharPos] = useState<[number, number]>(() => (solved ? [...CHAR_THROUGH] : [...CHAR_HOME]));
   const [charGone, setCharGone] = useState(() => solved);
@@ -160,7 +163,7 @@ export default function Level491({ lang, solved, onSolved, onMistake, onProgress
   }
 
   const offCount = lampsOff.filter(Boolean).length;
-  const fullDark = offCount === 3;
+  const fullDark = offCount === 5;
 
   function toggleLamp(k: number) {
     if (solved || celebrate || winRef.current) return;
@@ -191,7 +194,7 @@ export default function Level491({ lang, solved, onSolved, onMistake, onProgress
   }
 
   const frozen = solved || celebrate;
-  const darkAlpha = fullDark ? 0.84 : 0.27 * offCount;
+  const darkAlpha = fullDark ? 0.84 : 0.168 * offCount;
   const hlGateFaint = hintPulse === 1 && !frozen;
   const hlPanel = hintPulse === 2 && !frozen;
   const hlGateStrong = hintPulse >= 3 && !frozen;
@@ -234,7 +237,7 @@ export default function Level491({ lang, solved, onSolved, onMistake, onProgress
             left: `${pctX(lp.x)}%`,
             top: `${pctY(lp.y)}%`,
             width: "11%",
-            minWidth: 78,
+            minWidth: 60,
             aspectRatio: "110 / 190",
             transform: "translate(-50%, -50%)",
             zIndex: 12,
@@ -325,7 +328,7 @@ export default function Level491({ lang, solved, onSolved, onMistake, onProgress
           borderRadius: 20,
           display: "flex",
           justifyContent: "center",
-          gap: "10%",
+          gap: "4%",
           padding: "2.2% 3%",
           boxShadow: "0 3px 8px rgba(0,0,0,.4)",
           animation: hlPanel ? `l491-hint 1.1s ease-in-out ${hintPulse}` : undefined,
@@ -339,7 +342,7 @@ export default function Level491({ lang, solved, onSolved, onMistake, onProgress
             aria-pressed={!off}
             onClick={() => toggleLamp(k)}
             style={{
-              width: "17%",
+              width: "15%",
               minWidth: 26,
               aspectRatio: "30 / 56",
               background: "#1B222E",

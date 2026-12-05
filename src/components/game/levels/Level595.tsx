@@ -15,7 +15,7 @@ import { Scene, sfx } from "./shared";
 /* is a flat wizard: plum robe #9A2C69, tall pointed hat with a gold   */
 /* star, white beard, tiny round glasses, one arm raised toward the    */
 /* bubbles. A speech bubble beside him carries the SHORT riddle text.  */
-/* Three thought bubbles float on the right column (x≈640, y           */
+/* Three thought bubbles float on the right column (x≈710, y          */
 /* 120/220/320): gold coin stack + «سکه», orange megaphone + «خبر»,    */
 /* and the CORRECT gold padlock + «راز».                               */
 /* Tap a wrong bubble → it pops and shows a mini demo panel inside     */
@@ -223,7 +223,7 @@ export default function Level595({ lang, solved, onSolved, onMistake, onProgress
             key={`bb${b.key}`}
             className="absolute"
             style={{
-              left: `${pctX(640)}%`,
+              left: `${pctX(710)}%`,
               top: `${pctY(b.y)}%`,
               width: "18%",
               transform: "translate(-50%, -50%)",
