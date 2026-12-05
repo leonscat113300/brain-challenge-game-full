@@ -367,8 +367,8 @@ export default function Level487({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#C9BCE8]" style={{ textShadow: "0 1px 3px rgba(8,4,20,.9)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "زمان پرتاب هر سیاره را تنظیم کردم؛ هر سه هم‌زمان روی خط طلایی ایستادند."
-              : "I tuned each planet's launch timing; all three stopped on the golden line together."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

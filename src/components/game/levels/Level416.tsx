@@ -367,8 +367,8 @@ export default function Level416({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {done
             ? fa
-              ? "مسیر فرار پیدا شد: دریچهٔ سقف! 🪜✨"
-              : "Escape route found: the roof hatch! 🪜✨"
+              ? ""
+              : ""
             : hatchOpen
               ? fa
                 ? "دریچهٔ سقف باز شد و نور بیرون می‌زند!"

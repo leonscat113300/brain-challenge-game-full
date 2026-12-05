@@ -369,8 +369,8 @@ export default function Level485({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E3C9A2]" style={{ textShadow: "0 1px 3px rgba(10,5,10,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "قطعهٔ عدد گم‌شده را یافتم و در جای خالی صفحه گذاشتم؛ ساعت کامل شد و تیک‌تاک از سر گرفته شد."
-              : "I found the missing number piece and set it into the dial's gap; the clock was whole and ticked again."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

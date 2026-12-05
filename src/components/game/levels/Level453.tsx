@@ -270,8 +270,8 @@ export default function Level453({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "چراغ را جابه‌جا کردم؛ سایهٔ نسخهٔ راست با نور حرکت می‌کرد، پس او نسخهٔ واقعی بود."
-              : "I moved the lamp; the right copy's shadow moved with the light, so he was the real one."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

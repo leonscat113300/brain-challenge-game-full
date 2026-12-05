@@ -367,8 +367,8 @@ export default function Level474({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C2E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "صفحهٔ ساعت را چرخاندم تا عقربه‌ها با اعداد نمایشگر هماهنگ شدند؛ ساعت درست شد."
-              : "I rotated the face until the hands matched the display numbers; the clock was fixed."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

@@ -248,8 +248,8 @@ export default function Level535({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#2E5B33]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "فقط یک بار! بعد از آن دیگر عدد ۲۵ وجود نداشت."
-              : "Just once! After that, the number 25 was gone."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

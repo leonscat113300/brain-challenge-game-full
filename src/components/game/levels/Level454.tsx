@@ -382,8 +382,8 @@ export default function Level454({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "بلیت‌ها را برگرداندم؛ فقط بلیت مسافر دوم تاریخ امروز را داشت و او سوار قطار شد."
-              : "I flipped the tickets; only the second passenger's ticket bore today's date and he boarded the train."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

@@ -326,8 +326,8 @@ export default function Level478({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "نسخه‌ای را انتخاب کردم که آثار فرسودگی متناسب با سن آن داشت؛ نسخهٔ اصلی پیدا شد."
-              : "I picked the version whose wear matched its age; the authentic original was found."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

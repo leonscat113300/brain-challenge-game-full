@@ -407,8 +407,8 @@ export default function Level458({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "اتاق فعلی را با پنجره‌ها سنجیدم؛ دروازهٔ سوم آینده را نشان می‌داد و باز شد."
-              : "I compared the room with the windows; the third gate showed the future and it opened."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

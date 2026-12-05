@@ -384,8 +384,8 @@ export default function Level491({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#AFC3DB]" style={{ textShadow: "0 1px 3px rgba(6,10,20,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "چراغ‌ها را خاموش کردم؛ دروازه در تاریکی درخشید و شخصیت از آن گذشت."
-              : "I switched the lamps off; the gate glowed in the darkness and the character passed through."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

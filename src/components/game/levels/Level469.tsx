@@ -306,8 +306,8 @@ export default function Level469({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#EFE4FA]" style={{ textShadow: "0 1px 3px rgba(10,5,30,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "مدارها را با جابه‌جایی جفت‌ها مرتب کردم؛ سفینه از مدار اشتباه بیرون آمد."
-              : "I ordered the orbits with tap-swaps; the ship broke free of the wrong lane."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

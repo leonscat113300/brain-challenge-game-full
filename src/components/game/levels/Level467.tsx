@@ -493,8 +493,8 @@ export default function Level467({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "وسیله‌ها را بازرسی کردم؛ گوشی هولوگرام فقط در دست شخصیت سوم بود؛ او مسافر آینده بود."
-              : "I inspected the gadgets; only the third character held a hologram phone; he was the visitor."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

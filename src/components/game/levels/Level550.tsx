@@ -385,8 +385,8 @@ export default function Level550({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6d5c00]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "هر سه قفل باز شد؛ دروازهٔ نهایی به رویت باز است!"
-              : "All three locks opened; the final gate is yours!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

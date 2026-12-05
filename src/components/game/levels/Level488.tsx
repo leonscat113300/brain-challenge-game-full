@@ -362,8 +362,8 @@ export default function Level488({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8C99A]" style={{ textShadow: "0 1px 3px rgba(15,8,2,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "عکسی را انتخاب کردم که اشیای قدیمی‌اش با نشان زمان هم‌خوان بود؛ پنجرهٔ گذشته باز شد."
-              : "I chose the photo whose old items matched its time marker; the window to the past opened."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

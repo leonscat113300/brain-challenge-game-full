@@ -467,8 +467,8 @@ export default function Level482({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#CBB8E8]" style={{ textShadow: "0 1px 3px rgba(10,5,30,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "سرعت سیارهٔ سریع‌تر را با نوار کنترل کاهش دادم تا با سیارهٔ دیگر هماهنگ شد."
-              : "I reduced the faster planet's speed with the control bar until it synced with the other."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

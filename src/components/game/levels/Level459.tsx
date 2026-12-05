@@ -287,8 +287,8 @@ export default function Level459({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "چراغ را به گوشهٔ صحنه کشیدم؛ سایه‌ها از هم جدا شدند و هر کدام به صاحبش برگشت."
-              : "I dragged the lamp to the side; the shadows split apart and each returned to its owner."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

@@ -398,8 +398,8 @@ export default function Level522({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "جاده‌ها را قدم‌به‌قدم شمردم؛ جادهٔ موج‌دار با ۶ خانه کوتاه‌ترین بود."
-              : "I counted the roads step by step; the wavy road with 6 cells is the true shortest."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

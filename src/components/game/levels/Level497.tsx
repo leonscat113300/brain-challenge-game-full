@@ -401,8 +401,8 @@ export default function Level497({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DFC8]" style={{ textShadow: "0 1px 3px rgba(20,14,8,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "کلید را از گذشته گرفتم و در اتاق آینده گذاشتم؛ هر دو خوشحال شدند."
-              : "I took the key from the past and placed it in the future room; both heroes cheer."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

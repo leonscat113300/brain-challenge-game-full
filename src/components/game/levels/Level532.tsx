@@ -223,8 +223,8 @@ export default function Level532({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "ماشین شکسته را پیدا کردم؛ نتیجه‌اش با مقدمه‌اش نمی‌خواند!"
-              : "I found the broken machine; its conclusion breaks its premise!"
+              ? ""
+              : ""
             : fa
               ? ""
               : "Run Check to release the ball, then tap the broken machine."}

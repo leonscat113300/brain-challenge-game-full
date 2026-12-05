@@ -308,8 +308,8 @@ export default function Level542({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#2E5B33]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "مهرهٔ I را گذاشتم؛ زنجیرهٔ F تا J کامل شد!"
-              : "The bead I completed the chain F→J!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

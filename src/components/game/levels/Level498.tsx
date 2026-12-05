@@ -401,8 +401,8 @@ export default function Level498({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#BFD8C6]" style={{ textShadow: "0 1px 3px rgba(6,14,10,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "با ذره‌بین نشانه‌ها را پیدا کردم و از مسیر بی‌خطر گذشتم."
-              : "I revealed the signs with the magnifier and crossed the sign-free path."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

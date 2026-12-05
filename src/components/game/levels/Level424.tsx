@@ -422,8 +422,8 @@ export default function Level424({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {done
             ? fa
-              ? "کیف پول در جیب داخلی کت بود! 👛"
-              : "The wallet was in the coat's inner pocket! 👛"
+              ? ""
+              : ""
             : openedCount > 0
               ? fa
                 ? "ادامه بده! جیب‌های دیگر را هم بگرد، حتی جیب‌های داخلی."

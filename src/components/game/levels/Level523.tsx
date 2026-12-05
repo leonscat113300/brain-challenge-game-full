@@ -247,8 +247,8 @@ export default function Level523({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "با شش ریختن، ظرف ۵ لیتری را ۴ لیتری کردم!"
-              : "After six pours, the 5-liter jug held exactly 4!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

@@ -294,8 +294,8 @@ export default function Level518({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "مکعب را باز کردم و هر ۸ گوشه را پیدا کردم؛ فقط گوشه‌ها سه وجه رنگی دارند."
-              : "I exploded the cube and found all 8 corners; only corners have three painted faces."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

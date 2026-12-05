@@ -349,8 +349,8 @@ export default function Level462({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "دو قطعه را در جای خود گذاشتم؛ پل فضایی درخشید و شخصیت از شکاف عبور کرد."
-              : "I placed both pieces in their slots; the space bridge lit up and the character crossed the rift."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

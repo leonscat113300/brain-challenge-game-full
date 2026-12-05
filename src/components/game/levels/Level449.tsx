@@ -379,8 +379,8 @@ export default function Level449({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "فقط مظنون دوم آلابی نداشت، اثر انگشتش روی جعبه بود و از باغ پشتی فرار کرده بود."
-              : "Only suspect 2 had no alibi, matched the print and fled through the back garden."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

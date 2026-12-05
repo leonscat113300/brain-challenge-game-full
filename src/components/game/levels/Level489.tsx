@@ -531,8 +531,8 @@ export default function Level489({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#D9C7F0]" style={{ textShadow: "0 1px 3px rgba(12,4,24,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "کلید را پیش از ری‌ست سر راه شخصیت گذاشتم؛ در چرخهٔ بعد کلید را برداشت و حلقه شکست."
-              : "I placed the key in the character's path before the reset; next cycle they grabbed it and the loop broke."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

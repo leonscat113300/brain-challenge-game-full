@@ -303,8 +303,8 @@ export default function Level434({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {done
             ? fa
-              ? "حرف اول تیترها رمز بودند؛ قفل باز شد! 🔓"
-              : "The headlines' first letters were the code; the lock is open! 🔓"
+              ? ""
+              : ""
             : open
               ? fa
                 ? "قفل باز شد!"

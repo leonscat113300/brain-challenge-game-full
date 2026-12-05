@@ -238,8 +238,8 @@ export default function Level598({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#D9C7A6]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "ستاره با ۷ بار قهرمان تکرار بود!"
-              : "The star led with 7 appearances!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

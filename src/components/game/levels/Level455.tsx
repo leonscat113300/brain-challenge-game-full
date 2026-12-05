@@ -327,8 +327,8 @@ export default function Level455({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "سیاره‌ها را از کوچک به بزرگ در مدارها چیدم؛ دروازهٔ فضایی با درخشش باز شد."
-              : "I sorted the planets small-to-big into the orbits; the space gate flared open."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

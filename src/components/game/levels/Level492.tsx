@@ -391,8 +391,8 @@ export default function Level492({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#B9ABD8]" style={{ textShadow: "0 1px 3px rgba(6,4,16,.9)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "سفینه را با حوصله در مسیر مارپیچ هدایت کردم؛ بدون برخورد به خروجی رسید و پر زد بیرون."
-              : "I steered the ship patiently along the spiral path; it reached the exit without a scratch and burst free."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

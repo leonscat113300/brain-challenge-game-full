@@ -234,8 +234,8 @@ export default function Level539({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#2E5B33]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "میز را کج کردم؛ لیوان سر خورد و آب ریخت!"
-              : "I tilted the table; the glass slid off and spilled!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

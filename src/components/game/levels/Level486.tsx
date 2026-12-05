@@ -327,8 +327,8 @@ export default function Level486({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#C9D6F2]" style={{ textShadow: "0 1px 3px rgba(4,8,20,.9)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "وزنه را به زیر سفینه وصل کردم؛ سفینه بالانس شد و آرام در مسیر خود شناور گشت."
-              : "I clipped the weight under the ship; it balanced and floated gently on course."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

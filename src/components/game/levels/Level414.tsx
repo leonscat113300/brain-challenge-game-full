@@ -399,8 +399,8 @@ export default function Level414({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#FFF8E1]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {done
             ? fa
-              ? "عکس دوربین ادعای مظنون وسط را تأیید کرد!"
-              : "The camera photo confirmed the middle suspect's claim!"
+              ? ""
+              : ""
             : photoSeen
               ? fa
                 ? "حالا ادعاها را با عکس بسنج؛ چه کسی در راهرو بود؟"

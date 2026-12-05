@@ -175,8 +175,8 @@ export default function Level552({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6d5c00]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "آسیابِ خلاف‌جهت را پیدا کردی؛ چشمِ تیزبینی داری!"
-              : "You spotted the counter-rotating pinwheel — sharp eyes!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

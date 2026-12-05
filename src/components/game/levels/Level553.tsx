@@ -274,12 +274,12 @@ export default function Level553({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#4A2C6D]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "گودال هرچه بیشتر ازش برداری، بزرگ‌تر می‌شود!"
-              : "A hole only grows the more you take from it!"
+              ? ""
+              : ""
             : done
               ? fa
-                ? "دیدی؟ هرچه از گودال برداری، بزرگ‌تر می‌شود!"
-                : "See? The more you take from the hole, the bigger it gets!"
+                ? ""
+                : ""
               : fa
                 ? ""
                 : ""}

@@ -437,8 +437,8 @@ export default function Level465({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E7DDF5]" style={{ ...CAPTION_STYLE, textShadow: "0 1px 3px rgba(0,0,0,.5)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "دور ستاره یک دایرهٔ کامل کشیدم؛ مدار قفل شد و سیاره از سقوط نجات پیدا کرد."
-              : "I drew a full circle around the star; the orbit locked and the planet was saved from falling."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

@@ -338,8 +338,8 @@ export default function Level432({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {done
             ? fa
-              ? "وزن جعبهٔ دوم با برچسبش نمی‌خواند؛ مدرک همان‌جا بود! 📦💎"
-              : "Box 2's weight disagreed with its label; the evidence was inside! 📦💎"
+              ? ""
+              : ""
             : opened
               ? fa
                 ? "آفرین! جعبهٔ مشکوک همان جعبهٔ وسطی بود."

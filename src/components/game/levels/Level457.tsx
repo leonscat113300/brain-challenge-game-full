@@ -302,8 +302,8 @@ export default function Level457({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "ساعت شنی را نیم‌دور چرخاندم؛ شن ریخت و زمان درست حرکت کرد."
-              : "I gave the hourglass its half turn; the sand poured and time flowed right again."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

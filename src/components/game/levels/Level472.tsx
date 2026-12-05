@@ -452,8 +452,8 @@ export default function Level472({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#33566E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "ساعت را کنار قطره بردم و زمان را روشن کردم؛ قطره افتاد، سطل پر شد و زمان جاری شد."
-              : "I brought the clock beside the droplet and started time; the droplet fell, the bucket filled and time flowed again."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

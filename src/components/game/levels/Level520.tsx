@@ -342,8 +342,8 @@ export default function Level520({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "حرف‌های هر واژه را شمردم؛ طناب واژهٔ متفاوت را بریدم."
-              : "I counted every word's letters; I cut the odd word's rope."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

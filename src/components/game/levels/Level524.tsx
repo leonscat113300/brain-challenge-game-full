@@ -283,8 +283,8 @@ export default function Level524({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "۱۲:۰۰ منهای ۱۰:۱۰ می‌شود ۱:۵۰؛ آینه برق زد و ساعت واقعی پیدا شد!"
-              : "12:00 minus 10:10 is 1:50; the mirror cleared and the real clock appeared!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

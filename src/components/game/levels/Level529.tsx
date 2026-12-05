@@ -333,8 +333,8 @@ export default function Level529({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "۵ و ۸ را در ماشین جمع گذاشتم؛ ۱۳ در دنباله نشست!"
-              : "I fed 5 and 8 into the sum machine; 13 completed the trail!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

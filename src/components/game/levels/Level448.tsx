@@ -288,8 +288,8 @@ export default function Level448({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "الگوی زیگزاگ و پاشنهٔ دایره‌ای فقط با کفش مظنون دوم یکی بود."
-              : "The zigzag pattern and round heel matched only the second suspect's shoe."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

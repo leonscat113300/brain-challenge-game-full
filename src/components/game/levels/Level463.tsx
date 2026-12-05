@@ -301,8 +301,8 @@ export default function Level463({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "عقربه‌ها را با نمایشگر سنجیدم؛ فقط عقربهٔ سمت راست ساعت ۳:۰۰ را نشان می‌داد."
-              : "I compared the hands with the display; only the right-hand one matched 03:00."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

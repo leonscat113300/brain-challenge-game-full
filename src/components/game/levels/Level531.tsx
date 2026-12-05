@@ -218,8 +218,8 @@ export default function Level531({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "جعبهٔ کم‌حرکت سنگین‌ترین بود!"
-              : "The least-moving box was the heaviest!"
+              ? ""
+              : ""
             : fa
               ? "جعبهٔ سبک‌تر با همان نیرو دورتر می‌لغزد."
               : "With the same push, the lighter box slides farther."}

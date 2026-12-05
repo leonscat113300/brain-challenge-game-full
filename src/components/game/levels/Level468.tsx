@@ -382,8 +382,8 @@ export default function Level468({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#5B4470]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "کریستال‌ها را در جایگاه‌های هم‌رنگ چیدم؛ دروازهٔ فضایی با نور سه‌رنگ باز شد."
-              : "I placed the crystals into their matching sockets; the gate flared open in three colors."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

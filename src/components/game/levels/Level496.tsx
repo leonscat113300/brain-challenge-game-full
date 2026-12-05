@@ -348,8 +348,8 @@ export default function Level496({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#C9D3C0]" style={{ textShadow: "0 1px 3px rgba(10,14,10,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "اهرم‌ها را به ترتیب گذشته، حال و آینده کشیدم و ماشین زنده شد."
-              : "I pulled the levers past, present, future — and the machine came alive."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

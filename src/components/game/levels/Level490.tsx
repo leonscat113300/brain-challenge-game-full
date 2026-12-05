@@ -575,8 +575,8 @@ export default function Level490({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8C99A]" style={{ textShadow: "0 1px 3px rgba(16,10,4,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "کاسه را زیر شن‌ها گذاشتم و صفحه را چرخاندم؛ همهٔ شن‌ها جمع شد و ساعت شنی دوباره جاری شد."
-              : "I set the bowl beneath the sand and spun the dial; every grain was gathered and the hourglass flowed again."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

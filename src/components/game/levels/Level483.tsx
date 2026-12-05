@@ -363,8 +363,8 @@ export default function Level483({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E3C9A2]" style={{ textShadow: "0 1px 3px rgba(10,5,10,.85)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "عکس قدیمی را ظاهر کردم و در جایگاه حافظه گذاشتم؛ ماشین زمان با خاطره‌ها روشن شد."
-              : "I developed the old photo and placed it in the memory slot; the machine lit up with memories."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

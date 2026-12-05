@@ -312,8 +312,8 @@ export default function Level407({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#5D4037]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {done
             ? fa
-              ? "دزد از در پشتی فرار کرده بود!"
-              : "The thief had escaped through the back door!"
+              ? ""
+              : ""
             : trailDone
               ? fa
                 ? ""

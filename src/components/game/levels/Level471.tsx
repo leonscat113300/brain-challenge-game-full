@@ -372,8 +372,8 @@ export default function Level471({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#5B4470]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "اتاق‌ها را مقایسه کردم؛ ساعت رومیزی در اتاق راست نبود و با لمسش پرده راز کنار رفت."
-              : "I compared the rooms; the desk clock was missing on the right; tapping it lifted the mystery."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

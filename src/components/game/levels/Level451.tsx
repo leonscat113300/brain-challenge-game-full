@@ -291,8 +291,8 @@ export default function Level451({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#33625A]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "عقربهٔ ثانیه‌شمار را یک دور کامل چرخاندم و ساعت دوباره تیک‌تیک کرد."
-              : "I swept the second hand a full circle and the clock started ticking again."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

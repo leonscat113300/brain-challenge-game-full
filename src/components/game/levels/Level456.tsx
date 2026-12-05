@@ -319,8 +319,8 @@ export default function Level456({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "عدسی را چرخاندم تا سکوهای نامرئی پیدا شدند؛ شخصیت با پرش‌های کوچک از آن‌ها عبور کرد."
-              : "I turned the lens until the invisible platforms appeared; the character hopped across them."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

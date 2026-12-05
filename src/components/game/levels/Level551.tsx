@@ -224,8 +224,8 @@ export default function Level551({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6d5c00]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "درِ سوم حرفش با ردپاها جور بود؛ راه خروج پیدا شد!"
-              : "Door 3 matched the footprints — the exit is found!"
+              ? ""
+              : ""
             : fa
               ? "جملهٔ هر در را با تار عنکبوت، قفل و ردپاها بسنج."
               : "Check each sentence against web, lock and footprints."}

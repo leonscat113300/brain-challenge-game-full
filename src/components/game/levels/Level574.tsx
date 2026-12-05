@@ -385,8 +385,8 @@ export default function Level574({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#D9D2F0]" dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "تاریکی هرچه بیشتر باشد، دنیا تاریک‌تر و دید کمتر!"
-              : "The more darkness there is, the darker the world and the less you see!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

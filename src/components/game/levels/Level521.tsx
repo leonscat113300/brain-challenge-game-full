@@ -346,8 +346,8 @@ export default function Level521({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "هر دو چرخ را روی ۶ گذاشتم و ۳۶ مهر شد؛ ۶ به توان دو برابر ۳۶ است."
-              : "I set both wheels to 6 and stamped 36; six squared is 36."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

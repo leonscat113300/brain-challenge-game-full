@@ -285,8 +285,8 @@ export default function Level533({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#2E5B33]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "دو خط عمود از مرکز؛ مربع چهار قسمت مساوی شد!"
-              : "Two perpendicular lines through the center — four equal parts!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

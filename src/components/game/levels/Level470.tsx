@@ -375,8 +375,8 @@ export default function Level470({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "چراغ را پشت شخصیت گذاشتم؛ سایه برگشت، به پاهایش نشست و قدم‌ها دوباره هماهنگ شد."
-              : "I placed the lamp behind the character; the shadow returned to his feet and his steps synced again."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

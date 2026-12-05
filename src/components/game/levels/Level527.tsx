@@ -231,8 +231,8 @@ export default function Level527({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "۶ مثلث شمردم؛ واگن با ۶ توکن حرکت کرد!"
-              : "I counted 6 triangles; the wagon left with 6 tokens!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

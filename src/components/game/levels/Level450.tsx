@@ -334,8 +334,8 @@ export default function Level450({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "سه مدرک اصلی روی تخته به هم وصل شدند و معلوم شد نگهبان شب کلید را جابه‌جا کرده است."
-              : "The three key documents linked up and revealed the night guard had moved the key."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

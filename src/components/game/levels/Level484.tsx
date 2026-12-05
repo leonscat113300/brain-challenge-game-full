@@ -536,8 +536,8 @@ export default function Level484({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6B4A25]" style={{ textShadow: "0 1px 2px rgba(255,251,235,.7)" }} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "با خط‌کش هر دو مسیر را اندازه گرفتم؛ مسیر مستقیم کوتاه‌تر بود و شخصیت از آن عبور کرد."
-              : "I measured both paths with the ruler; the straight one was shorter and the character took it."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

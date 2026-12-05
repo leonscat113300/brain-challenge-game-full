@@ -278,8 +278,8 @@ export default function Level541({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#2E5B33]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "شکل L با سه مکعب، هر سه نما را هم‌زمان می‌سازد!"
-              : "The L-block of three cubes matches every view!"
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}

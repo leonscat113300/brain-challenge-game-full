@@ -308,8 +308,8 @@ export default function Level461({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#6D4C41]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
           {frozen
             ? fa
-              ? "ساعت‌ها را یکی‌یکی آزمایش کردم؛ ساعت وسطی با نمایشگر یکی بود و دروازه فعال شد."
-              : "I tested the clocks one by one; the middle one matched the display and the gate powered up."
+              ? ""
+              : ""
             : fa
               ? ""
               : ""}
