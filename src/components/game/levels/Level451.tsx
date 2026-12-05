@@ -294,8 +294,8 @@ export default function Level451({ lang, solved, onSolved, onMistake, onProgress
               ? "عقربهٔ ثانیه‌شمار را یک دور کامل چرخاندم و ساعت دوباره تیک‌تیک کرد."
               : "I swept the second hand a full circle and the clock started ticking again."
             : fa
-              ? "ساعت زمان را متوقف کرده؛ دوباره آن را به حرکت درآور!"
-              : "The clock froze time; set it moving again!"}
+              ? ""
+              : ""}
         </p>
       </div>
 

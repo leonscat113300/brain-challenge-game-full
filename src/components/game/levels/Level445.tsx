@@ -305,8 +305,8 @@ export default function Level445({ lang, solved, onSolved, onMistake, onProgress
               ? "رادیو همراه شخصیت حرکت می‌کرد؛ صدا زنده بود! 📻"
               : "The radio moved with him — the voice was live! 📻"
             : fa
-              ? "کارآگاه باید صدای واقعی را از صدای ضبط‌شده تشخیص دهد؛ کدام‌یک واقعی است؟"
-              : "The detective must tell the real voice from a recording; which one is real?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

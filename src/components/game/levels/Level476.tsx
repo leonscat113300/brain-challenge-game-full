@@ -283,8 +283,8 @@ export default function Level476({ lang, solved, onSolved, onMistake, onProgress
               ? "دروازهٔ وارونه را پیدا کردم؛ انعکاس پرچم برعکس بود و به جهان موازی رسیدم."
               : "I found the reversed gate; the flag's reflection was mirrored and I reached the parallel world."
             : fa
-              ? "کدام دروازه به جهان موازی راه دارد؟"
-              : "Which gate leads to the parallel world?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

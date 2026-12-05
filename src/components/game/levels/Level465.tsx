@@ -440,8 +440,8 @@ export default function Level465({ lang, solved, onSolved, onMistake, onProgress
               ? "دور ستاره یک دایرهٔ کامل کشیدم؛ مدار قفل شد و سیاره از سقوط نجات پیدا کرد."
               : "I drew a full circle around the star; the orbit locked and the planet was saved from falling."
             : fa
-              ? "سیاره در حال سقوط است؛ مدار آن را اصلاح کن."
-              : "The planet is falling; fix its orbit."}
+              ? ""
+              : ""}
         </p>
       </div>
 

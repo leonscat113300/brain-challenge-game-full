@@ -279,8 +279,8 @@ export default function Level493({ lang, solved, onSolved, onMistake, onProgress
               ? "تاریخ فردا را پیدا کردم؛ دروازهٔ آینده باز شد."
               : "I found tomorrow's date; the gate to the future opened."
             : fa
-              ? "کدام ساعت متعلق به آینده است؟"
-              : "Which clock belongs to the future?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

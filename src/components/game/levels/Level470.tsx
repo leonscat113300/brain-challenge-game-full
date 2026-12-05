@@ -378,8 +378,8 @@ export default function Level470({ lang, solved, onSolved, onMistake, onProgress
               ? "چراغ را پشت شخصیت گذاشتم؛ سایه برگشت، به پاهایش نشست و قدم‌ها دوباره هماهنگ شد."
               : "I placed the lamp behind the character; the shadow returned to his feet and his steps synced again."
             : fa
-              ? "سایهٔ شخصیت از خودش جلوتر حرکت می‌کند؛ چرا؟"
-              : "The character's shadow moves ahead of him; why?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

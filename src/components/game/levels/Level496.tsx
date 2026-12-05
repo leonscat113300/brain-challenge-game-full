@@ -351,8 +351,8 @@ export default function Level496({ lang, solved, onSolved, onMistake, onProgress
               ? "اهرم‌ها را به ترتیب گذشته، حال و آینده کشیدم و ماشین زنده شد."
               : "I pulled the levers past, present, future — and the machine came alive."
             : fa
-              ? "ماشین زمان سه اهرم دارد؛ ترتیب درست چیست؟"
-              : "The time machine has three levers; what is the right order?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

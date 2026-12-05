@@ -329,8 +329,8 @@ export default function Level501({ lang, solved, onSolved, onMistake, onProgress
               ? "الگو را پیدا کردم: هر عدد دو برابر قبلی است؛ ۳۲!"
               : "I found the pattern: every number doubles the last — 32!"
             : fa
-              ? "عدد بعدی این دنباله چیست؟ ۲، ۴، ۸، ۱۶، ؟"
-              : "What comes next? 2, 4, 8, 16, ?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

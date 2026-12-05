@@ -387,8 +387,8 @@ export default function Level491({ lang, solved, onSolved, onMistake, onProgress
               ? "چراغ‌ها را خاموش کردم؛ دروازه در تاریکی درخشید و شخصیت از آن گذشت."
               : "I switched the lamps off; the gate glowed in the darkness and the character passed through."
             : fa
-              ? "دروازه فضایی فقط در تاریکی دیده می‌شود."
-              : "The space gate is visible only in darkness."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -470,8 +470,8 @@ export default function Level482({ lang, solved, onSolved, onMistake, onProgress
               ? "سرعت سیارهٔ سریع‌تر را با نوار کنترل کاهش دادم تا با سیارهٔ دیگر هماهنگ شد."
               : "I reduced the faster planet's speed with the control bar until it synced with the other."
             : fa
-              ? "دو سیاره با سرعت متفاوت حرکت می‌کنند؛ آن‌ها را هماهنگ کن."
-              : "Two planets orbit at different speeds; synchronize them."}
+              ? ""
+              : ""}
         </p>
       </div>
 

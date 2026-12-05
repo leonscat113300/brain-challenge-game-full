@@ -496,8 +496,8 @@ export default function Level467({ lang, solved, onSolved, onMistake, onProgress
               ? "وسیله‌ها را بازرسی کردم؛ گوشی هولوگرام فقط در دست شخصیت سوم بود؛ او مسافر آینده بود."
               : "I inspected the gadgets; only the third character held a hologram phone; he was the visitor."
             : fa
-              ? "کدام شخصیت از آینده آمده است؟"
-              : "Which character came from the future?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -399,8 +399,8 @@ export default function Level499({ lang, solved, onSolved, onMistake, onProgress
               ? "اشیا را به‌ترتیب معکوس سر جایشان گذاشتم و زمان به عقب چرخید."
               : "I restored everything in reverse order and time spun backward."
             : fa
-              ? "زمان به عقب حرکت می‌کند؛ تصویر را به حالت اولیه برگردان."
-              : "Time flows backward; restore the picture to its initial state."}
+              ? ""
+              : ""}
         </p>
       </div>
 

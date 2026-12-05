@@ -439,8 +439,8 @@ export default function Level473({ lang, solved, onSolved, onMistake, onProgress
               ? "شهاب‌سنگ‌ها را با کشیدن به مسیرهای خالی هدایت کردم و راه برای سفینه باز شد."
               : "I guided the meteors into the empty lanes and the path opened for the ship."
             : fa
-              ? "سفینه باید از میان شهاب‌سنگ‌ها عبور کند."
-              : "The spaceship must pass through the meteor field."}
+              ? ""
+              : ""}
         </p>
       </div>
 

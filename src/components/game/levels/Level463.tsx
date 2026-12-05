@@ -304,8 +304,8 @@ export default function Level463({ lang, solved, onSolved, onMistake, onProgress
               ? "عقربه‌ها را با نمایشگر سنجیدم؛ فقط عقربهٔ سمت راست ساعت ۳:۰۰ را نشان می‌داد."
               : "I compared the hands with the display; only the right-hand one matched 03:00."
             : fa
-              ? "ساعت دیواری چهار عقربه دارد؛ کدام‌یک زمان واقعی را نشان می‌دهد؟"
-              : "The wall clock has four hands; which one shows the real time?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

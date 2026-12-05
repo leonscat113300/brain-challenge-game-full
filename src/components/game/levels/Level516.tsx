@@ -368,8 +368,8 @@ export default function Level516({ lang, solved, onSolved, onMistake, onProgress
                 ? "دسته را تند تند چپ و راست کشیدم؛ خنده‌سنج پر شد و شخصیت بدون لمس خندید!"
                 : "I wiggled the handle fast; the meter filled and the character laughed — no touching!"
               : fa
-                ? "بدون لمسِ شخصیت، کاری کن شخصیت بخندد."
-                : "Without touching the character, make it laugh."}
+                ? ""
+                : ""}
           </p>
         </div>
 

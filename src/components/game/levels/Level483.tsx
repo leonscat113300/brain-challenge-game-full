@@ -366,8 +366,8 @@ export default function Level483({ lang, solved, onSolved, onMistake, onProgress
               ? "عکس قدیمی را ظاهر کردم و در جایگاه حافظه گذاشتم؛ ماشین زمان با خاطره‌ها روشن شد."
               : "I developed the old photo and placed it in the memory slot; the machine lit up with memories."
             : fa
-              ? "ماشین زمان فقط با خاطره کار می‌کند."
-              : "The time machine runs only on memories."}
+              ? ""
+              : ""}
         </p>
       </div>
 

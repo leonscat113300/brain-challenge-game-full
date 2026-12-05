@@ -385,8 +385,8 @@ export default function Level454({ lang, solved, onSolved, onMistake, onProgress
               ? "بلیت‌ها را برگرداندم؛ فقط بلیت مسافر دوم تاریخ امروز را داشت و او سوار قطار شد."
               : "I flipped the tickets; only the second passenger's ticket bore today's date and he boarded the train."
             : fa
-              ? "قطار زمان فقط یک‌بار حرکت می‌کند؛ کدام مسافر باید سوار شود؟"
-              : "The time train departs only once; which passenger should board?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -537,8 +537,8 @@ export default function Level512({ lang, solved, onSolved, onMistake, onProgress
               ? "پرسیدم، برعکسِ جواب رفتم و به راه راست رسیدم!"
               : "I asked, went opposite to the answer, and reached the right path!"
             : fa
-              ? "دو مسیر داریم؛ یکی همیشه حقیقت و دیگری همیشه دروغ می‌گوید. کدام را انتخاب می‌کنی؟"
-              : "Two paths: one guard always tells the truth, the other always lies. Which do you pick?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

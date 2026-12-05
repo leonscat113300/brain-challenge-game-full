@@ -305,8 +305,8 @@ export default function Level457({ lang, solved, onSolved, onMistake, onProgress
               ? "ساعت شنی را نیم‌دور چرخاندم؛ شن ریخت و زمان درست حرکت کرد."
               : "I gave the hourglass its half turn; the sand poured and time flowed right again."
             : fa
-              ? "ساعت شنی برعکس کار می‌کند؛ شن باید پایین بریزد."
-              : "The hourglass works backwards; the sand must fall down."}
+              ? ""
+              : ""}
         </p>
       </div>
 

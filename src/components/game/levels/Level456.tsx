@@ -322,8 +322,8 @@ export default function Level456({ lang, solved, onSolved, onMistake, onProgress
               ? "عدسی را چرخاندم تا سکوهای نامرئی پیدا شدند؛ شخصیت با پرش‌های کوچک از آن‌ها عبور کرد."
               : "I turned the lens until the invisible platforms appeared; the character hopped across them."
             : fa
-              ? "شخصیت باید از یک سکوی نامرئی عبور کند."
-              : "The character must cross an invisible platform."}
+              ? ""
+              : ""}
         </p>
       </div>
 

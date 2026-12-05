@@ -220,7 +220,7 @@ export default function Level568({ lang, solved, onSolved, onMistake, onProgress
       {/* riddle chip */}
       <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(34)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
         <span className="block rounded-full px-3 py-1 text-[11px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #B87333", color: "#6d5c00" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "کدام عدد در جای خالی می‌نشیند؟ ۱، ۴، ۹، ۱۶، ۲۵، ؟" : "Which number fits the gap? 1, 4, 9, 16, 25, ?"}
+          {fa ? "" : ""}
         </span>
       </div>
 

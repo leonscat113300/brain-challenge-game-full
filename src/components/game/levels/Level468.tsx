@@ -385,8 +385,8 @@ export default function Level468({ lang, solved, onSolved, onMistake, onProgress
               ? "کریستال‌ها را در جایگاه‌های هم‌رنگ چیدم؛ دروازهٔ فضایی با نور سه‌رنگ باز شد."
               : "I placed the crystals into their matching sockets; the gate flared open in three colors."
             : fa
-              ? "دروازهٔ فضایی فقط با سه رنگ فعال می‌شود."
-              : "The space gate only activates with three colors."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -394,8 +394,8 @@ export default function Level492({ lang, solved, onSolved, onMistake, onProgress
               ? "سفینه را با حوصله در مسیر مارپیچ هدایت کردم؛ بدون برخورد به خروجی رسید و پر زد بیرون."
               : "I steered the ship patiently along the spiral path; it reached the exit without a scratch and burst free."
             : fa
-              ? "سفینه باید از یک تونل مارپیچ عبور کند."
-              : "The ship must pass through a spiral tunnel."}
+              ? ""
+              : ""}
         </p>
       </div>
 

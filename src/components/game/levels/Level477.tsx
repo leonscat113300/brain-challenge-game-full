@@ -472,8 +472,8 @@ export default function Level477({ lang, solved, onSolved, onMistake, onProgress
               ? "سوییچ‌ها را چرخاندم تا مسیر ریل به سکوی توقف برود؛ قطار ایستاد."
               : "I flipped the switches so the rail bends toward the stop platform; the train halted."
             : fa
-              ? "قطار فضایی نمی‌تواند متوقف شود."
-              : "The space train cannot stop."}
+              ? ""
+              : ""}
         </p>
       </div>
 

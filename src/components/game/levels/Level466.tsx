@@ -289,8 +289,8 @@ export default function Level466({ lang, solved, onSolved, onMistake, onProgress
               ? "دریچه را باریک کردم؛ شن آرام‌تر شد و ساعت شنی با زمان این دنیا هماهنگ شد."
               : "I narrowed the valve; the sand slowed and the hourglass matched this world's time."
             : fa
-              ? "اینجا یک دقیقه برابر یک ساعت است؛ جریان شن را آرام کن."
-              : "Here one minute equals an hour; slow the sand down."}
+              ? ""
+              : ""}
         </p>
       </div>
 

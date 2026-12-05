@@ -329,8 +329,8 @@ export default function Level478({ lang, solved, onSolved, onMistake, onProgress
               ? "نسخه‌ای را انتخاب کردم که آثار فرسودگی متناسب با سن آن داشت؛ نسخهٔ اصلی پیدا شد."
               : "I picked the version whose wear matched its age; the authentic original was found."
             : fa
-              ? "سه نسخه از یک شیء در سه زمان وجود دارند؛ نسخهٔ اصلی کدام است؟"
-              : "Three versions of one object exist across three times; which is the original?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

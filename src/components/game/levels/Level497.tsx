@@ -404,8 +404,8 @@ export default function Level497({ lang, solved, onSolved, onMistake, onProgress
               ? "کلید را از گذشته گرفتم و در اتاق آینده گذاشتم؛ هر دو خوشحال شدند."
               : "I took the key from the past and placed it in the future room; both heroes cheer."
             : fa
-              ? "دو شخصیت در دو زمان متفاوت به یک کلید نیاز دارند."
-              : "Two characters in two different times need the same key."}
+              ? ""
+              : ""}
         </p>
       </div>
 

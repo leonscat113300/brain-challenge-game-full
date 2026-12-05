@@ -254,7 +254,7 @@ export default function Level388({ lang, solved, onSolved, onMistake, onProgress
       {/* caption */}
       <div className="absolute" style={{ left: "10%", top: "1.5%", width: "80%" }} aria-hidden>
         <p className="text-center text-xs font-black text-[#4E342E]" style={CAPTION_STYLE} dir={fa ? "rtl" : "ltr"}>
-          {done ? (fa ? "جادوگر باران درست می‌گفت!" : "The rain wizard was right!") : fa ? "کدام جادوگر از آینده خبر دارد؟" : "Which wizard truly knows the future?"}
+          {done ? (fa ? "جادوگر باران درست می‌گفت!" : "The rain wizard was right!") : fa ? "" : ""}
         </p>
       </div>
 

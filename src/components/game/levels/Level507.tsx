@@ -347,8 +347,8 @@ export default function Level507({ lang, solved, onSolved, onMistake, onProgress
               ? "قطعه‌ای را یافتم که راه‌راه‌ها را ادامه داد!"
               : "I found the piece that continues the stripes!"
             : fa
-              ? "شکل ناقص را کامل کن."
-              : "Complete the incomplete picture."}
+              ? ""
+              : ""}
         </p>
       </div>
 

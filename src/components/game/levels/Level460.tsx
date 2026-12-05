@@ -272,8 +272,8 @@ export default function Level460({ lang, solved, onSolved, onMistake, onProgress
               ? "وقتی سفینه به درز رسید دکمهٔ توقف را زدم؛ حلقه شکست و سفینه آزاد شد."
               : "I hit STOP as the ship reached the seam; the loop broke and the ship flew free."
             : fa
-              ? "سفینه در یک حلقه زمانی گرفتار شده است."
-              : "The spaceship is trapped in a time loop."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -194,7 +194,7 @@ export default function Level325({ lang, solved, onSolved, onMistake, onProgress
           {stage === 1 && (
             <g>
               <text x={VW / 2} y="60" textAnchor="middle" fontSize="26" fontWeight="900" fill="#FFF3D6" style={{ direction: fa ? "rtl" : "ltr" }}>
-                {fa ? "کدام سیاره آب دارد؟" : "Which planet has water?"}
+                {fa ? "" : ""}
               </text>
             </g>
           )}

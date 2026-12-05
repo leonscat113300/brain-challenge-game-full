@@ -539,8 +539,8 @@ export default function Level484({ lang, solved, onSolved, onMistake, onProgress
               ? "با خط‌کش هر دو مسیر را اندازه گرفتم؛ مسیر مستقیم کوتاه‌تر بود و شخصیت از آن عبور کرد."
               : "I measured both paths with the ruler; the straight one was shorter and the character took it."
             : fa
-              ? "کدام مسیر کوتاه‌تر است؟"
-              : "Which path is shorter?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

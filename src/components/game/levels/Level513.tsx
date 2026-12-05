@@ -375,8 +375,8 @@ export default function Level513({ lang, solved, onSolved, onMistake, onProgress
                 ? `آفرین! هر عدد دو برابرِ عدد قبلی است؛ جواب ${num(48, lang)} شد.`
                 : "Great! Each number doubles the one before; the answer is 48."
               : fa
-                ? `عدد گمشده را پیدا کن: ${num(3, lang)}، ${num(6, lang)}، ${num(12, lang)}، ${num(24, lang)}، ؟`
-                : "Find the missing number: 3, 6, 12, 24, ?"}
+                ? ""
+                : ""}
           </p>
         </div>
 

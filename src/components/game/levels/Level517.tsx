@@ -215,8 +215,8 @@ export default function Level517({ lang, solved, onSolved, onMistake, onProgress
       <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: "12%", margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
         <span className="block rounded-full px-4 py-1.5 text-sm font-black" style={{ background: "#FFF8E1", border: "3px solid #C9A227", color: "#5D4037" }} dir={fa ? "rtl" : "ltr"}>
           {fa
-            ? `کدام عدد بزرگ‌تر است؟ ${decLabel(fa, "a")} یا ${decLabel(fa, "b")}؟`
-            : "Which number is bigger: 0.9 or 0.89?"}
+            ? ""
+            : ""}
         </span>
       </div>
 

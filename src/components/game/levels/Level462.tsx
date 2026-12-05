@@ -352,8 +352,8 @@ export default function Level462({ lang, solved, onSolved, onMistake, onProgress
               ? "دو قطعه را در جای خود گذاشتم؛ پل فضایی درخشید و شخصیت از شکاف عبور کرد."
               : "I placed both pieces in their slots; the space bridge lit up and the character crossed the rift."
             : fa
-              ? "شخصیت باید از شکاف فضایی عبور کند."
-              : "The character must cross the space rift."}
+              ? ""
+              : ""}
         </p>
       </div>
 

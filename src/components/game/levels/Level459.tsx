@@ -290,8 +290,8 @@ export default function Level459({ lang, solved, onSolved, onMistake, onProgress
               ? "چراغ را به گوشهٔ صحنه کشیدم؛ سایه‌ها از هم جدا شدند و هر کدام به صاحبش برگشت."
               : "I dragged the lamp to the side; the shadows split apart and each returned to its owner."
             : fa
-              ? "دو سایه با هم برخورد کرده‌اند؛ آن‌ها را جدا کن."
-              : "Two shadows have collided; pull them apart."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -433,8 +433,8 @@ export default function Level506({ lang, solved, onSolved, onMistake, onProgress
               ? "با یک نگاه به جعبهٔ ترکیبی، همهٔ برچسب‌ها را درست کردم!"
               : "One peek at the mixed box and I relabeled every box!"
             : fa
-              ? "سه جعبه با برچسب اشتباه داریم؛ فقط یک بار اجازه باز کردن جعبه داری."
-              : "Three boxes have wrong labels; you may open only one box."}
+              ? ""
+              : ""}
         </p>
       </div>
 

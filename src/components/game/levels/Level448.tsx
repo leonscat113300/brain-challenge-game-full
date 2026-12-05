@@ -291,8 +291,8 @@ export default function Level448({ lang, solved, onSolved, onMistake, onProgress
               ? "الگوی زیگزاگ و پاشنهٔ دایره‌ای فقط با کفش مظنون دوم یکی بود."
               : "The zigzag pattern and round heel matched only the second suspect's shoe."
             : fa
-              ? "کدام مظنون با اثر کفش روی خاک مطابقت دارد؟"
-              : "Which suspect matches the shoe print in the soil?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

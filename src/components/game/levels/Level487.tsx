@@ -370,8 +370,8 @@ export default function Level487({ lang, solved, onSolved, onMistake, onProgress
               ? "زمان پرتاب هر سیاره را تنظیم کردم؛ هر سه هم‌زمان روی خط طلایی ایستادند."
               : "I tuned each planet's launch timing; all three stopped on the golden line together."
             : fa
-              ? "سه سیاره باید هم‌زمان در یک خط قرار بگیرند."
-              : "Three planets must line up at the same moment."}
+              ? ""
+              : ""}
         </p>
       </div>
 

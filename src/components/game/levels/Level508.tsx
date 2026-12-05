@@ -401,8 +401,8 @@ export default function Level508({ lang, solved, onSolved, onMistake, onProgress
               ? "بازه را نصف‌نصف کردم؛ عدد مخفی ۶۴ بود و گاوصندوق باز شد!"
               : "I kept halving the range; the hidden number was 64 and the safe swung open."
             : fa
-              ? "عدد مخفی بین ۱ تا ۱۰۰ است؛ با کمترین راهنما پیدایش کن."
-              : "The hidden number is between 1 and 100; find it with the fewest guesses."}
+              ? ""
+              : ""}
         </p>
       </div>
 

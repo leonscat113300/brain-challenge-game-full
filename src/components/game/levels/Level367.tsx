@@ -274,8 +274,8 @@ export default function Level367({ lang, solved, onSolved, onMistake, onProgress
               ? "جادوگر پرواز کرد! 🧙✨"
               : "The wizard flies! 🧙✨"
             : fa
-              ? "کدام معجون قدرت پرواز می‌دهد؟" /* directive clause removed by request */
-              : "Which potion grants flight?"}
+              ? "" /* directive clause removed by request */
+              : ""}
         </p>
       </div>
 

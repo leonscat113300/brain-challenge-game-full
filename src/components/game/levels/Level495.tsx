@@ -309,8 +309,8 @@ export default function Level495({ lang, solved, onSolved, onMistake, onProgress
               ? "ستاره را نزدیک بردم و سیاره با نور طلایی جان گرفت."
               : "I carried the star close and the planet came alive with golden light."
             : fa
-              ? "سیاره‌ای بدون نور در تاریکی گم شده است."
-              : "A lightless planet is lost in the dark."}
+              ? ""
+              : ""}
         </p>
       </div>
 

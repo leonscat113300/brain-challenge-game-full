@@ -404,8 +404,8 @@ export default function Level498({ lang, solved, onSolved, onMistake, onProgress
               ? "با ذره‌بین نشانه‌ها را پیدا کردم و از مسیر بی‌خطر گذشتم."
               : "I revealed the signs with the magnifier and crossed the sign-free path."
             : fa
-              ? "کدام مسیر در جهان موازی امن است؟"
-              : "Which path in the parallel world is safe?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

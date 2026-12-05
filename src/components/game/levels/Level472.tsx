@@ -455,8 +455,8 @@ export default function Level472({ lang, solved, onSolved, onMistake, onProgress
               ? "ساعت را کنار قطره بردم و زمان را روشن کردم؛ قطره افتاد، سطل پر شد و زمان جاری شد."
               : "I brought the clock beside the droplet and started time; the droplet fell, the bucket filled and time flowed again."
             : fa
-              ? "زمان در اتاق متوقف شده؛ چگونه قطرهٔ آب را حرکت می‌دهی؟"
-              : "Time in the room is frozen; how do you move the water droplet?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

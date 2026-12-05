@@ -370,8 +370,8 @@ export default function Level474({ lang, solved, onSolved, onMistake, onProgress
               ? "صفحهٔ ساعت را چرخاندم تا عقربه‌ها با اعداد نمایشگر هماهنگ شدند؛ ساعت درست شد."
               : "I rotated the face until the hands matched the display numbers; the clock was fixed."
             : fa
-              ? "یک ساعت سه زمان مختلف نشان می‌دهد."
-              : "One clock shows three different times."}
+              ? ""
+              : ""}
         </p>
       </div>
 

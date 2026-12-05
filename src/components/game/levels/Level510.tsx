@@ -418,8 +418,8 @@ export default function Level510({ lang, solved, onSolved, onMistake, onProgress
               ? "توپ خال‌خالی شده بود! حافظهٔ تصویری‌ات عالی است."
               : "The ball went polka-dot! Your visual memory is great."
             : fa
-              ? "یک تصویر برای چند ثانیه نمایش داده می‌شود؛ سپس ناپدید می‌شود. کدام شیء تغییر کرده است؟"
-              : "A picture shows for a few seconds, then hides. Which object changed?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

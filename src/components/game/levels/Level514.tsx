@@ -449,8 +449,8 @@ export default function Level514({ lang, solved, onSolved, onMistake, onProgress
                 ? `${num(3, lang)}، ${num(4, lang)}، ${num(5, lang)}، ${num(6, lang)} ضلع — همه سر جایشان نشستند!`
                 : "3, 4, 5, 6 sides — everyone is in the right spot!"
               : fa
-                ? "چهار شکل داریم؛ کدام‌یک در جای اشتباه قرار گرفته؟"
-                : "Four shapes; which one sits in the wrong spot?"}
+                ? ""
+                : ""}
           </p>
         </div>
 

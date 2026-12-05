@@ -473,8 +473,8 @@ export default function Level479({ lang, solved, onSolved, onMistake, onProgress
               ? "موتورهای کناری را هم‌زمان روشن کردم تا سفینه از مسیر کشش خارج شود."
               : "I fired both side engines at once so the ship left the pull path."
             : fa
-              ? "سیاه‌چاله همه‌چیز را می‌بلعد؛ سفینه را نجات بده."
-              : "The black hole swallows everything; save the spaceship."}
+              ? ""
+              : ""}
         </p>
       </div>
 

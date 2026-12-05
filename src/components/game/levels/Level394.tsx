@@ -280,8 +280,8 @@ export default function Level394({ lang, solved, onSolved, onMistake, onProgress
               ? "دروازهٔ واقعی باز شد!"
               : "The real gate is open!"
             : fa
-              ? "کدام دروازه به دنیای واقعی می‌رسد؟" /* directive clause removed by request */
-              : "Which gate reaches the real world?"}
+              ? "" /* directive clause removed by request */
+              : ""}
         </p>
       </div>
 

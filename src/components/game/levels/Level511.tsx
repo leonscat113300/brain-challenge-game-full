@@ -570,8 +570,8 @@ export default function Level511({ lang, solved, onSolved, onMistake, onProgress
               ? "با گرمیِ لامپ‌ها فهمیدم کدام کلید به کدام لامپ وصل است!"
               : "The lamps' warmth told me which switch feeds which lamp!"
             : fa
-              ? "سه کلید و سه لامپ در اتاق‌های جدا هستند؛ چگونه ارتباط آن‌ها را پیدا می‌کنی؟"
-              : "Three switches and three lamps live in separate rooms; how do you match them?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

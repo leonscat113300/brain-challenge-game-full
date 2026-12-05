@@ -273,8 +273,8 @@ export default function Level453({ lang, solved, onSolved, onMistake, onProgress
               ? "چراغ را جابه‌جا کردم؛ سایهٔ نسخهٔ راست با نور حرکت می‌کرد، پس او نسخهٔ واقعی بود."
               : "I moved the lamp; the right copy's shadow moved with the light, so he was the real one."
             : fa
-              ? "دو نسخه از یک شخصیت وجود دارد؛ کدام واقعی است؟"
-              : "Two copies of one character exist; which one is real?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

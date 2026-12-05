@@ -280,8 +280,8 @@ export default function Level444({ lang, solved, onSolved, onMistake, onProgress
               ? "کفش خشک، چتر خیس — راز فاش شد! 🔍"
               : "Dry shoes, wet umbrella — case closed! 🔍"
             : fa
-              ? "یک نفر از پنجره وارد شده، اما باران هیچ اثری روی کفش او نگذاشته؛ کدام مظنون؟"
-              : "Someone came in through the window, yet rain left no mark on his shoes; which suspect?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

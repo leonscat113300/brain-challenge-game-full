@@ -356,8 +356,8 @@ export default function Level504({ lang, solved, onSolved, onMistake, onProgress
               ? "بدون ریختن حتی یک قطره، جابه‌جا شدند!"
               : "Swapped without spilling a single drop!"
             : fa
-              ? "یک لیوان پر و یک لیوان خالی داریم؛ بدون ریختن آب آن‌ها را جابه‌جا کن."
-              : "One full cup, one empty cup — swap them without spilling the water."}
+              ? ""
+              : ""}
         </p>
       </div>
 

@@ -324,7 +324,7 @@ export default function Level520({ lang, solved, onSolved, onMistake, onProgress
       {/* question banner */}
       <div className="pointer-events-none absolute" style={{ left: "50%", top: "9%", transform: "translateX(-50%)", zIndex: 18, whiteSpace: "nowrap" }} role="status">
         <span className="block rounded-full px-4 py-1.5 text-xs font-black" style={{ background: "#FFF8E1", border: "3px solid #C9A227", color: "#5D4037" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "کدام واژه از نظر تعداد حروف متفاوت است؟" : "Which word differs in letter count?"}
+          {fa ? "" : ""}
         </span>
       </div>
 

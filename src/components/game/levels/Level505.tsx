@@ -375,8 +375,8 @@ export default function Level505({ lang, solved, onSolved, onMistake, onProgress
               ? "۶ را چرخاندم، شد ۹ و در قاب نشست!"
               : "I spun the 6 into a 9 and snapped it into the frame!"
             : fa
-              ? "کدام عدد با چرخاندن صفحه به عدد دیگری تبدیل می‌شود؟"
-              : "Which number turns into another number when you spin it?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

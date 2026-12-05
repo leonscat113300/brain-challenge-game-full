@@ -365,8 +365,8 @@ export default function Level488({ lang, solved, onSolved, onMistake, onProgress
               ? "عکسی را انتخاب کردم که اشیای قدیمی‌اش با نشان زمان هم‌خوان بود؛ پنجرهٔ گذشته باز شد."
               : "I chose the photo whose old items matched its time marker; the window to the past opened."
             : fa
-              ? "کدام تصویر مربوط به گذشته است؟"
-              : "Which picture belongs to the past?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

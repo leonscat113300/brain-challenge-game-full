@@ -372,8 +372,8 @@ export default function Level485({ lang, solved, onSolved, onMistake, onProgress
               ? "قطعهٔ عدد گم‌شده را یافتم و در جای خالی صفحه گذاشتم؛ ساعت کامل شد و تیک‌تاک از سر گرفته شد."
               : "I found the missing number piece and set it into the dial's gap; the clock was whole and ticked again."
             : fa
-              ? "یک دقیقه از ساعت حذف شده است."
-              : "One minute is missing from the clock."}
+              ? ""
+              : ""}
         </p>
       </div>
 

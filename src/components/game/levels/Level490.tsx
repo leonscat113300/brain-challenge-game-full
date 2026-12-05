@@ -578,8 +578,8 @@ export default function Level490({ lang, solved, onSolved, onMistake, onProgress
               ? "کاسه را زیر شن‌ها گذاشتم و صفحه را چرخاندم؛ همهٔ شن‌ها جمع شد و ساعت شنی دوباره جاری شد."
               : "I set the bowl beneath the sand and spun the dial; every grain was gathered and the hourglass flowed again."
             : fa
-              ? "ساعت شنی شکسته و شن‌ها پخش شده‌اند."
-              : "The hourglass broke and its sand scattered."}
+              ? ""
+              : ""}
         </p>
       </div>
 

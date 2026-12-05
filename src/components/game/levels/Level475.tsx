@@ -452,8 +452,8 @@ export default function Level475({ lang, solved, onSolved, onMistake, onProgress
               ? "آینهٔ روبه‌رو را لمس کردم؛ در واقعی پشت بازتاب‌ها آشکار شد و شخصیت عبور کرد."
               : "I touched the facing mirror; the real door appeared behind the reflections and the character walked through."
             : fa
-              ? "شخصیت در یک اتاق بی‌انتها گرفتار شده است."
-              : "The character is trapped in an endless room."}
+              ? ""
+              : ""}
         </p>
       </div>
 

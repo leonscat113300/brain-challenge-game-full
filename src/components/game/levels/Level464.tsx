@@ -453,8 +453,8 @@ export default function Level464({ lang, solved, onSolved, onMistake, onProgress
               ? "باتری را از دستگاه آینده جدا کردم و در ماشین زمان گذاشتم؛ دروازهٔ گذشته باز شد."
               : "I unplugged the battery from the future device and slotted it into the time machine; the past gate opened."
             : fa
-              ? "شخصیت باید به گذشته برگردد؛ اما ماشین زمان سوخت ندارد."
-              : "The character must return to the past, but the time machine has no fuel."}
+              ? ""
+              : ""}
         </p>
       </div>
 

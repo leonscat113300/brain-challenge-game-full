@@ -410,8 +410,8 @@ export default function Level458({ lang, solved, onSolved, onMistake, onProgress
               ? "اتاق فعلی را با پنجره‌ها سنجیدم؛ دروازهٔ سوم آینده را نشان می‌داد و باز شد."
               : "I compared the room with the windows; the third gate showed the future and it opened."
             : fa
-              ? "کدام دروازه به آینده می‌رود؟"
-              : "Which gate leads to the future?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

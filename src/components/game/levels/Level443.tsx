@@ -301,8 +301,8 @@ export default function Level443({ lang, solved, onSolved, onMistake, onProgress
               ? `روزهای ${num(3, lang)}، ${num(7, lang)} و ${num(12, lang)} رمز گاوصندوق بودند! 🔓`
               : `Days ${num(3, lang)}, ${num(7, lang)} and ${num(12, lang)} were the safe code! 🔓`
             : fa
-              ? "رمز گاوصندوق از روی تقویم به دست می‌آید؛ روزهای علامت‌دار کدام‌اند؟"
-              : "The safe code hides in the calendar; which marked days are they?"}
+              ? ""
+              : ""}
         </p>
       </div>
 

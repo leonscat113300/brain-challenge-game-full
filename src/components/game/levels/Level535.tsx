@@ -230,7 +230,7 @@ export default function Level535({ lang, solved, onSolved, onMistake, onProgress
       {/* question chip */}
       <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: "5.5%", margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
         <span className="block rounded-full px-4 py-1.5 text-xs font-black" style={{ background: "#FFF8E1", border: "3px solid #1B5E20", color: "#1B5E20" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? `چند بار می‌توان عدد ${num(5, lang)} را از ${num(25, lang)} کم کرد؟` : "How many times can you subtract 5 from 25?"}
+          {fa ? "" : ""}
         </span>
       </div>
 

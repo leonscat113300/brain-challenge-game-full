@@ -146,7 +146,7 @@ export default function Level310({ lang, solved, onSolved, onMistake, onProgress
             ? fa ? "زحل! حلقه‌هایش را ببین!" : "Saturn! Look at its rings!"
             : picked
               ? ""
-              : fa ? "کدام سیاره حلقه دارد؟" : "Which planet has rings?"}
+              : fa ? "" : ""}
         </p>
       </div>
 

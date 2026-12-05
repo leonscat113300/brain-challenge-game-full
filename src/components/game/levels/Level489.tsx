@@ -534,8 +534,8 @@ export default function Level489({ lang, solved, onSolved, onMistake, onProgress
               ? "کلید را پیش از ری‌ست سر راه شخصیت گذاشتم؛ در چرخهٔ بعد کلید را برداشت و حلقه شکست."
               : "I placed the key in the character's path before the reset; next cycle they grabbed it and the loop broke."
             : fa
-              ? "شخصیت در یک حلقه زمانی گرفتار شده است."
-              : "The character is trapped in a time loop."}
+              ? ""
+              : ""}
         </p>
       </div>
 

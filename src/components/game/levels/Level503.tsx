@@ -517,8 +517,8 @@ export default function Level503({ lang, solved, onSolved, onMistake, onProgress
               ? "همه با یک چراغ و ۱۵ دقیقه از پل گذشتند!"
               : "Everyone crossed with one lantern in just 15 minutes!"
             : fa
-              ? "چهار نفر باید از پل عبور کنند و فقط دو نفر هم‌زمان می‌توانند عبور کنند."
-              : "Four friends must cross the bridge; only two can cross at a time."}
+              ? ""
+              : ""}
         </p>
       </div>
 

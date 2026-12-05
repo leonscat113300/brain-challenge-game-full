@@ -356,8 +356,8 @@ export default function Level502({ lang, solved, onSolved, onMistake, onProgress
               ? "ضلع‌ها را شمردم: سه پنج‌ضلعی و یک شش‌ضلعی؛ متفاوت را به صندوق بردم."
               : "I counted sides: three pentagons and one hexagon; the odd one went to the box."
             : fa
-              ? "کدام شکل با بقیه متفاوت است؟"
-              : "Which shape is the odd one out?"}
+              ? ""
+              : ""}
         </p>
       </div>
 
