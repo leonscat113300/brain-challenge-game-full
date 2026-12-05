@@ -72,10 +72,7 @@ export default function Level258({ lang, solved, onSolved, onMistake, onProgress
     <Scene bg="linear-gradient(180deg,#FFF8E1 0%,#F7ECD0 100%)">
       <div className="absolute" style={{ left: "8%", top: "8%", width: "84%", height: "70%" }} aria-hidden>
         <svg viewBox="0 0 380 300" className="block h-full w-full">
-          {/* sky labels */}
-          <text x="300" y="26" textAnchor="middle" fontSize="14" fontWeight="900" fill="#8D6E63">
-            {fa ? "از خط پایه مقایسه کن!" : "Compare from the baseline!"}
-          </text>
+          {/* floating guide text ("Compare from the baseline!") removed by request */}
 
           {/* buildings */}
           {BUILDINGS.map((b) => {

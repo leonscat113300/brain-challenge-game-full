@@ -172,8 +172,8 @@ export default function Level546({ lang, solved, onSolved, onMistake, onProgress
       timers.current.push(window.setTimeout(() => win(), 850));
     } else {
       wrong({
-        fa: "امتحان کن! هر دومینو یک خانهٔ روشن و یک خانهٔ تیره می‌پوشاند؛ ولی خانه‌های مانده هم‌رنگ‌اند!",
-        en: "Try it! Each domino covers one light + one dark square — yet the leftovers share one color!",
+        fa: "", /* solving-insight hint removed by request */
+        en: "",
       });
     }
   }
@@ -340,7 +340,7 @@ export default function Level546({ lang, solved, onSolved, onMistake, onProgress
       ))}
 
       {/* toast bubble */}
-      {toast && (
+      {toast && toast.fa && (
         <div className="pointer-events-none absolute z-40 px-4 py-1.5" style={{ left: 0, right: 0, top: "60%", margin: "0 auto", width: "fit-content", background: "#FFF8E1", border: "3px solid #E57373", borderRadius: 999, animation: "pop-in .35s ease both", whiteSpace: "nowrap" }} role="status">
           <span className="text-xs font-black text-[#BF360C]" dir={fa ? "rtl" : "ltr"}>
             {fa ? toast.fa : toast.en}

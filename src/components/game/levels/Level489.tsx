@@ -321,7 +321,7 @@ export default function Level489({ lang, solved, onSolved, onMistake, onProgress
 
   function tapBar() {
     if (solved || celebrate || winRef.current) return;
-    wrong({ fa: "نوار فقط پیشرفت حلقه را نشان می‌دهد.", en: "The bar only shows loop progress." });
+    wrong({ fa: "", en: "" }); /* UI tutorial message removed by request */
   }
 
   const frozen = solved || celebrate;

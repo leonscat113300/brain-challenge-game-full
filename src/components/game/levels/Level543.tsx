@@ -80,7 +80,7 @@ export default function Level543({ lang, solved, onSolved, onMistake, onProgress
       });
     } else {
       wrong({
-        fa: "دودی در کار نیست که رو به جلو برود؛ یک بار دیگر به سقف قطار نگاه کن!",
+        fa: "دودی در کار نیست که رو به جلو برود!", /* directive clause removed by request */
         en: "",
       });
     }

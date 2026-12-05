@@ -113,11 +113,7 @@ export default function Level203({ lang, solved, onSolved, onMistake, onProgress
             {fa ? "بلوب بلوب!" : "blub blub!"}
           </text>
         </svg>
-        {potShake && (
-          <span className="absolute -top-1 left-1/2 -translate-x-1/2 rounded-full bg-white px-2 py-0.5 text-[10px] font-black text-[#3B2E5A]" style={{ border: "2.5px solid #3B2E5A", whiteSpace: "nowrap" }} aria-hidden>
-            {fa ? "شعله را کم کن!" : "the flame!"}
-          </span>
-        )}
+        {/* tap-response hint bubble ("reduce the flame!" — revealed the answer) removed by request */}
       </button>
 
       {/* stove + flame + knob (the answer) */}

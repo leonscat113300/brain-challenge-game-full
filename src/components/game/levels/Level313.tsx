@@ -223,8 +223,8 @@ export default function Level313({ lang, solved, onSolved, onMistake, onProgress
               : attached.every(Boolean)
                 ? ""
                 : attached.some(Boolean)
-                  ? fa ? "کفش دوم را هم وصل کن!" : "Attach the second boot too!"
-                  : fa ? "کفش‌های جاذبه را به پای فضانورد برسان." : "Bring the gravity boots to the astronaut's feet."}
+                  ? fa ? "" : "" /* step-tutorial captions removed by request */
+                  : fa ? "" : ""}
         </p>
       </div>
 

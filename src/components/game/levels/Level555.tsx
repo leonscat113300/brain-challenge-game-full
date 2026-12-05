@@ -102,7 +102,7 @@ export default function Level555({ lang, solved, onSolved, onMistake, onProgress
       /* defensive branch: lamps green but not the unique secret number */
       wrong({ fa: "", en: "" });
     } else {
-      wrong({ fa: "قیدها را نگاه کن؛ چراغ‌های قرمز هنوز روشن‌اند!", en: "Check the constraints — some lamps are still red!" });
+      wrong({ fa: "چراغ‌های قرمز هنوز روشن‌اند!", en: "Some lamps are still red!" }); /* directive clause removed by request */
     }
   }
 

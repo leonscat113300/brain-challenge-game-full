@@ -91,8 +91,8 @@ export default function Level540({ lang, solved, onSolved, onMistake, onProgress
         timers.current.push(window.setTimeout(() => win(), 1500));
       } else {
         wrong({
-          fa: "به اختلاف پله‌ها نگاه کن: ۳، ۵، ۷، ۹ … بعدی چند است؟",
-          en: "Watch the steps: 3, 5, 7, 9 … what comes next?",
+          fa: "", /* hint message (did the pattern math for the player) removed by request */
+          en: "",
         });
       }
       return;

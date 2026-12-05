@@ -69,8 +69,8 @@ const SLOTS = [
 const ROOM_PERM = [1, 2, 0];
 
 const NOT_CONCLUSIVE = {
-  fa: "اوضاع گویا نیست! با «سفر در زمان» برگرد و طبق نقشه عمل کن.",
-  en: "Not conclusive! Rewind and follow the plan.",
+  fa: "اوضاع گویا نیست!", /* directive clause removed by request */
+  en: "Not conclusive!",
 };
 const WRONG_BULB = { fa: "این چراغ آن کلید نیست!", en: "That bulb isn't that switch's!" };
 

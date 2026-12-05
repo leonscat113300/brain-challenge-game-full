@@ -101,8 +101,8 @@ export default function Level557({ lang, solved, onSolved, onMistake, onProgress
   function tapRoom() {
     if (frozen || stage >= 3) return;
     wrong({
-      fa: "هیچ در و پنجره‌ای نیست! شاید خودِ تصویر رازی دارد…",
-      en: "No door, no window! Maybe the picture itself hides the secret…",
+      fa: "هیچ در و پنجره‌ای نیست!", /* path-pointing clause removed by request */
+      en: "No door, no window!",
     });
   }
 

@@ -82,8 +82,8 @@ export default function Level558({ lang, solved, onSolved, onMistake, onProgress
       win();
     } else {
       wrong({
-        fa: "این کلمه نیست! با حروفِ سه واژهٔ روی دیوار بساز.",
-        en: "That's not the word — build it from the three words on the wall!",
+        fa: "این کلمه نیست!", /* method directive clause removed by request */
+        en: "That's not the word!",
       });
       timers.current.push(
         window.setTimeout(() => {

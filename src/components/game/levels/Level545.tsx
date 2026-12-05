@@ -86,8 +86,8 @@ export default function Level545({ lang, solved, onSolved, onMistake, onProgress
       timers.current.push(window.setTimeout(() => win(), 800));
     } else {
       wrong({
-        fa: "آن هنوز دو کلاه قرمز و یک سفید می‌بیند؟ به نوار «می‌بیند» زیر هر نفر نگاه کن!",
-        en: "Look at the «sees» strip: who already spots two reds and one white?",
+        fa: "آن هنوز دو کلاه قرمز و یک سفید می‌بیند؟", /* directive clause removed by request */
+        en: "Who already spots two reds and one white?", /* directive clause removed by request */
       });
     }
   }

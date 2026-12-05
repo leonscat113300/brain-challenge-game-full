@@ -268,8 +268,8 @@ export default function Level373({ lang, solved, onSolved, onMistake, onProgress
                 ? "این قارچ با تصویر کتاب راهنما مطابقت دارد!"
                 : "It matches the guidebook picture!"
               : fa
-                ? "کدام قارچ جادویی سمی نیست؟ با تصویر کتاب راهنما مقایسه کن!"
-                : "Which magic mushroom is NOT poisonous? Compare with the guidebook picture!"}
+                ? "کدام قارچ جادویی سمی نیست؟" /* directive clause removed by request */
+                : "Which magic mushroom is NOT poisonous?"}
         </p>
       </div>
 

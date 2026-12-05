@@ -187,7 +187,7 @@ export default function Level491({ lang, solved, onSolved, onMistake, onProgress
 
   function tapLamp() {
     if (solved || celebrate || winRef.current) return;
-    wrong({ fa: "کلیدها پایین دیوارند!", en: "The switches are on the bottom wall!" });
+    wrong({ fa: "", en: "" }); /* location-revealing message removed by request */
   }
 
   const frozen = solved || celebrate;

@@ -38,8 +38,8 @@ const KEYPAD_ROW2 = [6, 7, 8, 9, 0];
 const KP_X = [192, 321, 450, 579, 708];
 const KP_Y = [374, 426];
 const NOT_SQUARE = {
-  fa: "این مربع کامل نیست؛ به نقطه‌ها نگاه کن!",
-  en: "That is not a perfect square; look at the dot arrays!",
+  fa: "این مربع کامل نیست!", /* directive clause removed by request */
+  en: "That is not a perfect square!",
 };
 
 function dotGrid(n: number, cx: number, cy: number) {

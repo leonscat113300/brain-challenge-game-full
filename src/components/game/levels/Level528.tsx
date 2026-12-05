@@ -224,8 +224,8 @@ export default function Level528({ lang, solved, onSolved, onMistake, onProgress
               ? "فقط شیر سبز باز بود؛ ظرف C زودتر پر شد!"
               : "Only the green valve was open; container C filled first!"
             : fa
-              ? "مسیر آب و شیرها را دنبال کن؛ بعضی شیرها بسته‌اند."
-              : "Trace the pipes and valves; some valves are closed."}
+              ? "بعضی شیرها بسته‌اند." /* directive clause removed by request */
+              : "Some valves are closed."}
         </p>
       </div>
 

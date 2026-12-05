@@ -154,7 +154,7 @@ export default function Level506({ lang, solved, onSolved, onMistake, onProgress
       timers.current.push(window.setTimeout(() => winSequence(), 700));
     } else {
       setShakeT((t) => t + 1);
-      wrong({ fa: "هنوز درست نیست! از سرنخِ جعبهٔ ترکیبی استفاده کن.", en: "Not right yet! Use the clue from the mixed box." });
+      wrong({ fa: "هنوز درست نیست!", en: "Not right yet!" }); /* directive clause removed by request */
     }
   }
 

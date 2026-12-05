@@ -552,7 +552,7 @@ export default function Level600({ lang, solved, onSolved, onMistake, onProgress
                 ? ""
                 : ""
               : fa
-                ? `صندوق‌ها را کنار بزن؛ بعد تابلوی عنوان را مالش بده تا پاسخ آشکار شود.`
+                ? "" /* directive caption removed by request */
                 : ""}
         </p>
       </div>

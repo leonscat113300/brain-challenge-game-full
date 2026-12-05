@@ -79,8 +79,8 @@ const CHIP: Record<Content, { bg: string; color: string; stroke: string }> = {
 
 const NOT_GOLD = { fa: "این جعبه طلا نیست!", en: "That's not the gold box!" };
 const AMBIGUOUS = {
-  fa: "از این جعبه فقط یک احتمال حذف می‌شود؛ برچسب «طلا و نقره» را امتحان کن!",
-  en: "That draw only rules out one option; try the 'gold & silver' box!",
+  fa: "از این جعبه فقط یک احتمال حذف می‌شود.", /* directive clause removed by request */
+  en: "That draw only rules out one option.",
 };
 
 const star = (cx: number, cy: number, r: number) =>

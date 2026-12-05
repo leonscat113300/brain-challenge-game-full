@@ -63,10 +63,6 @@ function star5(cx: number, cy: number, ro: number, ri: number): string {
   return `M ${pts.join(" L ")} Z`;
 }
 
-function star4(cx: number, cy: number, r = 6): string {
-  return `M ${cx} ${cy - r} L ${cx + r * 0.3} ${cy - r * 0.3} L ${cx + r} ${cy} L ${cx + r * 0.3} ${cy + r * 0.3} L ${cx} ${cy + r} L ${cx - r * 0.3} ${cy + r * 0.3} L ${cx - r} ${cy} L ${cx - r * 0.3} ${cy - r * 0.3} Z`;
-}
-
 /* ancient stone gate: arch, pillars, gem sockets, inner door with light */
 function GateArt({ gems, open }: { gems: number; open: boolean }) {
   return (
@@ -125,35 +121,7 @@ function GateArt({ gems, open }: { gems: number; open: boolean }) {
   );
 }
 
-/* parchment guide card: mini kite constellation with numbered stars */
-function GuideArt({ guideNums }: { guideNums: string[] }) {
-  const pts: [number, number][] = [
-    [40.7, 19.5],
-    [140, 25.7],
-    [50, 106.3],
-    [136.9, 112.5],
-  ];
-  return (
-    <svg viewBox="0 0 190 140" className="block h-full w-full" aria-hidden>
-      {/* thin connecting lines: 1-2, 2-4, 4-3, 3-1 */}
-      {[ [0, 1], [1, 3], [3, 2], [2, 0] ].map(([a, b], i) => (
-        <line key={`gl${i}`} x1={pts[a][0]} y1={pts[a][1]} x2={pts[b][0]} y2={pts[b][1]} stroke="#B79ACE" strokeWidth="2.5" opacity="0.8" />
-      ))}
-      {/* tiny deco sparkles */}
-      <path d={star4(95, 62, 5)} fill="#E8D9B0" opacity="0.9" />
-      <path d={star4(158, 70, 4)} fill="#E8D9B0" opacity="0.7" />
-      {/* numbered stars */}
-      {pts.map(([px, py], i) => (
-        <g key={`gs${i}`}>
-          <circle cx={px} cy={py} r="12" fill="#FFD154" stroke="#C9A227" strokeWidth="3" />
-          <text x={px} y={py + 4.5} textAnchor="middle" fontSize="12" fontWeight="900" fill="#6B4A00">
-            {guideNums[i]}
-          </text>
-        </g>
-      ))}
-    </svg>
-  );
-}
+/* parchment guide card removed by request (was a tutorial sign showing the solution order) */
 
 export default function Level480({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const fa = lang === "fa";
@@ -229,7 +197,6 @@ export default function Level480({ lang, solved, onSolved, onMistake, onProgress
   }
 
   const frozen = solved || celebrate;
-  const hlGuide = (hintPulse === 1 || hintPulse >= 3) && !frozen;
   const hlKite = hintPulse === 2 && !frozen;
   const hlStar1 = hintPulse >= 3 && !frozen;
 
@@ -317,32 +284,6 @@ export default function Level480({ lang, solved, onSolved, onMistake, onProgress
         }}
       >
         <GateArt gems={gems} open={doorOpen} />
-      </div>
-
-      {/* parchment guide card */}
-      <div
-        className="absolute"
-        role="img"
-        aria-label={fa ? "تصویر راهنما" : "guide card"}
-        style={{
-          left: `${pctX(330)}%`,
-          top: `${pctY(120)}%`,
-          width: "22%",
-          minWidth: 158,
-          aspectRatio: "190 / 158",
-          transform: "translate(-50%, -50%)",
-          zIndex: 14,
-          animation: hlGuide ? `l480-hint 1.1s ease-in-out ${hintPulse}` : undefined,
-        }}
-      >
-        <div style={{ width: "100%", height: "100%", background: "#FFF8E7", border: "3px solid #C9A227", borderRadius: 16, padding: "4px 6px 2px", boxShadow: "0 4px 8px rgba(0,0,0,.3)" }}>
-          <p className="m-0 text-center text-[10px] font-black text-[#8A6A1E]" dir={fa ? "rtl" : "ltr"}>
-            {fa ? "راهنما" : "Guide"}
-          </p>
-          <div style={{ width: "100%", height: "82%", animation: hlGuide ? `l480-pulse 1.1s ease-in-out ${hintPulse}` : undefined }}>
-            <GuideArt guideNums={[num(1, lang), num(2, lang), num(3, lang), num(4, lang)]} />
-          </div>
-        </div>
       </div>
 
       {/* six sky stars: four kite stars (tap-order 1..4) + two decoys */}

@@ -309,8 +309,8 @@ export default function Level439({ lang, solved, onSolved, onMistake, onProgress
                 : ""
               : stage < 3
                 ? fa
-                  ? "دقت کن... کی دارد واکنش نشان می‌دهد؟"
-                  : "Look closely... who is reacting?"
+                  ? "" /* directive caption removed by request */
+                  : ""
                 : fa
                   ? ""
                   : ""}

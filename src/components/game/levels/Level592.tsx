@@ -284,8 +284,8 @@ export default function Level592({ lang, solved, onSolved, onMistake, onProgress
               ? "در درست با رمز پوستی هماهنگ بود و باز شد!"
               : "The right door matched the parchment code and opened!"
             : fa
-              ? `نشانه‌های روی هر ${num(5, fa ? "fa" : "en")} در را با ترتیب رمز روی پوستان مقایسه کن.`
-              : `Compare the signs on each of the ${num(5, fa ? "fa" : "en")} doors with the code order on the parchment.`}
+              ? "" /* directive caption removed by request */
+              : ""}
         </p>
       </div>
 

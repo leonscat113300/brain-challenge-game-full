@@ -192,7 +192,7 @@ export default function Level337({ lang, solved, onSolved, onMistake, onProgress
         <p className="text-center text-xs font-black text-[#E8DCCE]">
           {done
             ? fa ? "موجود بنفش دروغ می‌گفت؛ داده‌ها او را لو دادند!" : "The purple alien lied; the data gave it away!"
-            : fa ? "حرف هر موجود را با داده‌های نمایشگر مقایسه کن." : "Cross-check every claim against the display data."}
+            : fa ? "" : "" /* directive caption removed by request */}
         </p>
       </div>
 

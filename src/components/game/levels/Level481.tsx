@@ -138,15 +138,7 @@ function DoorArt({ open }: { open: boolean }) {
   );
 }
 
-/* subtle hand-drawn outward arrow doodle */
-function ArrowDoodle() {
-  return (
-    <svg viewBox="0 0 90 60" className="block h-full w-full" aria-hidden>
-      <path d="M 12 34 Q 44 16 72 26" fill="none" stroke="#8F4A2E" strokeWidth="5" strokeLinecap="round" />
-      <path d="M 60 12 L 80 26 L 58 40" fill="none" stroke="#8F4A2E" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-    </svg>
-  );
-}
+/* hand-drawn outward arrow doodle removed by request (was a directional guide marker) */
 
 export default function Level481({ lang, solved, onSolved, onMistake, onProgress, hintPulse }: LevelProps) {
   const fa = lang === "fa";
@@ -332,26 +324,7 @@ export default function Level481({ lang, solved, onSolved, onMistake, onProgress
         </div>
       </div>
 
-      {/* outward arrow doodle near the wall edge */}
-      <div
-        className="absolute"
-        aria-hidden
-        style={{
-          left: `${pctX(672)}%`,
-          top: `${pctY(238)}%`,
-          width: "7%",
-          minWidth: 50,
-          aspectRatio: "90 / 60",
-          transform: "translate(-50%, -50%)",
-          zIndex: 14,
-          opacity: wallFinal ? 0 : 0.6,
-          transition: "opacity .4s ease",
-        }}
-      >
-        <div style={{ width: "100%", height: "100%", animation: !frozen ? "l481-nudge 1.6s ease-in-out infinite" : undefined, ...(hlWallArrow ? { animation: `l481-nudge 1.6s ease-in-out infinite, l481-hint 1.1s ease-in-out ${hintPulse}` } : {}) }}>
-          <ArrowDoodle />
-        </div>
-      </div>
+      {/* outward arrow doodle removed by request (was a directional guide marker) */}
 
       {/* the hopeful (and very stubborn) character */}
       <div

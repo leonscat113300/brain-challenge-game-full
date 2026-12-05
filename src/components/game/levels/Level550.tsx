@@ -341,8 +341,8 @@ export default function Level550({ lang, solved, onSolved, onMistake, onProgress
                 tapAnswer(
                   chip.ok,
                   stage === 1
-                    ? { fa: "به گام الگو نگاه کن: هر بار عدد دو برابر می‌شود!", en: "Look at the step: every number doubles!" }
-                    : { fa: "شمارِ ضلع‌ها یکی بیشتر می‌شود: ۳، ۴، ۵، …؟", en: "Side counts grow: 3, 4, 5, …?" }
+                    ? { fa: "", en: "" } /* rule-revealing message removed by request */
+                    : { fa: "", en: "" } /* rule-revealing message removed by request */
                 )
               }
               disabled={frozen}

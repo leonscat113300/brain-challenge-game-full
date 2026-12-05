@@ -172,8 +172,8 @@ export default function Level533({ lang, solved, onSolved, onMistake, onProgress
       commitLine(c);
     } else {
       wrong({
-        fa: "خط از مرکز مربع نگذشت؛ از نقطهٔ وسط بگذرانش.",
-        en: "The line missed the center; pass it through the middle dot.",
+        fa: "", /* method-revealing message removed by request */
+        en: "",
       });
     }
   }

@@ -88,7 +88,7 @@ export default function Level552({ lang, solved, onSolved, onMistake, onProgress
       setShakeIdx(i);
       timers.current.push(window.setTimeout(() => setShakeIdx(null), 380));
       wrong({
-        fa: "این یکی هم‌جهت بقیه می‌چرخد؛ به سمتِ چرخش خیره شو!",
+        fa: "این یکی هم‌جهت بقیه می‌چرخد!", /* directive clause removed by request */
         en: "This one spins the same way; watch the direction of rotation!",
       });
     }

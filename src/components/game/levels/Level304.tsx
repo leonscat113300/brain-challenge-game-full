@@ -147,7 +147,7 @@ export default function Level304({ lang, solved, onSolved, onMistake, onProgress
             : found
               ? ""
               : zoomed
-                ? fa ? "پشت سیاره را ببین!" : "Look behind the planet!"
+                ? fa ? "" : "" /* directive caption removed by request */
                 : fa ? "" : ""}
         </p>
       </div>

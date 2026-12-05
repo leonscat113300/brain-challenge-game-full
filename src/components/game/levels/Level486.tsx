@@ -151,7 +151,7 @@ export default function Level486({ lang, solved, onSolved, onMistake, onProgress
       onProgress(0.5);
       timers.current.push(window.setTimeout(() => winSequence(), 700));
     } else {
-      wrong({ fa: "وزنه را به قلاب زیر سفینه وصل کن!", en: "Clip the weight to the hook under the ship!" });
+      wrong({ fa: "", en: "" }); /* method-revealing message removed by request */
     }
   });
 

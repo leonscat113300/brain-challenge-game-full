@@ -389,7 +389,7 @@ export default function Level361({ lang, solved, onSolved, onMistake, onProgress
             : ready
               ? fa ? "" : ""
               : collected > 0
-                ? fa ? `${collected} قطعه از سه قطعه پیدا شد؛ بقیه را پیدا کن!` : `${collected} of 3 shards found; keep searching!`
+                ? fa ? `${collected} قطعه از سه قطعه پیدا شد.` : `${collected} of 3 shards found.` /* directive clause removed by request */
                 : fa ? "" : ""}
         </p>
       </div>

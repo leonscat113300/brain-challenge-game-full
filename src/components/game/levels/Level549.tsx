@@ -166,7 +166,7 @@ export default function Level549({ lang, solved, onSolved, onMistake, onProgress
     const op = tiles[byId.op].v;
     if (a === 1 || b === 1) {
       setResultShown(a === 1 ? a : b);
-      wrong({ fa: "عددِ تنهاِ ۱ ممنوع است! ۱ را داخل یک عدد بزرگ پنهان کن.", en: "The lone number 1 is forbidden! Hide the 1 inside a bigger number." });
+      wrong({ fa: "عددِ تنهاِ ۱ ممنوع است!", en: "The lone number 1 is forbidden!" }); /* method clause removed by request */
       return;
     }
     const res = op === "×" ? a * b : op === "+" ? a + b : a - b;
@@ -309,7 +309,7 @@ export default function Level549({ lang, solved, onSolved, onMistake, onProgress
       {/* instruction chip */}
       <div className="pointer-events-none absolute" style={{ left: 0, right: 0, top: `${pctY(62)}%`, margin: "0 auto", width: "fit-content", zIndex: 16, whiteSpace: "nowrap" }} role="status">
         <span className="block rounded-full px-3 py-1 text-[10px] font-black" style={{ background: "#FFF3CD", border: "2.5px solid #C9A227", color: "#6d5c00" }} dir={fa ? "rtl" : "ltr"}>
-          {fa ? "۱۰۰ بساز — اما عددِ تنهاِ ۱ ممنوع؛ ۱ را داخل عدد بزرگ پنهان کن!" : "Build 100 — no lone 1; hide it inside a bigger number!"}
+          {fa ? "۱۰۰ بساز — اما عددِ تنهاِ ۱ ممنوع!" : "Build 100 — no lone 1!"} {/* method clause removed by request */}
         </span>
       </div>
 

@@ -244,8 +244,8 @@ export default function Level544({ lang, solved, onSolved, onMistake, onProgress
               ? "کد ۶۲۴ درست بود؛ گاوصندوق باز شد!"
               : "The code 624 was right; the vault is open!"
             : fa
-              ? "با کلیدها رقم وارد کن؛ چراغ‌ها راهنمای تو هستند."
-              : "Type digits; the lamps guide you."}
+              ? "" /* interaction-tutorial caption removed by request */
+              : ""}
         </p>
       </div>
 

@@ -322,7 +322,7 @@ export default function Level458({ lang, solved, onSolved, onMistake, onProgress
     }
     setFlickerGate(gi);
     timers.current.push(window.setTimeout(() => setFlickerGate(null), 950));
-    wrong({ fa: "این دروازه به آینده نمی‌رود! به پنجره‌ها دقت کن.", en: "This gate doesn't lead to the future! Look closely at the windows." });
+    wrong({ fa: "این دروازه به آینده نمی‌رود!", en: "This gate doesn't lead to the future!" }); /* directive clause removed by request */
   }
 
   const frozen = solved || celebrate;
