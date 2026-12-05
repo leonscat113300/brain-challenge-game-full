@@ -106,75 +106,82 @@ function VictoryCard({
 
   return (
     <motion.div
-      className="absolute inset-0 z-[60] flex items-center justify-center bg-[#33205E]/75 backdrop-blur-[2px] px-5"
+      className="absolute inset-0 z-[60] flex items-center justify-center bg-[#33205E]/75 backdrop-blur-[2px] px-5 py-8"
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
     >
       <Confetti />
       <motion.div
-        className="card-chunky relative w-full bg-white px-5 pb-6 pt-8 text-center"
+        className="card-chunky relative flex flex-col w-full max-h-full bg-white px-5 pb-6 pt-8 text-center"
         initial={{ y: 90, scale: 0.9, opacity: 0 }}
         animate={{ y: 0, scale: 1, opacity: 1 }}
         transition={{ type: "spring", damping: 22, stiffness: 280, delay: 0.1 }}
         role="dialog"
         aria-label={tr(lang, "victory")}
       >
-        {/* ribbon */}
+        {/* ribbon — stays fixed on the card frame, never scrolls */}
         <div className="absolute -top-6 left-1/2 -translate-x-1/2 px-8 py-2.5 rounded-2xl bg-[#FF6B81] border-[4px] border-[#3B2E5A] shadow-[0_5px_0_rgba(59,46,90,0.3)]">
           <span className="text-2xl font-black text-white">{tr(lang, "victory")}</span>
         </div>
 
-        <div className="mt-5 text-lg font-extrabold text-[#6C4AB6]">{isLast ? tr(lang, "lastLevelDone") : tr(lang, "brilliant")}</div>
+        {/* scrollable body: raises the full-solution block higher inside the card and
+            keeps every line of it fully within the card on short screens (same
+            responsive pattern as the hints sheet). On normal screens the layout
+            is unchanged. */}
+        <div className="min-h-0 overflow-y-auto game-scroll">
+          <div className="mt-3 text-lg font-extrabold text-[#6C4AB6]">{isLast ? tr(lang, "lastLevelDone") : tr(lang, "brilliant")}</div>
 
-        {/* stars */}
-        <div className="flex items-center justify-center gap-2 my-3" dir="ltr">
-          <Star filled={stars >= 1} delay={0.35} />
-          <Star filled={stars >= 2} delay={0.55} />
-          <Star filled={stars >= 3} delay={0.75} />
-        </div>
+          {/* stars */}
+          <div className="flex items-center justify-center gap-2 my-2" dir="ltr">
+            <Star filled={stars >= 1} delay={0.35} />
+            <Star filled={stars >= 2} delay={0.55} />
+            <Star filled={stars >= 3} delay={0.75} />
+          </div>
 
-        {/* answer */}
-        <div className="rounded-2xl bg-[#FFF3D6] border-[3px] border-[#E8A81C] px-4 py-2.5 text-[#3B2E5A]">
-          <span className="font-extrabold text-[#B97E0A]">{tr(lang, "showAnswer")} </span>
-          <span className="font-bold leading-7">{bi(level.solution, lang)}</span>
-        </div>
+          {/* answer — full solution text: positioned higher inside the card; box,
+              padding, font and colors untouched */}
+          <div className="rounded-2xl bg-[#FFF3D6] border-[3px] border-[#E8A81C] px-4 py-2.5 text-[#3B2E5A]">
+            <span className="font-extrabold text-[#B97E0A]">{tr(lang, "showAnswer")} </span>
+            <span className="font-bold leading-7">{bi(level.solution, lang)}</span>
+          </div>
 
-        {/* coins */}
-        <div className="mt-4 flex items-center justify-center gap-2 text-[#3B2E5A] font-black text-xl">
-          <svg viewBox="0 0 24 24" className="w-7 h-7" aria-hidden>
-            <circle cx="12" cy="12" r="10" fill="#FFD154" stroke="#E8A81C" strokeWidth="2" />
-            <circle cx="12" cy="12" r="6.5" fill="none" stroke="#E8A81C" strokeWidth="1.5" />
-          </svg>
-          +{num(count, lang)}
-        </div>
+          {/* coins */}
+          <div className="mt-4 flex items-center justify-center gap-2 text-[#3B2E5A] font-black text-xl">
+            <svg viewBox="0 0 24 24" className="w-7 h-7" aria-hidden>
+              <circle cx="12" cy="12" r="10" fill="#FFD154" stroke="#E8A81C" strokeWidth="2" />
+              <circle cx="12" cy="12" r="6.5" fill="none" stroke="#E8A81C" strokeWidth="1.5" />
+            </svg>
+            +{num(count, lang)}
+          </div>
 
-        {/* buttons */}
-        <div className="mt-5 grid grid-cols-2 gap-3">
-          <button
-            onClick={onReplay}
-            className="btn-chunky flex items-center justify-center gap-2 bg-[#1EC8CF] text-white border-[3px] border-[#3B2E5A] py-3 px-2 text-base"
-          >
-            <RotateCcw size={18} strokeWidth={3} />
-            {tr(lang, "replay")}
-          </button>
-          <button
-            onClick={onMap}
-            className="btn-chunky flex items-center justify-center gap-2 bg-[#FAFAFA] text-[#3B2E5A] border-[3px] border-[#3B2E5A] py-3 px-2 text-base"
-          >
-            <Map size={18} strokeWidth={3} />
-            {tr(lang, "map")}
-          </button>
+          {/* buttons */}
+          <div className="mt-5 grid grid-cols-2 gap-3">
+            <button
+              onClick={onReplay}
+              className="btn-chunky flex items-center justify-center gap-2 bg-[#1EC8CF] text-white border-[3px] border-[#3B2E5A] py-3 px-2 text-base"
+            >
+              <RotateCcw size={18} strokeWidth={3} />
+              {tr(lang, "replay")}
+            </button>
+            <button
+              onClick={onMap}
+              className="btn-chunky flex items-center justify-center gap-2 bg-[#FAFAFA] text-[#3B2E5A] border-[3px] border-[#3B2E5A] py-3 px-2 text-base"
+            >
+              <Map size={18} strokeWidth={3} />
+              {tr(lang, "map")}
+            </button>
+          </div>
+          {levelId < TOTAL_LEVELS && (
+            <button
+              onClick={() => onNext(nextLevelId)}
+              className="btn-chunky mt-3 w-full flex items-center justify-center gap-2 bg-[#4CAF50] text-white border-[3px] border-[#3B2E5A] py-3.5 text-lg"
+            >
+              {lang === "fa" ? <ArrowRight size={20} strokeWidth={3} /> : <ArrowLeft size={20} strokeWidth={3} />}
+              {tr(lang, "nextLevel")}
+            </button>
+          )}
         </div>
-        {levelId < TOTAL_LEVELS && (
-          <button
-            onClick={() => onNext(nextLevelId)}
-            className="btn-chunky mt-3 w-full flex items-center justify-center gap-2 bg-[#4CAF50] text-white border-[3px] border-[#3B2E5A] py-3.5 text-lg"
-          >
-            {lang === "fa" ? <ArrowRight size={20} strokeWidth={3} /> : <ArrowLeft size={20} strokeWidth={3} />}
-            {tr(lang, "nextLevel")}
-          </button>
-        )}
       </motion.div>
     </motion.div>
   );
